@@ -776,6 +776,32 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 .fh{font-size:21px}.demo textarea{height:58px;min-height:0;resize:vertical}.demo .cform{padding:22px 28px}.freply{margin-top:-6px}
 #value .bc ul{display:none}
 @media(max-width:520px){.tpick{gap:6px}.tpick button{padding:7px 11px;font-size:13px}}
+
+/* ===== round 8: readable light sections, footer line ===== */
+.soft{background:#ECF1F5}
+.soft::before{opacity:.7}
+/* trust on light */
+#trust .tcards{gap:16px;margin-top:30px}
+#trust .tc{background:#fff;border:1.5px solid rgba(40,68,196,.16);padding:26px 24px;box-shadow:0 14px 34px rgba(17,49,144,.06)}
+#trust .tc:hover{background:#fff;box-shadow:0 22px 44px rgba(17,49,144,.12)}
+#trust .tc .ti{background:rgba(40,68,196,.1);color:var(--bright)}
+#trust .tc b{color:var(--dark);font-size:19px}
+#trust .tc p{color:#3b4166;font-size:16px;line-height:1.5}
+#trust .tc.hl{border-color:var(--orange);box-shadow:0 14px 34px rgba(223,96,20,.12)}
+#trust .tc.hl .ti{background:rgba(223,96,20,.14)}
+#trust .swipe-hint{color:#5a6080}
+/* demo on light */
+#contact .dsteps li::before{border-color:rgba(40,68,196,.4);color:var(--bright);background:#fff}
+#contact .dsteps li:first-child::before{background:var(--orange);border-color:var(--orange);color:#fff}
+#contact .dsteps b{color:var(--dark)}
+#contact .dsteps span{color:#3b4166;font-size:16px}
+#contact .dkai{color:#5a6080}
+#contact .dkai button{color:var(--bright)}
+#contact .cform{border:1.5px solid rgba(40,68,196,.14);box-shadow:0 30px 70px rgba(17,49,144,.12)}
+#contact .demo{gap:64px}
+/* footer: "A product of" in italic, on the logo's baseline */
+.fs{align-items:flex-end;gap:10px}
+.fs span{font-family:var(--serif);font-style:italic;font-size:17px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.8);line-height:1;padding-bottom:4px}
 </style>
 </head>
 <body>
@@ -936,7 +962,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 </section>
 
 <!-- 9 TRUST AND CONTROL -->
-<section class="ink" id="trust">
+<section class="paper soft" id="trust">
   <div class="wrap">
     <span class="kick rv">TRUST AND CONTROL</span>
     <h2 class="rv d1">AI you can trust<br>and control.</h2>
@@ -999,7 +1025,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 </section>
 
 <!-- 14 REQUEST A DEMO -->
-<section class="bp" id="contact">
+<section class="paper soft" id="contact">
   <div class="wrap demo">
     <div class="dl">
       <span class="kick rv">REQUEST A DEMO</span>
