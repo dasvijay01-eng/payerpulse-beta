@@ -803,6 +803,50 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 .fs{align-items:flex-end;gap:10px}
 .fs span{font-family:var(--serif);font-style:italic;font-size:17px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.8);line-height:1;padding-bottom:4px}
 @media(max-width:760px){.demo textarea{height:auto;min-height:84px;line-height:1.45}}
+
+/* ===== round 9: QA fixes ===== */
+/* D-08 / D-20 contrast and minimum sizes */
+.illus{color:#5f6688}
+.flip .a small{color:#5f6688}
+.tchap h4{color:#5f6688;font-size:12px}
+.demo label em{color:#5f6688}
+.flip small,.tcap small,.pf2 .pftabs button small{font-size:12px}
+.pcard{font-size:12px}
+.tchap .n{font-size:12px}
+.tplay{font-size:11px;width:34px;height:26px}
+/* D-13 visible keyboard focus */
+#hub .node:focus-visible rect{stroke:var(--orange);stroke-width:3}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+/* D-09 tap targets */
+.kx{min-width:44px;min-height:44px;font-size:30px}
+.consent input{width:22px;height:22px}
+@media(max-width:760px){
+ footer .fl a{padding:10px 6px;display:inline-block}
+ .dkai button{padding:10px 4px}
+ .tchap button{min-height:44px}
+}
+/* D-14 hero fits shorter desktop screens */
+@media(min-width:900px) and (max-height:820px){.hero{padding:96px 0 32px}.hero .sub{margin-bottom:20px}.hero h1{margin-bottom:20px}}
+/* D-15 Kai button stays out of the way on phones */
+@media(max-width:760px){.fab{padding:5px;right:14px;bottom:14px}.fab .ft{display:none}}
+/* mobile menu */
+.mbtn{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:10px;background:transparent;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;margin-right:10px}
+.mbtn i{display:block;width:18px;height:2px;background:#fff;transition:transform .3s,opacity .3s}
+.mbtn.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mbtn.open i:nth-child(2){opacity:0}.mbtn.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-r{display:flex;align-items:center}
+.mnav{display:none}
+@media(max-width:980px){
+ .mbtn{display:flex}
+ .mnav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:rgba(12,17,56,.98);border-bottom:1px solid rgba(255,255,255,.12);padding:6px 20px 14px;max-height:0;overflow:hidden;opacity:0;transition:max-height .35s ease,opacity .25s;pointer-events:none}
+ .mnav.open{max-height:420px;opacity:1;pointer-events:auto}
+ .mnav a{color:#fff;font-size:17px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+ .mnav a:last-child{border:0;color:#ffb98a;font-weight:700}
+}
+.nav-r .btn{white-space:nowrap}
+@media(max-width:980px){.mbtn{order:2;margin:0 0 0 10px}}
+@media(max-width:420px){.nav-r .btn{padding:9px 12px;font-size:13px}.mbtn{width:40px;height:40px;margin-left:8px}.brand .mark{width:34px;height:34px}}
+@media(max-width:420px){.brand{gap:8px}.brand .wm{font-size:17px!important}.brand .wm small{font-size:10.5px}.nav-r .btn{padding:9px 10px;font-size:12.5px}}
+.demo .cform form{gap:10px}.freply{font-size:12.5px;line-height:1.4}
 </style>
 </head>
 <body>
@@ -817,8 +861,8 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
     <li><a href="#approach">Approach</a></li>
     <li><a href="#value">Outcomes</a></li>
   </ul>
-  <div class="nav-r"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo</a></div>
-</div></header>
+  <div class="nav-r"><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo</a></div>
+</div><nav class="mnav" id="mnav" aria-label="Sections"><a href="#problems">Why PayerPulse</a><a href="#platform">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Outcomes</a><a href="#contact" onclick="setTopic('Product demo')">Request a demo</a></nav></header>
 
 <!-- 1 HERO -->
 <section class="hero bp" id="top">
@@ -833,7 +877,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
     </div>
     <h1><span class="ln"><span>One AI-native</span></span><span class="ln"><span>platform for the</span></span><span class="ln"><span>whole health plan<b class="dot">.</b></span></span></h1>
     <p class="sub fade">PayerPulse brings your systems, data, people, partners and AI together on one intelligent platform. It runs across the technology you already have and connects to everything you use.</p>
-    <div class="ctas fade"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo <span class="arr">→</span></a><button class="btn btn-w" onclick="playVid(0)">Watch the 3-minute overview</button></div>
+    <div class="ctas fade"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo <span class="arr">→</span></a><button class="btn btn-w" onclick="playVid(0)">Watch the overview · 2:48</button></div>
     <div class="chipsrow fade"><span>AI-native, end to end</span><span>Runs across what you already have</span><span>Open APIs, MCP, A2A, FHIR, X12</span><span>Designed, built and run with you</span></div>
   </div>
 </section>
@@ -877,7 +921,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
       <div class="qbar" id="qbar"><div class="walls" id="walls"></div><div class="work" id="qwork"></div></div>
       <div class="qmeta"><span>TWELVE WALLS CROSSING</span><span>IN QUEUE · 99.7% &nbsp;|&nbsp; <b style="color:var(--orange)">■</b> ACTUAL WORK · 18 MIN</span></div>
       <div class="q3"><div><div class="v" data-count="18" data-suf=" MIN">0</div><div class="l">ACTUAL WORK</div></div><div><div class="v" data-count="4.1" data-dec="1" data-suf=" DAYS">0</div><div class="l">TOTAL LEAD TIME</div></div><div><div class="v" data-count="99.7" data-dec="1" data-suf="%">0</div><div class="l">TIME IN QUEUE</div></div></div>
-      <div class="tryit"><div><label for="speed">Try it: make every hands-on step faster</label><input type="range" id="speed" min="0" max="100" value="0"></div><div class="out" id="spOut">0 min saved<small>still 4.10 days end to end</small></div></div>
+      <div class="tryit"><div><label for="speed">Try it: make every hands-on step faster</label><input type="range" id="speed" min="0" max="100" value="0" aria-label="Make every hands-on step faster"></div><div class="out" id="spOut">0 min saved<small>still 4.10 days end to end</small></div></div>
     </div>
     <div class="rv">
       <span class="qlbl">TASK LEVEL</span>
@@ -923,7 +967,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
     <div class="pfr rv">
       <div class="pfwin tour" id="tour">
         <div class="pfbar"><i></i><i></i><i></i><span id="turl">PayerPulse · Plan Command Center</span><button class="tplay" id="tplay" aria-label="Pause the tour">❚❚</button></div>
-        <div class="tview"><div class="tzoom" id="tzoom"><img id="timg" alt="PayerPulse product screen"><img id="timg2" alt="" aria-hidden="true"><div class="tspot" id="tspot"></div></div></div>
+        <div class="tview"><div class="tzoom" id="tzoom"><img id="timg" alt="PayerPulse product screen" loading="lazy"><img id="timg2" alt="" aria-hidden="true"><div class="tspot" id="tspot"></div></div></div>
         <div class="tcap" id="tcap" aria-live="polite"></div>
       </div>
     </div>
@@ -983,7 +1027,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
   <div class="wrap">
     <span class="kick rv">HOW WE WORK WITH YOU</span>
     <h2 class="rv d1">Up and running on your data<br>in about 90 days.</h2>
-    <p class="sub rv d2">One Firstsource team from design to day-to-day operation. No hand-offs between consultants, integrators and operators.</p>
+    <p class="sub rv d2">One Firstsource team from design to day-to-day operation. No handoffs between consultants, integrators and operators.</p>
     <div class="tline rv" id="tline">
       <div class="track2"><i></i></div>
       <div class="st2"><span class="dot2">1</span><em>Weeks 1 to 4</em><b>Design together</b><p>We map your operation, choose the first processes and agree the outcomes with you.</p></div>
@@ -1045,13 +1089,13 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
         <input type="hidden" name="topic" id="topic" value="Product demo">
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <h3 class="fh">Request your demo</h3>
-        <div class="two"><label>Full name<input name="full_name" required autocomplete="name"></label><label>Work email<input type="email" name="email" required autocomplete="email"></label></div>
+        <div class="two"><label>Full name<input name="full_name" required autocomplete="name"></label><label>Work email<input type="email" name="email" required autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" title="Please enter your work email, for example name@yourplan.com"></label></div>
         <label>Organization<input name="organization" required autocomplete="organization"></label>
         <div class="tpick" role="radiogroup" aria-label="I'm interested in"><span>I'm interested in</span><button type="button" data-t="Product demo" class="on" role="radio" aria-checked="true">A demo</button><button type="button" data-t="Partnership" role="radio" aria-checked="false">Partnership</button><button type="button" data-t="Question for the team" role="radio" aria-checked="false">Something else</button></div>
         <label>Anything we should know? <em>(optional)</em><textarea name="message" id="cmsg" rows="2" placeholder="Your priorities, or what you'd like to see."></textarea></label>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this request.</label>
         <button class="btn btn-o" type="submit" id="csend" style="justify-content:center">Request a demo <span class="arr">→</span></button>
-        <p class="freply">A specialist replies within one business day.</p>
+        <p class="freply">A specialist replies within one business day. We use your details only to respond to this request.</p>
         <p class="ferr" id="ferr">Sorry, your message didn't go through. Please try again in a moment.</p>
       </form>
       <div class="thanks" id="thanks"><h3>Thank you.</h3><p>Your request is with the PayerPulse team. A specialist will reply within one business day.</p></div>
@@ -1084,11 +1128,11 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia(
 
 /* videos */
 const V=[
- ['v5','Four problems. One operating system.','Why one platform instead of a stack of point solutions?','2:47'],
- ['v1','Stand it up in a day','How fast can we get value without ripping out the systems we run on?','2:29'],
- ['v2','Proof, not promises','How do we know AI actually makes the operation cheaper?','1:55'],
+ ['v5','Why one AI-native platform','Why one platform instead of a stack of point solutions?','2:48'],
+ ['v1','Value without rip and replace','How fast can we get value without ripping out the systems we run on?','2:29'],
+ ['v2','Proof, not promises','How do we know AI actually makes the operation cheaper?','1:57'],
  ['v4','One pane of glass','Can one screen replace the systems my teams swivel between, and what can we retire?','1:53'],
- ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:33']];
+ ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:36']];
 const VI=k=>V.findIndex(v=>v[0]===k);
 function playVid(i){if(typeof i==='string')i=VI(i);const v=V[i],el=$('#vidPlayer');el.poster=`videos/${v[0]}_poster.jpg`;el.src=`videos/${v[0]}_female.mp4`;$('#vidTitle').textContent=v[1];$('#vidModal').classList.add('open');el.play().catch(()=>{})}
 function closeVid(){$('#vidPlayer').pause();$('#vidModal').classList.remove('open')}
@@ -1108,7 +1152,7 @@ $('#contactForm').addEventListener('submit',async e=>{e.preventDefault();const f
 /* Ask Kai: answers common questions, routes everything else to the team */
 const FAQ=[
  {top:1,q:'What is PayerPulse?',k:['what is payerpulse','payerpulse','overview','tell me about','what do you do','what does it do'],a:'PayerPulse is an AI-native platform for health plans. It brings your systems, data, people, partners and AI together, so work is seen and run task by task across the whole operation, from member services to claims to finance.',v:'v5'},
- {top:1,q:'Do we have to replace our core admin system?',k:['core admin','core system','facets','qnxt','healthedge','trizetto','rip and replace','rip out','migrate','migration','existing system','replace our system','replace core','replace our core'],a:'No. Your core administration platform stays. PayerPulse runs across the systems you already have and makes them reachable. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
+ {top:1,q:'Does it work with our core admin system?',k:['core admin','core system','facets','qnxt','healthedge','trizetto','rip and replace','rip out','migrate','migration','existing system','replace our system','replace core','replace our core'],a:'Yes. PayerPulse works across core administration platforms such as Facets, QNXT and HealthRules Payer, and your system of record stays in place. Nothing is ripped out. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
  {top:1,q:'What does it connect to?',k:['connect','integrat','api','mcp','a2a','fhir','x12','hl7','salesforce','servicenow','standard','edi'],a:'PayerPulse connects through open APIs and the protocols AI agents use, including MCP and A2A, plus healthcare standards such as HL7 FHIR, Da Vinci and X12 EDI. It works alongside core admin, CRM, data and contact center platforms.',go:'#integrations'},
  {q:'Which AI models does it use?',k:['model','llm','openai','anthropic','azure','bedrock','vertex','gpt','claude','key','lock-in','lock in'],a:'You choose. PayerPulse works with many AI providers and you can pick per workload. Your key, your tenancy, your invoice: you hold the model accounts, inside boundaries you control.',go:'#integrations'},
  {top:1,q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'PayerPulse can be up and running on your own data in about 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
@@ -1141,16 +1185,16 @@ function closeKai(){$('#kaiPanel').classList.remove('open');$('#kaiPanel').setAt
 async function kAsk(i){if(kBusy)return;const f=FAQ[i];kMsg(f.q,true);await kSay(`${f.a}<div class="act">${kActs(f,'<button onclick="kMore()">Another question</button>')}</div>`)}
 function kGo(h,t){closeKai();if(t)setTopic(t);if(h==='#platform')tShow(0,0);document.querySelector(h).scrollIntoView({behavior:RM?'auto':'smooth'})}
 function kMore(){if(kBusy)return;kSay(`Here is everything I can help with:${kMenu()}`)}
-function kRoute(){const q=window.__lastQ||'';closeKai();setTopic('Question for the team');const m=$('#cmsg');if(m&&q)m.value=q;
+function kRoute(n){const q=(typeof n==='number'&&window.__qs)?window.__qs[n]:'';closeKai();setTopic('Question for the team');const m=$('#cmsg');if(m&&q)m.value=q;
  $('#contact').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#contactForm [name=full_name]').focus({preventScroll:true}),700)}
 function kMatch(q){const s=q.toLowerCase();let best=-1,score=0;FAQ.forEach((f,i)=>{let n=0;f.k.forEach(k=>{const re=new RegExp('(^|[^a-z0-9])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])');if(re.test(s))n+=k.length});if(n>score){score=n;best=i}});return score>=3?best:-1}
-$('#kin').addEventListener('submit',async e=>{e.preventDefault();if(kBusy)return;const q=$('#kq').value.trim();if(!q)return;$('#kq').value='';window.__lastQ=q;const s=q.toLowerCase();kMsg(esc(q),true);
- if(ROUTE.some(w=>new RegExp('\\b'+w.replace(/ /g,'\\s*')+'\\b').test(s))){await kSay(`That's a question our team should answer directly, so you get the right detail for your plan. I'll pass it on.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">Ask something else</button></div>`);return}
+$('#kin').addEventListener('submit',async e=>{e.preventDefault();if(kBusy)return;const q=$('#kq').value.trim();if(!q)return;$('#kq').value='';window.__lastQ=q;const qi=(window.__qs=window.__qs||[]).push(q)-1;const s=q.toLowerCase();kMsg(esc(q),true);
+ if(ROUTE.some(w=>new RegExp('\\b'+w.replace(/ /g,'\\s*')+'\\b').test(s))){await kSay(`That's a question our team should answer directly, so you get the right detail for your plan. I'll pass it on.<div class="act"><button class="pri" onclick="kRoute(${qi})">Send it to the team</button><button onclick="kMore()">Ask something else</button></div>`);return}
  if(/^(hi|hello|hey|hiya|good (morning|afternoon|evening))\b/i.test(q.trim())){await kSay(`Hello! How can I help you today?${kMenu(true)}`);return}
  if(/\b(thanks|thank you|thx|cheers)\b/i.test(q)){await kSay(`You're welcome. Is there anything else I can help with?`);return}
  const i=kMatch(q);
- if(i>=0){const f=FAQ[i];await kSay(`${f.a}<div class="act">${kActs(f,'<button onclick="kRoute()">Ask the team</button>')}</div>`);return}
- await kSay(`Good question. I don't want to guess, so I'll route it to a PayerPulse specialist, who will reply within one business day.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">See common questions</button></div>`)});
+ if(i>=0){const f=FAQ[i];await kSay(`${f.a}<div class="act">${kActs(f,`<button onclick="kRoute(${qi})">Ask the team</button>`)}</div>`);return}
+ await kSay(`I'm not sure I can answer that one well. A PayerPulse specialist can, and will reply within one business day. Or pick one of the common questions.<div class="act"><button class="pri" onclick="kRoute(${qi})">Send it to the team</button><button onclick="kMore()">See common questions</button></div>`)});
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 /* hero timeline */
 (()=>{const g=$('#ticks');let h='';for(let i=0;i<=30;i++){const x=i*19;h+=`<line x1="${x}" y1="${i%5?28:22}" x2="${x}" y2="${i%5?42:48}" stroke="rgba(255,255,255,.5)" stroke-width="1"/>`}g.innerHTML=h;
@@ -1195,8 +1239,8 @@ addEventListener('resize',layoutP);layoutP();
 const P=[
  {t:'Adoption doesn\'t compound.',s:'Eleven pilots, each a fresh bet.',h:'Eleven pilots. None of them compounding.',p:'Each pilot asks for trust up front, as one yes or no on the whole thing. Nothing one learns carries to the next.',a:'Bet on a whole system, pilot by pilot.',b:'Autonomy earned per task, on evidence, and revocable. Trust that builds.',v:'v2'},
  {t:'The unit of work is wrong.',s:'You automate departments. Work doesn\'t live there.',h:'Work crosses twelve departments.',p:'One prior authorization is 18 minutes of work inside 4.1 days. The touches were never the problem. The handoffs were.',a:'Automate each department\'s steps.',b:'Around 1,300 atomic tasks, each done by whoever is better at it, person or machine.',v:'v3'},
- {t:'Every AI product adds a system.',s:'The estate only ever grows.',h:'Hundreds of apps. Tens of millions a year.',p:'Each new capability is another contract, another integration, another thing to run. Every acquisition adds more.',a:'Another product, another system to run.',b:'One AI-native platform across them, retiring what no longer earns its place.',v:'v4'},
- {t:'You don\'t own the model, the pipe or the meter.',s:'Someone else does.',h:'You\'re renting the intelligence.',p:'One engine everywhere means zero moat and maximum dependency. When the price moves, you have no position.',a:'One vendor\'s model, one vendor\'s meter.',b:'Fourteen reasoning endpoints across eight providers. Your key, your tenancy, your invoice.',v:'v5'},
+ {t:'Every AI product adds a system.',s:'The estate only ever grows.',h:'Hundreds of apps. A bill that only grows.',p:'Each new capability is another contract, another integration, another thing to run. Every acquisition adds more.',a:'Another product, another system to run.',b:'One AI-native platform across them, retiring what no longer earns its place.',v:'v4'},
+ {t:'You don\'t own the model, the pipe or the meter.',s:'Someone else does.',h:'You\'re renting the intelligence.',p:'One engine everywhere means zero moat and maximum dependency. When the price moves, you have no position.',a:'One vendor\'s model, one vendor\'s meter.',b:'The right model for each task, across providers. Your key, your tenancy, your invoice.',v:'v5'},
  {t:'Executives can\'t tell whether AI is saving or costing money.',s:'The one that settles the next board cycle.',h:'Proof, not promises.',p:'Pilot dashboards report activity, not economics. Boards want to see admin cost per member move.',a:'Activity metrics and anecdotes.',b:'Task-level evidence tied to cost, visible to every executive.',v:'v2'}];
 $('#probList').innerHTML=P.map((p,i)=>`<button class="prob${i?'':' on'}" data-i="${i}"><span class="n">0${i+1}</span><span class="tx"><b>${p.t}</b><span>${p.s}</span></span><span class="tick">✓</span></button>`).join('');
 function showP(i){$$('.prob').forEach((b,k)=>b.classList.toggle('on',k===i));const pc=$('.pcardx');if(innerWidth<960){const ab=$$('.prob')[i];if(ab.nextElementSibling!==pc)ab.after(pc)}else if(pc.parentElement!==$('.five')){$('.five').appendChild(pc)}const f=$('#probFace'),p=P[i],v=V[VI(p.v)];f.classList.add('out');
@@ -1207,7 +1251,7 @@ showP(0);setTimeout(lockP,300);document.fonts&&document.fonts.ready.then(lockP);
 
 /* queue bar + slider */
 $('#walls').innerHTML='<i></i>'.repeat(12);
-$('#speed').addEventListener('input',e=>{const p=+e.target.value,s=18*p/100;$('#spOut').innerHTML=`${s<10?s.toFixed(1):Math.round(s)} min saved<small>still ${((5904-s)/1440).toFixed(2)} days end to end${p>=50?' · the handoffs were the problem':''}</small>`;$('#qwork').style.width=Math.max(2,6*(1-p/100))+'px'});
+$('#speed').addEventListener('input',e=>{const p=+e.target.value,s=18*p/100;$('#spOut').innerHTML=`${Math.round(s)} min saved<small>still ${((5904-s)/1440).toFixed(2)} days end to end${p>=50?' · the handoffs were the problem':''}</small>`;$('#qwork').style.width=Math.max(2,6*(1-p/100))+'px'});
 
 /* task-level dots */
 (()=>{const c=$('#dots'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);let W,H,D=[];
@@ -1230,7 +1274,7 @@ function layoutB(){const W=bw.clientWidth,H=bw.clientHeight,mob=W<700,apps=$$('.
  bsvg.setAttribute('viewBox',`0 0 ${W} ${H}`);bsvg.innerHTML=paths}
 function setBrain(on){BR=on;bw.classList.toggle('on',on);$$('#bSeg button').forEach((b,i)=>b.classList.toggle('on',(i===1)===on));
  $('#brainH').innerHTML=on?'One brain. Across your<br>applications. At task level.':'Hundreds of apps.<br>None of them talk.';
- $('#brainS').textContent=on?'Without it, the apps don\'t see each other. With it, each task inherits a context it did not originate.':'Out of need or out of acquisitions. Either way, they don\'t share context and they don\'t share memory.';layoutB()}
+ $('#brainS').textContent=on?'Without it, the apps don\'t see each other. With it, every task starts with context from across the plan.':'Out of need or out of acquisitions. Either way, they don\'t share context and they don\'t share memory.';layoutB()}
 addEventListener('resize',layoutB);layoutB();
 
 /* see the platform */
@@ -1254,7 +1298,7 @@ const TS=[
   [[45.2,58.4,25.9,11.6],'Today\'s 1,895 claims: 1,496 finished by AI, 399 by people.'],
   [[19,71.2,44,28.8],'Findings tell the team what needs a decision, and why.']]},
  {g:'Into claims',t:'Why the work exists',d:'Root causes, fixed at source',img:'cl-impact',route:'Claims Processing › Impact Analysis',b:[
-  [[38.8,45.6,38.9,16],'40% of the claims work was caused by something that went wrong upstream.'],
+  [[38.8,45.6,38.9,16],'In this sample plan, 40% of the claims work started with something that went wrong upstream.'],
   [[19,73.4,78.4,26.6],'Each insight names the root cause and the fix, where the problem starts.']]},
  {g:'Into claims',t:'The analyst\'s day',d:'AI recommends, people decide',img:'cl-worklist',route:'Claims Adjudication › Worklist',b:[
   [[19,45.4,78.4,8.2],'Each analyst\'s own day: done, handle time and what is waiting.'],
@@ -1274,7 +1318,7 @@ function tSetPlay(p){tPlay=p;$('#platform').classList.toggle('paused',!p);$('#tp
 $('#tplay').addEventListener('click',()=>tSetPlay(!tPlay));
 $('#tchap').addEventListener('click',e=>{const c=e.target.closest('button');if(c)tShow(+c.dataset.i,0)});
 new IntersectionObserver(es=>{tVis=es[0].isIntersecting;if(tVis&&!tStarted){tStarted=true;tShow(0,0)}else if(tVis)tNext();else clearTimeout(tT)},{threshold:.35}).observe($('#tour'));
-tShow(0,0);TS.forEach(x=>{const im=new Image();im.src=`assets/tour/${x.img}.jpg`});
+tShow(0,0);let tPre=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!tPre){tPre=true;TS.forEach(x=>{const im=new Image();im.src=`assets/tour/${x.img}.jpg`})}},{rootMargin:'600px'}).observe($('#tour'));
 
 /* five layers: bracket and trace */
 function layoutStack(){const st=$('#stack'),a=st.querySelector('.s2'),b=st.querySelector('.s4'),k=$('#brk');if(!a||!b)return;
@@ -1313,6 +1357,7 @@ selInt(0);lockInt();addEventListener('resize',()=>{clearTimeout(window._li);wind
 
 document.fonts&&document.fonts.ready.then(()=>{layoutP();layoutB()});
 new IntersectionObserver(es=>$('#fab').classList.toggle('away',es[0].isIntersecting),{threshold:.2}).observe($('footer'));
+(()=>{const b=$('#mbtn'),n=$('#mnav'),set=o=>{n.classList.toggle('open',o);b.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};b.addEventListener('click',()=>set(!n.classList.contains('open')));n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})})();
 sweep(); // last, so every section's code exists before anything already on screen is revealed
 </script>
 </body>
