@@ -85,7 +85,7 @@ header.hide{transform:translateY(-110%)}
 .tl{position:relative;height:70px}
 .tl svg{width:100%;height:100%;overflow:visible}
 .tl .lbl{position:absolute;font-family:var(--serif);font-style:italic;font-size:16px;color:rgba(255,255,255,.85);white-space:nowrap;transform:translateX(-50%)}
-.tl .al{position:absolute;right:0;bottom:-26px;font-size:13px;letter-spacing:.12em}
+.tl .al{position:absolute;right:0;bottom:-6px;font-size:13px;letter-spacing:.12em}
 .tl .al .it{letter-spacing:0;font-size:15px}
 @media(max-width:760px){.hero .def{grid-template-columns:1fr;gap:14px}}
 .hero h1{font-size:clamp(36px,5.3vw,78px);text-transform:uppercase;color:#fff;margin-bottom:28px}
@@ -510,6 +510,128 @@ footer .foot{align-items:flex-start}
 .kt b{display:block;color:var(--dark);font-size:18px}.kt span{font-size:14px;color:#5a6080}
 
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.rv,.fade,.hero h1 .ln>span{opacity:1!important;transform:none!important}}
+
+/* ===== round 5: one screen per section ===== */
+h2{font-size:clamp(26px,2.9vw,42px)}
+@media(min-width:900px) and (min-height:560px){
+ section:not(.hero){min-height:calc(100vh - 70px);display:flex;flex-direction:column;justify-content:center;padding:30px 0}
+ section:not(.hero)>.wrap{width:100%}
+}
+/* problems: equal heights */
+.five{align-items:stretch;margin-top:24px}
+#probList{display:flex;flex-direction:column}
+.prob{flex:1;padding:10px 4px}
+.pcardx{min-height:0;display:flex;flex-direction:column;padding:26px 28px;border-radius:14px}
+.pcardx::before{display:none}
+.pcardx .face{display:flex;flex-direction:column;flex:1}
+.face .watch{margin-top:auto}
+.flip{margin:18px 0}
+/* platform v3 */
+.pf2{display:grid;grid-template-columns:340px 1fr;gap:34px;align-items:center}
+.pf2 .sub{font-size:17px;margin-bottom:16px}
+.pf2 .pftabs{gap:7px}
+.pf2 .pftabs button{padding:9px 14px;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline}
+.pf2 .pftabs button small{grid-column:1/-1;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);font-weight:500}
+.pf2 .pftabs button b{font-size:15.5px}
+.pf2 .pftabs button span{font-size:13px}
+.pf2 .pftabs button.on small{color:#ffb98a}
+.pfr{min-width:0;display:flex;flex-direction:column;align-items:flex-end}
+.pfr .pfwin{width:min(100%,calc((100vh - 200px) * 1.77))}
+.pfr .illus{margin-top:10px;font-size:13px}
+@media(max-width:900px){.pf2{grid-template-columns:1fr}.pfr{align-items:stretch}.pfr .pfwin{width:100%}.pf2 .pftabs button{flex:0 0 210px}}
+/* integrations */
+#integrations .int{margin-top:18px;gap:40px}
+#hub{max-height:calc(100vh - 280px);width:100%}
+.ipanel{border:0!important;border-left:3px solid var(--orange)!important;border-radius:0 18px 18px 0!important;background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.03))!important;padding:24px 28px!important;min-height:0!important;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.iph{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.ipnav button{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:15px;cursor:pointer;margin-left:8px;transition:background .25s,border-color .25s}
+.ipnav button:hover{background:var(--orange);border-color:var(--orange)}
+.ipanel h3{margin:6px 0 6px!important}
+.ipanel p{margin-bottom:16px!important;font-size:15.5px!important}
+.ipl{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start;min-height:200px}
+.lc{display:flex;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:0 14px;height:60px;animation:fin .5s var(--ease) both;transition:transform .3s var(--ease)}
+.lc:hover{transform:translateY(-3px)}
+.lc .lg{width:74px;height:38px;display:grid;place-items:center;flex:none}
+.lc img{max-width:74px;max-height:32px;object-fit:contain}
+.lc .bd{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#113190,#2844C4);color:#fff;display:grid;place-items:center;font-weight:900;font-size:12.5px}
+.lc b{font-size:14px;font-weight:500;color:var(--dark);line-height:1.2}
+.ipanel .ipts{margin:16px 0 0!important}
+.ipdots{display:flex;gap:6px;margin-top:16px}
+.ipdots i{width:18px;height:3px;border-radius:2px;background:rgba(255,255,255,.25);transition:background .3s,width .3s}
+.ipdots i.on{background:var(--orange);width:34px}
+@media(max-width:520px){.ipl{grid-template-columns:1fr}}
+/* layers: example replaces the description, so nothing grows */
+.stack{gap:6px;margin-top:16px}
+.slab{padding:8px 16px}
+.stack.traced .slab.lit .tx p{display:none}
+.stack.traced .slab.lit .ex{max-height:80px;margin-top:0;font-size:15px;line-height:1.4}
+.slab .ex{font-family:inherit!important;font-style:normal}
+.slab.core .ex{color:#ffd2b3}
+.slab:not(.core) .ex{color:#a8420b}
+.fback{margin-top:12px}
+/* benefits */
+#value .outs{margin-top:16px}
+#value .oc{padding:16px 18px}
+#value .ben{margin-top:14px}
+#value .bc{padding:18px 22px}
+#value .viz{height:38px;margin-bottom:8px}
+#value .bc ul{margin-top:8px;display:flex;flex-wrap:wrap;gap:0 18px}
+#value .bc li{padding:3px 0;font-size:14.5px}
+#value .illus{margin-top:6px!important}
+/* queues */
+#queues .qmeta{margin-top:14px}
+#queues .punch{margin-top:16px}
+#queues .illus{margin-top:8px}
+/* contact */
+#contact .cform{padding:22px 24px}
+#contact textarea{min-height:0}
+
+/* ===== round 5b: tighter fits ===== */
+@media(min-width:900px) and (min-height:560px){section:not(.hero){padding:22px 0}}
+.brainwrap{height:clamp(260px,calc(100vh - 345px),440px)}
+#queues .q3{margin-top:10px}
+#queues .q3>div{padding:10px 8px}
+#queues .q3 .v{font-size:clamp(26px,2.6vw,36px)}
+.qgrid .tryit{padding:12px 16px;gap:6px;margin-top:12px}
+.qgrid .tryit label{margin-bottom:8px}
+#queues .punch{margin-top:12px}
+#queues .punch .illus{display:block;font-weight:400;font-size:13px;margin-top:4px}
+#hub{max-height:calc(100vh - 290px)}
+.ipdots{display:none}
+.ipl{min-height:0;gap:8px}
+.lc{height:54px}
+.ipanel .ipts{margin-top:12px!important}
+.layhead{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.layhead .sub{max-width:620px}
+.layhead .trace{flex:none;margin-top:0}
+.slab{padding:6px 16px}
+.slab .n{width:36px;height:36px;font-size:18px}
+@media(max-width:900px){.layhead{flex-direction:column;align-items:flex-start;gap:12px}}
+#value .viz{display:none}
+#value .oc{padding:14px 18px}
+#value .oc b{font-size:clamp(26px,2.6vw,36px)}
+#value .bc h3{margin:4px 0 8px}
+#contact .cform form{gap:10px}
+#contact .cform label{margin-bottom:0}
+
+/* round 5c */
+.brainwrap{height:clamp(250px,calc(100vh - 372px),440px)}
+.qgrid .tryit{grid-template-columns:1fr auto;align-items:center;gap:18px}
+.qgrid .tryit .out{text-align:right;font-size:20px}
+.pcardx{padding:22px 26px}
+.face h3{font-size:26px;margin:8px 0 10px}
+.flip{margin:14px 0}
+.flip>div{padding:12px 16px;font-size:14.5px}
+#value .outs{margin-top:12px}
+#value .ben{margin-top:10px}
+#queues .punch{margin-top:6px}#queues .qmeta{margin-top:10px}#queues .q3 .l{margin-top:4px}
+#queues .punch{font-size:clamp(17px,1.6vw,21px)}#queues .qlbl{margin-bottom:0}
+.brainwrap{height:clamp(250px,calc(100vh - 385px),460px)}
+#platform .wrap{max-width:1480px}
+.pfl{min-width:0}@media(max-width:900px){.pf2{grid-template-columns:minmax(0,1fr)!important;gap:18px}.pf2 .pftabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}.pf2 .pftabs button{flex:0 0 200px;scroll-snap-align:start;display:block}.pf2 .pftabs button span{display:block}}
+.pfcap{display:none}
+@media(max-width:700px){.hs em{display:none}.hs{width:26px;height:26px;font-size:12.5px}.pfcap{display:flex;gap:10px;align-items:flex-start;align-self:stretch;margin-top:12px;background:var(--dark);color:#fff;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.4;min-height:66px}.pfcap b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--orange);display:grid;place-items:center;font-size:12.5px}}
+@media(max-width:520px){.ipl{min-height:302px}}@media(min-width:521px) and (max-width:980px){.ipl{min-height:178px}}
 </style>
 </head>
 <body>
@@ -593,8 +715,7 @@ footer .foot{align-items:flex-start}
         <div class="tk"><div class="v" data-count="1300" data-sep="1">0</div><div class="l">ATOMIC TASKS</div><div class="box"><div class="v" data-count="60" data-suf="%">0</div><div class="l" style="margin:0">DON'T REQUIRE A PERSON</div></div></div>
       </div>
     </div></div>
-    <p class="punch rv">The opportunity was never the queue. It was the task beneath.</p>
-    <p class="illus" style="text-align:center">Illustrative, modeled on a 750,000-member plan.</p>
+    <p class="punch rv">The opportunity was never the queue. It was the task beneath.<small class="illus">Illustrative, modeled on a 750,000-member plan.</small></p>
   </div>
 </section>
 
@@ -616,24 +737,26 @@ footer .foot{align-items:flex-start}
       <span class="bnote onn" style="left:54%;top:60%">who decides what, with what evidence</span>
       <span class="bnote onn" style="left:50%;top:84%">patterns surfaced across the estate</span>
     </div>
-    <p class="illus">Illustrative, shaped for the average plan.</p>
   </div>
 </section>
 
 <!-- 5b SEE THE PLATFORM -->
 <section class="paper" id="platform">
-  <div class="wrap">
-    <span class="kick rv">SEE THE PLATFORM</span>
-    <h2 class="rv d1">One platform.<br>Every corner of the plan.</h2>
-    <p class="sub rv d2">Real PayerPulse screens. Pick an area, then select the numbered points to see what matters.</p>
-    <div class="pf rv">
-      <div class="pftabs" id="pftabs" role="tablist"></div>
+  <div class="wrap pf2">
+    <div class="pfl">
+      <span class="kick rv">SEE THE PLATFORM · CLAIMS</span>
+      <h2 class="rv d1">One claims operation.<br>Every role.</h2>
+      <p class="sub rv d2">Real PayerPulse screens, from the executive view to the analyst's worklist. Pick a role, then select the numbered points.</p>
+      <div class="pftabs rv d3" id="pftabs" role="tablist"></div>
+    </div>
+    <div class="pfr rv">
       <div class="pfwin">
-        <div class="pfbar"><i></i><i></i><i></i><span id="pfurl">PayerPulse · Cascadia Health</span></div>
+        <div class="pfbar"><i></i><i></i><i></i><span id="pfurl">PayerPulse · Claims</span></div>
         <div class="pfview"><img id="pfimg" alt=""><div id="pfhot"></div></div>
       </div>
+      <p class="pfcap" id="pfcap" aria-live="polite">Tap a numbered point to see what it shows.</p>
+      <p class="illus">Product screens with sample data for a fictional health plan.</p>
     </div>
-    <p class="illus">Product screens with sample data for a fictional health plan.</p>
   </div>
 </section>
 
@@ -642,12 +765,11 @@ footer .foot{align-items:flex-start}
   <div class="wrap">
     <span class="kick rv">INTEGRATIONS &amp; PARTNERS</span>
     <h2 class="rv d1">Connects to everything.<br>Locked to nothing.</h2>
-    <p class="sub rv d2">Open to the AI agents, healthcare standards and platforms you already use. Pick an area to see what PayerPulse works with.</p>
+    <p class="sub rv d2">Open to the AI agents, healthcare standards and platforms you already use. Pick an area.</p>
     <div class="int">
       <svg id="hub" viewBox="0 0 560 560" class="rv" role="img" aria-label="PayerPulse at the center of its integration ecosystem"></svg>
       <div class="ipanel rv d2" id="ipanel" aria-live="polite"></div>
     </div>
-    <p class="illus">Product names and logos are trademarks of their respective owners.</p>
   </div>
 </section>
 
@@ -655,15 +777,15 @@ footer .foot{align-items:flex-start}
 <section class="paper" id="layers">
   <div class="wrap">
     <span class="kick rv">THE PLATFORM, LAYER BY LAYER</span>
-    <h2 class="rv d1">Five layers.<br>One intelligent platform.</h2>
-    <p class="sub rv d2">Your systems stay at the bottom. AI runs the work at the top. The three layers in between are what make it intelligent.</p>
-    <button class="trace rv d2" id="traceBtn" onclick="trace()"><i>▶</i><span>Follow one prior authorization through the layers</span></button>
+    <h2 class="rv d1">Five layers. One intelligent platform.</h2>
+    <div class="layhead"><p class="sub rv d2" id="laySub">Your systems stay at the bottom. AI runs the work at the top. The three layers in between make it intelligent.</p>
+    <button class="trace rv d2" id="traceBtn" onclick="trace()"><i>▶</i><span>Follow one urgent prior authorization through the layers</span></button></div>
     <div class="stack rv" id="stack">
-      <div class="slab s1"><span class="n">1</span><span class="ic" aria-hidden="true">⚙</span><div class="nm"><b>AI-native operations</b><i>where the work gets done</i></div><div class="tx"><p>Claims, eligibility, pharmacy, care management and payments, run by AI agents and people side by side.</p><em class="ex">The request is approved on criteria, or routed to a nurse with everything prepared, in minutes.</em></div><span class="sd">AI agents and people</span></div>
-      <div class="slab s2 core"><span class="n">2</span><span class="ic" aria-hidden="true">📘</span><div class="nm"><b>Domain intelligence</b><i>Domain Harness</i></div><div class="tx"><p>Knows the business of a health plan: skills, playbooks, policies and guardrails.</p><em class="ex">Knows the clinical criteria and the plan's medical policy for this service.</em></div></div>
-      <div class="slab s3 core"><span class="n">3</span><span class="ic" aria-hidden="true">🏛</span><div class="nm"><b>Organizational context</b><i>Intelligent Context Framework</i></div><div class="tx"><p>Knows how your plan works: your rules, your teams and your history.</p><em class="ex">Knows this plan's turnaround commitment and which team owns the case.</em></div></div>
-      <div class="slab s4 core"><span class="n">4</span><span class="ic" aria-hidden="true">📡</span><div class="nm"><b>Operations intelligence</b><i>Sensors</i></div><div class="tx"><p>Sees every task as it happens, through process, task and conversation mining.</p><em class="ex">Sees the request arrive by portal, fax or FHIR, and every step after it.</em></div></div>
-      <div class="slab s5"><span class="n">5</span><span class="ic" aria-hidden="true">🗄</span><div class="nm"><b>Systems of record</b><i>data and transactions</i></div><div class="tx"><p>Your core administration, CRM and data platforms.</p><em class="ex">Member, provider and claim data stay in your core admin system.</em></div><span class="sd">Your systems stay</span></div>
+      <div class="slab s1"><span class="n">1</span><span class="ic" aria-hidden="true">⚙</span><div class="nm"><b>AI-native operations</b><i>where the work gets done</i></div><div class="tx"><p>Claims, eligibility, pharmacy, care management and payments, run by AI agents and people side by side.</p><em class="ex">An agent asks the provider for the notes through the portal, then approves on criteria within hours. A nurse steps in only if the criteria aren't met.</em></div><span class="sd">AI agents and people</span></div>
+      <div class="slab s2 core"><span class="n">2</span><span class="ic" aria-hidden="true">📘</span><div class="nm"><b>Domain intelligence</b><i>Domain Harness</i></div><div class="tx"><p>Knows the business of a health plan: skills, playbooks, policies and guardrails.</p><em class="ex">Applies the knee MRI clinical criteria and the CMS timeliness rules, and notices the conservative-therapy notes are missing.</em></div></div>
+      <div class="slab s3 core"><span class="n">3</span><span class="ic" aria-hidden="true">🏛</span><div class="nm"><b>Organizational context</b><i>Intelligent Context Framework</i></div><div class="tx"><p>Knows how your plan works: your rules, your teams and your history.</p><em class="ex">Knows your plan escalates Medicare requests at 48 hours, that MRIs go to the outpatient imaging team, and this provider's history.</em></div></div>
+      <div class="slab s4 core"><span class="n">4</span><span class="ic" aria-hidden="true">📡</span><div class="nm"><b>Operations intelligence</b><i>Sensors</i></div><div class="tx"><p>Sees every task as it happens, through process, task and conversation mining.</p><em class="ex">Spots the fax as it lands, turns it into structured data, and sees it is already 46 hours old.</em></div></div>
+      <div class="slab s5"><span class="n">5</span><span class="ic" aria-hidden="true">🗄</span><div class="nm"><b>Systems of record</b><i>data and transactions</i></div><div class="tx"><p>Your core administration, CRM and data platforms.</p><em class="ex">Pulls the member's eligibility and benefits, and the provider's network status, from your core admin system.</em></div><span class="sd">Your systems stay</span></div>
       <div class="brk" id="brk" aria-hidden="true"><span>PayerPulse</span></div>
     </div>
     <p class="fback rv"><i>↻</i> Every decision feeds back into the middle layers, so PayerPulse gets smarter with use.</p>
@@ -689,12 +811,12 @@ footer .foot{align-items:flex-start}
 <section class="bp" id="approach">
   <div class="wrap">
     <span class="kick rv">HOW WE WORK WITH YOU</span>
-    <h2 class="rv d1">From first conversation<br>to first results in 90 days.</h2>
+    <h2 class="rv d1">Up and running on your data<br>in about 90 days.</h2>
     <p class="sub rv d2">One Firstsource team from design to day-to-day operation. No hand-offs between consultants, integrators and operators.</p>
     <div class="tline rv" id="tline">
       <div class="track2"><i></i></div>
       <div class="st2"><span class="dot2">1</span><em>Weeks 1 to 4</em><b>Design together</b><p>We map your operation, choose the first processes and agree the outcomes with you.</p></div>
-      <div class="st2"><span class="dot2">2</span><em>Weeks 5 to 12</em><b>Build on what you run</b><p>We connect PayerPulse to your systems and put the first AI-powered process live, inside 90 days.</p></div>
+      <div class="st2"><span class="dot2">2</span><em>Weeks 5 to 12</em><b>Build on what you run</b><p>We connect PayerPulse to your systems and have it running on your own data, in about 90 days.</p></div>
       <div class="st2"><span class="dot2">3</span><em>Ongoing</em><b>Run and improve</b><p>We run it with you. AI takes on more as it proves itself, one task at a time.</p></div>
     </div>
   </div>
@@ -709,7 +831,7 @@ footer .foot{align-items:flex-start}
     <div class="outs rv">
       <div class="oc"><b>30–50%</b><span>lower average handle time within 12 to 16 weeks</span></div>
       <div class="oc"><b>Up to 40%</b><span>fewer handoffs between departments</span></div>
-      <div class="oc"><b>90 days</b><span>to your first AI-powered process, live</span></div>
+      <div class="oc"><b>~90 days</b><span>to PayerPulse running on your own data</span></div>
       <div class="oc"><b>~60%</b><span>of tasks that need no person at all</span></div>
     </div>
     <p class="illus" style="margin-top:8px">Outcomes we target. Based on modeled results; actual results vary by plan.</p>
@@ -751,10 +873,9 @@ footer .foot{align-items:flex-start}
         <input type="hidden" name="_subject" id="csubj" value="PayerPulse website: Product demo">
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="two"><label>First name<input name="first_name" required autocomplete="given-name"></label><label>Last name<input name="last_name" required autocomplete="family-name"></label></div>
-        <label>Work email<input type="email" name="email" required autocomplete="email"></label>
-        <div class="two"><label>Organization<input name="organization" required autocomplete="organization"></label><label>Job title<input name="title" autocomplete="organization-title"></label></div>
-        <label>How can we help?<select name="topic" id="topic"><option>Product demo</option><option>Solution inquiry</option><option>Partnership</option><option>Pricing and commercial</option><option>Question for the team</option><option>General inquiry</option></select></label>
-        <label>Message<textarea name="message" id="cmsg" rows="4" placeholder="Tell us a little about your plan and what you'd like to see."></textarea></label>
+        <div class="two"><label>Work email<input type="email" name="email" required autocomplete="email"></label><label>Organization<input name="organization" required autocomplete="organization"></label></div>
+        <div class="two"><label>Job title<input name="title" autocomplete="organization-title"></label><label>How can we help?<select name="topic" id="topic"><option>Product demo</option><option>Solution inquiry</option><option>Partnership</option><option>Pricing and commercial</option><option>Question for the team</option><option>General inquiry</option></select></label></div>
+        <label>Message<textarea name="message" id="cmsg" rows="3" placeholder="Tell us a little about your plan and what you'd like to see."></textarea></label>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this inquiry.</label>
         <button class="btn btn-o" type="submit" style="justify-content:center">Send <span class="arr">→</span></button>
         <p class="ferr" id="ferr">Sorry, your message didn't go through. Please try again in a moment.</p>
@@ -812,7 +933,7 @@ const FAQ=[
  {top:1,q:'Do we have to replace our core admin system?',k:['core admin','core system','facets','qnxt','healthedge','trizetto','rip and replace','rip out','migrate','migration','existing system','replace our system','replace core','replace our core'],a:'No. Your core administration platform stays. PayerPulse runs across the systems you already have and makes them reachable. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
  {top:1,q:'What does it connect to?',k:['connect','integrat','api','mcp','a2a','fhir','x12','hl7','salesforce','servicenow','standard','edi'],a:'PayerPulse connects through open APIs and the protocols AI agents use, including MCP and A2A, plus healthcare standards such as HL7 FHIR, Da Vinci and X12 EDI. It works alongside core admin, CRM, data and contact center platforms.',go:'#integrations'},
  {q:'Which AI models does it use?',k:['model','llm','openai','anthropic','azure','bedrock','vertex','gpt','claude','key','lock-in','lock in'],a:'You choose. PayerPulse works with many AI providers and you can pick per workload. Your key, your tenancy, your invoice: you hold the model accounts, inside boundaries you control.',go:'#integrations'},
- {top:1,q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'The first AI-powered process can be live inside 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
+ {top:1,q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'PayerPulse can be up and running on your own data in about 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
  {q:'How is the AI governed and kept safe?',k:['safe','govern','risk','drift','control','human','oversight','trust','audit'],a:'Autonomy is earned task by task, on evidence, and can be taken back. People stay in, on or above the loop depending on the task. Drift is managed with seven controls, including deliberately fixing things that should never be learned, like statutory clocks and benefit calculations.',go:'#approach'},
  {top:1,q:'How is it different from other AI solutions?',k:['different','competitor','versus',' vs','point solution','unique','why payerpulse'],a:'Most AI products add another system. PayerPulse is one platform across what you already run, open to any partner and any model, and Firstsource designs, builds and runs it with you.',v:'v5'},,
  {top:1,q:'Can I see the platform?',k:['see the platform','screens','screenshot','show me','look like','interface','ui'],a:'Yes. The "See the platform" section shows real PayerPulse screens, and our team can walk you through it live, shaped around your plan.',go:'#platform'},
@@ -934,27 +1055,27 @@ addEventListener('resize',layoutB);layoutB();
 
 /* see the platform */
 const PF=[
- {t:'Plan Command Center',d:'The whole plan on one page.',img:'command-center',spots:[[44,47,'Members, admin cost, loss ratio, care gaps and AI success rate, live for the whole plan.'],[27,68,'Work tracked task by task: how much machines finish, and how fast.'],[9,52,'Every department of the plan in one place, from front office to back office.'],[42,3,'Switch between lines of business: commercial, Medicare, Medicaid and more.']]},
- {t:'Claims',d:'Every claim from receipt to payment.',img:'claims',spots:[[42,33,'Who does the work, and how much human oversight each step has.'],[58,52,'Today\'s throughput, split between people and AI.'],[33,82,'Findings tell the team what needs a decision, such as claims about to accrue interest.'],[80,82,'Outcomes against target, for the plan and for each team.']]},
- {t:'Prior authorization',d:'Utilization management, faster and fairer.',img:'utilization',spots:[[43,57,'Requests arriving by portal, fax and electronic prior authorization (FHIR).'],[37,78,'Straightforward requests approved on clinical criteria, with no clinician needed.'],[51,33,'Human in the loop: clinicians decide every case that needs judgment.']]},
- {t:'Payment integrity',d:'Stop leakage before and after payment.',img:'payment-integrity',spots:[[50,50,'Recoveries, leakage and hit rate across every reviewed claim.'],[42,65,'Accuracy watched both ways: claims flagged wrongly, and claims missed.'],[38,82,'Savings trends, month by month.']]},
- {t:'Member & provider experience',d:'Every interaction, with full context.',img:'member-experience',spots:[[43,57,'Calls, chat, portal and secure messages in one console.'],[90,57,'Shows when the answer is waiting on claims, UM or billing, so nothing falls through.'],[43,77,'First-contact resolution tracked against target, every day.']]}];
-$('#pftabs').innerHTML=PF.map((x,i)=>`<button role="tab" data-i="${i}"><b>${x.t}</b><span>${x.d}</span></button>`).join('');
-function pfShow(i){const x=PF[i],img=$('#pfimg');$$('#pftabs button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
- img.classList.add('out');setTimeout(()=>{img.src=`assets/screens/${x.img}.jpg`;img.alt=`PayerPulse ${x.t} screen`;img.onload=()=>img.classList.remove('out');
-  $('#pfhot').innerHTML=x.spots.map((sp,k)=>`<button class="hs" style="left:${sp[0]}%;top:${Math.min(94,sp[1]*1.111)}%" aria-label="Point ${k+1}"><span>${k+1}</span><em class="${sp[0]>60?'l':''} ${sp[1]>62?'u':''}">${sp[2]}</em></button>`).join('')},RM?0:180)}
+ {r:'Executive',t:'Claims overview',d:'The whole operation at a glance.',img:'claims-overview',spots:[[18,61,'Open inventory, approvals waiting, claims accruing interest and prompt-pay deadlines, live.'],[49,79,'Today\'s output, split between people and AI.'],[32,36,'Who runs each step: Firstsource teams, PayerPulse orchestration, and human approval where it matters.'],[8,90,'Findings tell leaders what needs a decision, such as claims about to accrue interest.']]},
+ {r:'Impact analysis',t:'Why the work exists',d:'Root causes across departments.',img:'claims-impact',spots:[[38,62,'Failure demand: 40% of this work was caused by something that went wrong upstream.'],[61,62,'Work this area creates for other departments, so it can be fixed at the source.'],[45,91,'Each insight names the root cause and the fix, such as loading a rate before its effective date.'],[27,10,'Trace work upstream and downstream, by root cause or by module.']]},
+ {r:'Supervisor',t:'Team performance',d:'Every team against target.',img:'claims-team',spots:[[49,58,'Productivity, quality and service level, each against target.'],[30,79,'Every claims team side by side on productivity, handle time, quality and SLA.'],[66,75,'The best result on each measure is highlighted, so supervisors know who to learn from.']]},
+ {r:'Frontline analyst',t:'My worklist',d:'Today\'s claims, ranked for me.',img:'claims-worklist',spots:[[12,58,'Each analyst sees their own day: completed, handle time and what is waiting.'],[80,68,'Ranked by interest exposure, prompt-pay deadline and value, so the costliest work comes first.'],[14,74,'One click to what matters now: accruing interest, due in 5 days, high-value claims.'],[45,86,'AI recommends the decision and explains why. The analyst decides.']]},
+ {r:'AI agents',t:'AI at work',d:'What AI finished, and what it passed on.',img:'claims-agents',spots:[[38,54,'Routine payments completed by AI, with no person involved.'],[61,54,'Denials and high-value claims always go to an analyst.'],[15,77,'Each agent shows its volume, routing accuracy and how much it completes.'],[93,68,'People can pause any agent at any time.']]}];
+$('#pftabs').innerHTML=PF.map((x,i)=>`<button role="tab" data-i="${i}"><small>${x.r}</small><b>${x.t}</b><span>${x.d}</span></button>`).join('');
+function pfShow(i){const x=PF[i],img=$('#pfimg');$$('#pftabs button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});$('#pfurl').textContent=`PayerPulse · Claims · ${x.r} view`;$('#pfcap').textContent='Tap a numbered point to see what it shows.';
+ img.classList.add('out');setTimeout(()=>{img.onload=()=>img.classList.remove('out');img.src=`assets/screens/${x.img}.jpg`;img.alt=`PayerPulse claims screen, ${x.r} view`;if(img.complete)img.classList.remove('out');
+  $('#pfhot').innerHTML=x.spots.map((sp,k)=>`<button class="hs" style="left:${sp[0]}%;top:${sp[1]}%" aria-label="Point ${k+1}"><span>${k+1}</span><em class="${sp[0]>60?'l':''} ${sp[1]>62?'u':''}">${sp[2]}</em></button>`).join('')},RM?0:180)}
 $$('#pftabs button').forEach(b=>b.addEventListener('click',()=>pfShow(+b.dataset.i)));
-$('#pfhot').addEventListener('click',e=>{const h=e.target.closest('.hs');if(!h)return;const on=h.classList.contains('on');$$('.hs').forEach(x=>x.classList.remove('on'));if(!on)h.classList.add('on')});
+$('#pfhot').addEventListener('click',e=>{const h=e.target.closest('.hs');if(!h)return;const on=h.classList.contains('on');$$('.hs').forEach(x=>x.classList.remove('on'));if(!on)h.classList.add('on');$('#pfcap').innerHTML=on?'Tap a numbered point to see what it shows.':`<b>${h.textContent.trim()[0]}</b>${h.querySelector('em').textContent}`});
 pfShow(0);PF.forEach(x=>{const im=new Image();im.src=`assets/screens/${x.img}.jpg`});
 
 /* five layers: bracket and trace */
 function layoutStack(){const st=$('#stack'),a=st.querySelector('.s2'),b=st.querySelector('.s4'),k=$('#brk');if(!a||!b)return;
  if(innerWidth<900){k.style.display='none';return}k.style.display='';k.style.top=a.offsetTop+'px';k.style.height=(b.offsetTop+b.offsetHeight-a.offsetTop)+'px'}
 addEventListener('resize',layoutStack);layoutStack();
-let traceT=[];
+let traceT=[];const LAYSUB=$('#laySub').textContent;
 function trace(){const st=$('#stack'),btn=$('#traceBtn');traceT.forEach(clearTimeout);traceT=[];
- if(st.classList.contains('traced')){st.classList.remove('traced');$$('.slab').forEach(x=>x.classList.remove('lit'));btn.querySelector('span').textContent='Follow one prior authorization through the layers';btn.querySelector('i').textContent='▶';setTimeout(layoutStack,500);return}
- st.classList.add('traced');btn.querySelector('span').textContent='Hide the example';btn.querySelector('i').textContent='✕';
+ if(st.classList.contains('traced')){st.classList.remove('traced');$$('.slab').forEach(x=>x.classList.remove('lit'));btn.querySelector('span').textContent='Follow one urgent prior authorization through the layers';btn.querySelector('i').textContent='▶';$('#laySub').textContent=LAYSUB;setTimeout(layoutStack,500);return}
+ st.classList.add('traced');$('#laySub').textContent='A provider faxes a prior authorization for a knee MRI. The member is on Medicare Advantage, and the clock is already running. Read from the bottom up.';btn.querySelector('span').textContent='Hide the example';btn.querySelector('i').textContent='✕';
  ['.s5','.s4','.s3','.s2','.s1'].forEach((c,k)=>traceT.push(setTimeout(()=>{st.querySelector(c).classList.add('lit');layoutStack()},RM?0:k*550)));
  traceT.push(setTimeout(layoutStack,RM?50:3200))}
 
@@ -977,7 +1098,8 @@ const INT=[
  $$('#hub .node').forEach(n=>{const go=()=>{selInt(+n.dataset.i);clearInterval(iT)};n.addEventListener('click',go);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})})})();
 let iI=0,iT;
 function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));$$('#hub .pk').forEach((f,k)=>f.classList.toggle('on',k===i));
- $('#ipanel').innerHTML=`<span class="ik">${String(i+1).padStart(2,'0')} / ${String(INT.length).padStart(2,'0')}</span><h3>${it.t}</h3><p>${it.p}</p><ul class="ipts">${(it.pts||[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="logos">${it.items.map((x,k)=>`<div class="lt2" style="animation-delay:${k*60}ms">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}<b>${x.n}</b></div>`).join('')}</div>`}
+ const N=INT.length;$('#ipanel').innerHTML=`<div class="iph"><span class="ik">${String(i+1).padStart(2,'0')} / ${String(N).padStart(2,'0')} · ${it.k.toUpperCase()}</span><span class="ipnav"><button onclick="stepInt(-1)" aria-label="Previous area">←</button><button onclick="stepInt(1)" aria-label="Next area">→</button></span></div><h3>${it.t}</h3><p>${it.p}</p><div class="ipl">${it.items.map((x,k)=>`<div class="lc" style="animation-delay:${k*60}ms"><span class="lg">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}</span><b>${x.n}</b></div>`).join('')}</div><ul class="ipts">${(it.pts||[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="ipdots">${INT.map((_,k)=>`<i class="${k===i?'on':''}"></i>`).join('')}</div>`}
+function stepInt(d){clearInterval(iT);selInt((iI+d+INT.length)%INT.length)}
 selInt(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4600);o.disconnect()}},{threshold:.4}).observe($('#hub'));
 
 document.fonts&&document.fonts.ready.then(()=>{layoutP();layoutB()});
