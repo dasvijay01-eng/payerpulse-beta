@@ -22,12 +22,12 @@ button{font-family:inherit}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1220px;margin:0 auto;padding:0 28px}
 h1,h2,h3{font-weight:900;line-height:.98;letter-spacing:-.01em}
-h2{font-size:clamp(36px,5.2vw,72px);text-transform:uppercase;color:var(--bright);margin-bottom:18px}
+h2{font-size:clamp(28px,3.4vw,48px);text-transform:uppercase;color:var(--bright);margin-bottom:12px}
 h3{font-weight:700}
 .it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
-.sub{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.9vw,24px);color:#3b4166;max-width:780px}
-.kick{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.14em;color:var(--orange);margin-bottom:18px}
-section{padding:130px 0;position:relative;overflow:hidden}
+.sub{font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.5vw,20px);color:#3b4166;max-width:780px}
+.kick{display:inline-block;font-size:12.5px;font-weight:500;letter-spacing:.14em;color:var(--orange);margin-bottom:10px}
+section{padding:62px 0;position:relative;overflow:hidden}
 .illus{font-family:var(--serif);font-style:italic;font-size:14px;color:#8a90ad;margin-top:20px}
 
 /* blueprint surfaces */
@@ -79,8 +79,8 @@ header.hide{transform:translateY(-110%)}
 @media(max-width:560px){.brand span{font-size:17px}.nav .btn{padding:9px 12px;font-size:13px}.osbar small{display:none}.osbar{font-size:20px}}
 
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 90px}
-.hero .def{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:26px;margin-bottom:44px}
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 0 48px}
+.hero .def{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:18px;margin-bottom:30px}
 .hero .def .w{font-size:15px;letter-spacing:.12em}
 .hero .def .w .it{display:block;font-size:22px;letter-spacing:0;margin-top:4px;color:rgba(255,255,255,.85)}
 .tl{position:relative;height:70px}
@@ -89,7 +89,7 @@ header.hide{transform:translateY(-110%)}
 .tl .al{position:absolute;right:0;bottom:-26px;font-size:13px;letter-spacing:.12em}
 .tl .al .it{letter-spacing:0;font-size:15px}
 @media(max-width:760px){.hero .def{grid-template-columns:1fr;gap:14px}}
-.hero h1{font-size:clamp(46px,7.6vw,116px);text-transform:uppercase;color:#fff;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,5.3vw,78px);text-transform:uppercase;color:#fff;margin-bottom:28px}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
 .hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1.1s var(--ease) forwards}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.1s}.hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
@@ -97,9 +97,9 @@ header.hide{transform:translateY(-110%)}
 @keyframes up{to{transform:none}}
 .fade{opacity:0;transform:translateY(16px);animation:fin .9s var(--ease) forwards}
 @keyframes fin{to{opacity:1;transform:none}}
-.hero .sub{color:rgba(255,255,255,.9);margin-bottom:36px;animation-delay:.6s}
+.hero .sub{color:rgba(255,255,255,.9);margin-bottom:26px;animation-delay:.6s}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;animation-delay:.8s}
-.chipsrow{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:54px;font-size:15px;color:rgba(255,255,255,.85);animation-delay:1s}
+.chipsrow{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:15px;color:rgba(255,255,255,.85);animation-delay:1s}
 .chipsrow span::before{content:"✓";color:var(--orange);font-weight:700;margin-right:8px}
 
 /* reveal */
@@ -108,38 +108,38 @@ header.hide{transform:translateY(-110%)}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
 
 /* pilots -> OS */
-.stage{position:relative;height:560px;margin-top:50px}
+.stage{position:relative;height:390px;margin-top:22px}
 .pcard{position:absolute;left:0;top:0;width:118px;height:84px;border:2px dashed rgba(255,255,255,.75);display:grid;place-items:center;text-align:center;font-weight:700;font-size:15px;line-height:1.1;transition:transform 1.2s var(--ease),border-color .6s,background .6s}
 .stage.os .pcard{border-style:solid;border-color:#fff;background:rgba(255,255,255,.08)}
-.osbar{position:absolute;left:0;right:0;top:300px;height:74px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(20px,3vw,34px);letter-spacing:.02em;opacity:0;transform:scaleX(.6);transition:opacity .8s .3s,transform 1s .3s var(--ease);background:rgba(255,255,255,.06)}
+.osbar{position:absolute;left:0;right:0;top:196px;height:60px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(20px,3vw,34px);letter-spacing:.02em;opacity:0;transform:scaleX(.6);transition:opacity .8s .3s,transform 1s .3s var(--ease);background:rgba(255,255,255,.06)}
 .osbar small{position:absolute;right:16px;top:10px;font-family:var(--serif);font-style:italic;font-weight:400;font-size:14px}
 .osbar::after{content:"✓";position:absolute;right:-2px;top:-2px;bottom:-2px;width:34px;background:var(--orange);display:grid;place-items:center;font-size:18px}
 .stage.os .osbar{opacity:1;transform:none}
-.offices{position:absolute;left:0;right:0;top:420px;display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid rgba(255,255,255,.6);opacity:0;transform:translateY(20px);transition:opacity .8s .7s,transform .8s .7s var(--ease)}
+.offices{position:absolute;left:0;right:0;top:300px;display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid rgba(255,255,255,.6);opacity:0;transform:translateY(20px);transition:opacity .8s .7s,transform .8s .7s var(--ease)}
 .stage.os .offices{opacity:1;transform:none}
 .offices div{padding:16px 20px;border-right:1px solid rgba(255,255,255,.3);font-size:14px;color:rgba(255,255,255,.85)}
 .offices div:last-child{border:0}
 .offices b{display:block;color:#fff;font-size:15px;letter-spacing:.06em;margin-bottom:4px}
-.osnotes{position:absolute;left:0;right:0;top:384px;display:flex;justify-content:space-around;font-family:var(--serif);font-style:italic;font-size:14px;opacity:0;transition:opacity .8s .9s}
+.osnotes{position:absolute;left:0;right:0;top:266px;display:flex;justify-content:space-around;font-family:var(--serif);font-style:italic;font-size:14px;opacity:0;transition:opacity .8s .9s}
 .stage.os .osnotes{opacity:1}
-.seg{display:inline-flex;border:1.5px solid rgba(255,255,255,.6);border-radius:4px;overflow:hidden;margin-top:26px}
+.seg{display:inline-flex;border:1.5px solid rgba(255,255,255,.6);border-radius:4px;overflow:hidden;margin-top:16px}
 .seg button{background:transparent;border:0;color:#fff;padding:12px 20px;font-size:15px;font-weight:500;cursor:pointer;transition:background .3s,color .3s}
 .seg button.on{background:#fff;color:var(--bright)}
 @media(max-width:760px){.stage{height:640px}.osbar{top:390px}.osnotes{display:none}.offices{top:490px;grid-template-columns:1fr}.offices div{border-right:0;border-bottom:1px solid rgba(255,255,255,.3);padding:10px 14px}}
 
 /* five problems */
-.five{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:56px;align-items:start}
+.five{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:36px;align-items:start}
 @media(max-width:960px){.five{grid-template-columns:1fr}}
-.prob{display:flex;gap:24px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1.5px solid rgba(40,68,196,.25);padding:20px 4px;cursor:pointer;color:var(--ink)}
+.prob{display:flex;gap:20px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1.5px solid rgba(40,68,196,.25);padding:14px 4px;cursor:pointer;color:var(--ink)}
 .prob:last-child{border-bottom:1.5px solid rgba(40,68,196,.25)}
-.prob .n{font-size:54px;font-weight:900;color:rgba(40,68,196,.25);line-height:1;min-width:76px;transition:color .3s}
+.prob .n{font-size:40px;font-weight:900;color:rgba(40,68,196,.25);line-height:1;min-width:76px;transition:color .3s}
 .prob .tx b{display:block;font-size:19px}
 .prob .tx span{font-size:15px;color:#5a6080}
 .prob.on .n{color:var(--bright)}
 .prob.on{background:linear-gradient(90deg,rgba(40,68,196,.06),transparent)}
 .prob .tick{margin-left:auto;color:var(--orange);font-size:22px;opacity:0;transition:opacity .3s}
 .prob.on .tick{opacity:1}
-.pcardx{position:sticky;top:110px;border:2px solid var(--bright);padding:40px;background:#fff;min-height:440px}
+.pcardx{position:sticky;top:100px;border:2px solid var(--bright);padding:32px;background:#fff;min-height:360px}
 .pcardx::before{content:"";position:absolute;top:-2px;right:-2px;width:40px;height:40px;background:linear-gradient(225deg,#fff 50%,var(--bright) 50%)}
 .face{transition:opacity .4s,transform .5s var(--ease)}
 .face.out{opacity:0;transform:translateY(14px)}
@@ -157,16 +157,16 @@ header.hide{transform:translateY(-110%)}
 .watch:hover i{transform:scale(1.12)}
 
 /* queue vs task */
-.qlbl{display:inline-block;border:1.5px solid #fff;border-radius:6px;padding:6px 14px;font-weight:700;letter-spacing:.06em;font-size:14px;margin:40px 0 18px}
+.qlbl{display:inline-block;border:1.5px solid #fff;border-radius:6px;padding:5px 12px;font-weight:700;letter-spacing:.06em;font-size:13px;margin:26px 0 14px}
 .qbar{position:relative;height:64px;background:linear-gradient(90deg,rgba(255,255,255,.12),rgba(108,177,219,.55));border:1px solid rgba(255,255,255,.4)}
 .qbar .work{position:absolute;right:0;top:0;bottom:0;width:6px;background:var(--orange);transition:width .3s}
 .qbar .walls{position:absolute;left:4%;right:30%;bottom:-16px;display:flex;justify-content:space-between}
 .qbar .walls i{width:1px;height:14px;background:rgba(255,255,255,.6)}
 .qmeta{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.1em;margin-top:24px;color:rgba(255,255,255,.75)}
 .q3{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid rgba(255,255,255,.3)}
-.q3>div{padding:24px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.3)}
+.q3>div{padding:16px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.3)}
 .q3>div:last-child{border:0}
-.q3 .v{font-size:clamp(36px,4.6vw,58px);font-weight:900;line-height:1}
+.q3 .v{font-size:clamp(28px,3.2vw,42px);font-weight:900;line-height:1}
 .q3 .l{font-size:13px;letter-spacing:.12em;margin-top:6px;color:rgba(255,255,255,.75)}
 .tryit{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.5);padding:24px 28px;margin-top:20px}
 .tryit label{font-weight:500;display:block;margin-bottom:12px}
@@ -178,16 +178,23 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;heigh
 input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--orange);border:4px solid #fff}
 .tasklvl{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;margin-top:10px}
 @media(max-width:860px){.tasklvl{grid-template-columns:1fr}}
-#dots{width:100%;height:280px;display:block}
+.qgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
+.qgrid .tasklvl{grid-template-columns:1fr 170px;gap:16px}
+.qgrid .tryit{grid-template-columns:1fr;gap:10px;padding:16px 18px}
+.qgrid .tryit .out{text-align:left;font-size:22px;min-width:0}
+.qgrid .q3{margin-top:18px}
+.qbar{height:48px}
+@media(max-width:960px){.qgrid{grid-template-columns:1fr;gap:10px}}
+#dots{width:100%;height:190px;display:block}
 .tk{text-align:center}
-.tk .v{font-size:clamp(56px,7vw,96px);font-weight:900;line-height:1}
+.tk .v{font-size:clamp(40px,4.6vw,64px);font-weight:900;line-height:1}
 .tk .l{letter-spacing:.12em;font-weight:700;margin-bottom:20px}
 .tk .box{border:2px solid var(--orange);border-radius:10px;padding:18px;display:inline-block}
-.tk .box .v{color:var(--orange);font-size:clamp(48px,5.4vw,72px)}
-.punch{font-size:clamp(20px,2.2vw,28px);font-weight:700;margin-top:40px;text-align:center}
+.tk .box .v{color:var(--orange);font-size:clamp(36px,4vw,54px)}
+.punch{font-size:clamp(18px,1.8vw,24px);font-weight:700;margin-top:24px;text-align:center}
 
 /* apps -> brain */
-.brainwrap{position:relative;height:520px;margin-top:40px;border:1.5px solid rgba(40,68,196,.15);background:#fff}
+.brainwrap{position:relative;height:340px;margin-top:18px;border:1.5px solid rgba(40,68,196,.15);background:#fff}
 #brainSvg{position:absolute;inset:0;width:100%;height:100%}
 .app{position:absolute;width:34px;height:34px;border-radius:8px;border:1.5px dashed rgba(40,68,196,.45);transition:transform 1.2s var(--ease),border-color .6s,background .6s}
 .app.c1{background:rgba(40,68,196,.85);border:0}.app.c2{background:rgba(223,96,20,.85);border:0}.app.c3{background:rgba(108,177,219,.6);border:0}.app.c4{background:rgba(30,34,71,.85);border:0}
@@ -199,21 +206,21 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .bnote{position:absolute;font-family:var(--serif);font-style:italic;font-size:15px;color:#3b4166;background:rgba(255,255,255,.9);padding:2px 6px;transition:opacity .6s}
 .brainwrap.on .bnote.off,.brainwrap:not(.on) .bnote.onn{opacity:0}
 #brainSvg path{fill:none;stroke:rgba(40,68,196,.35);stroke-width:1.2;stroke-dasharray:4 4}
-.bseg{display:inline-flex;border:1.5px solid var(--bright);border-radius:4px;overflow:hidden;margin-top:24px}
+.bseg{display:inline-flex;border:1.5px solid var(--bright);border-radius:4px;overflow:hidden;margin-top:14px}
 .bseg button{background:#fff;border:0;color:var(--bright);padding:12px 20px;font-size:15px;font-weight:500;cursor:pointer;transition:background .3s,color .3s}
 .bseg button.on{background:var(--bright);color:#fff}
 @media(max-width:700px){.brainwrap{height:600px}.brain{right:50%;margin-right:-80px;top:auto;bottom:20px;margin-top:0;width:160px;height:150px}.bnote{display:none}}
 
 /* integrations */
-.int{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center;margin-top:56px}
+.int{display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:center;margin-top:30px}
 @media(max-width:980px){.int{grid-template-columns:1fr}}
-#hub{width:100%;aspect-ratio:1;max-width:560px;display:block;margin:0 auto}
+#hub{width:100%;aspect-ratio:1;max-width:430px;display:block;margin:0 auto}
 #hub .spoke{stroke:rgba(255,255,255,.3);stroke-width:1.5;fill:none}
 #hub .flow{stroke:var(--orange);stroke-width:2.5;fill:none;stroke-dasharray:6 14;animation:flow 1.2s linear infinite;opacity:0;transition:opacity .4s}
 #hub .flow.on{opacity:1}
 @keyframes flow{to{stroke-dashoffset:-40}}
 #hub .node rect{fill:rgba(255,255,255,.08);stroke:rgba(255,255,255,.7);stroke-width:1.5;stroke-dasharray:5 4;transition:fill .3s,stroke .3s}
-#hub .node text{fill:#fff;font-size:13px;font-weight:500;font-family:'NHG',Arial,sans-serif}
+#hub .node text{fill:#fff;font-size:16.5px;font-weight:500;font-family:'NHG',Arial,sans-serif}
 #hub .node{cursor:pointer}
 #hub .node.on rect{fill:#fff;stroke:#fff;stroke-dasharray:none}
 #hub .node.on text{fill:var(--bright)}
@@ -221,73 +228,19 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 #hub .core text{fill:var(--bright);font-weight:900}
 #hub .pulse{fill:none;stroke:#fff;stroke-width:1.5;opacity:.6;animation:hp 2.6s infinite;transform-origin:280px 280px}
 @keyframes hp{0%{transform:scale(.9);opacity:.6}100%{transform:scale(1.5);opacity:0}}
-.itabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.itabs button{border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:9px 14px;border-radius:30px;font-size:14px;font-weight:500;cursor:pointer;transition:background .25s,color .25s}
-.itabs button.on,.itabs button:hover{background:#fff;color:var(--bright)}
 .ipanel{border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.06);padding:30px;min-height:300px}
 .ipanel h3{font-size:26px;margin-bottom:8px;text-transform:uppercase;font-weight:900}
 .ipanel p{color:rgba(255,255,255,.85);margin-bottom:20px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{padding:8px 12px;border:1px solid rgba(255,255,255,.4);border-radius:4px;font-size:14px;background:rgba(255,255,255,.06);animation:fin .5s var(--ease) both}
-.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border:1.5px solid rgba(255,255,255,.5)}
-.keys div{padding:22px;border-right:1px dashed rgba(255,255,255,.35);text-align:center}
-.keys div:last-child{border:0}
-.keys b{display:block;font-size:22px;font-weight:900}
-.keys span{font-family:var(--serif);font-style:italic;color:rgba(255,255,255,.8);font-size:15px}
-@media(max-width:700px){.keys{grid-template-columns:1fr 1fr}.keys div:nth-child(2){border-right:0}.keys div{border-bottom:1px dashed rgba(255,255,255,.35)}}
 
 /* partner lanes */
-.lanes{display:flex;flex-direction:column;gap:10px}
-.lane{display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:center}
-.lt b{display:block;font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:.02em}
-.lt span{font-family:var(--serif);font-style:italic;font-size:14px;color:rgba(255,255,255,.75)}
-.lv{overflow:hidden;border-radius:12px;background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.3);padding:10px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:12px;width:max-content;animation:lr 40s linear infinite}
-.lv:hover .track{animation-play-state:paused}
-@keyframes lr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-.lane .pt{flex:none;flex-direction:row;gap:10px;padding:10px 16px;border-radius:8px;min-width:150px;justify-content:center}
-.lane .pt{height:48px}.lane .pt img{height:28px;max-width:120px;object-fit:contain}
-.lane .pt b{font-size:14px;font-weight:700;color:var(--dark);white-space:nowrap}
-.lane.core .lv{background:#fff;border:0;mask-image:none}
-.lane.core .lt b{color:var(--orange)}
-.coreband{color:var(--bright);font-weight:900;font-size:clamp(15px,1.6vw,20px);text-align:center;padding:6px 16px}
-@media(max-width:760px){.lane{grid-template-columns:1fr;gap:6px}}
-@media (prefers-reduced-motion: reduce){.track{animation:none!important}}
 /* partners */
-.partners-wrap{margin-top:90px}
-.ph{font-size:clamp(26px,3vw,38px);font-weight:900;margin-bottom:30px;max-width:760px}
-.pfilter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.pt{background:#fff;border-radius:10px;padding:16px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .35s var(--ease),box-shadow .35s}
-.pt:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.25)}
-.pt .lg{height:46px;width:100%;display:flex;align-items:center;justify-content:center}
-.pt .lg img{max-height:46px;max-width:120px;object-fit:contain}
-.pt .lg i{font-style:normal;font-weight:900;font-size:22px;color:var(--dark);letter-spacing:-.01em}
-.pt b{font-size:13px;font-weight:500;color:#3b4166;text-align:center}
-.pt small{font-size:11px;letter-spacing:.08em;color:#8a90ad}
 
 /* architecture */
-.arch{display:grid;grid-template-columns:240px 1fr;gap:40px;margin-top:50px}
-@media(max-width:900px){.arch{grid-template-columns:1fr}}
-.partners h4{font-weight:900;color:var(--dark);font-size:15px;letter-spacing:.06em;margin-bottom:14px}
-.partners .g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.partners .g div{border:1.5px solid rgba(40,68,196,.25);border-radius:10px;padding:16px 8px;text-align:center;font-weight:700;font-size:14px;color:var(--dark);background:#fff}
-.lay{display:flex;flex-direction:column;gap:10px}
-.L{display:grid;grid-template-columns:70px 1fr;border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;border:0;padding:0;background:#f3f6fd;transition:transform .4s var(--ease),box-shadow .4s}
-.L:hover{transform:translateX(8px);box-shadow:0 10px 30px rgba(40,68,196,.12)}
-.L .n{display:grid;place-items:center;color:#fff;font-weight:900;font-size:28px}
-.L .b{padding:18px 22px}
-.L .b b{display:block;font-weight:900;color:var(--dark);font-size:17px;text-transform:uppercase}
-.L .b em{font-style:normal;font-weight:700;color:var(--bright);text-transform:none}
-.L .b span{display:block;font-size:14px;color:#5a6080;max-height:0;overflow:hidden;transition:max-height .5s var(--ease),margin .5s}
-.L.open .b span{max-height:90px;margin-top:6px}
-.L:nth-child(1) .n{background:#2844C4}.L:nth-child(2) .n{background:#2a49b8}.L:nth-child(3) .n{background:#5b3fa6}.L:nth-child(4) .n{background:#1f7a86}.L:nth-child(5) .n{background:#165c66}
-.L:nth-child(3){background:#f4f0fb}.L:nth-child(4),.L:nth-child(5){background:#eef6f6}
 
 /* drift */
-.drift{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:50px}
+.drift{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
 @media(max-width:900px){.drift{grid-template-columns:1fr 1fr}}
-.dt{border:1.5px solid rgba(255,255,255,.4);border-radius:10px;padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s var(--ease),background .3s}
+.dt{border:1.5px solid rgba(255,255,255,.4);border-radius:10px;padding:16px 18px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s var(--ease),background .3s}
 .dt:hover{transform:translateY(-6px);background:rgba(255,255,255,.06)}
 .dt .n{font-size:34px;font-weight:900;color:var(--light)}
 .dt b{font-size:17px;text-transform:uppercase;line-height:1.15}
@@ -298,7 +251,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 @media(max-width:600px){.dt.hl{flex-direction:column;align-items:flex-start}}
 
 /* TIO */
-.tio{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px;align-items:center}
+.tio{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px;align-items:center}
 .tio .p{flex:1;min-width:220px;border:1.5px solid rgba(255,255,255,.55);border-radius:12px;padding:18px 20px}
 .tio .p b{display:block;font-size:20px;font-weight:900;text-transform:uppercase}
 .tio .p span{font-family:var(--serif);font-style:italic;color:rgba(255,255,255,.8)}
@@ -306,7 +259,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 #stairs{width:100%;height:300px;display:block;margin-top:40px}
 #stairs .st{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.35)}
 #stairs .line{fill:none;stroke:var(--light);stroke-width:3;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s var(--ease)}
-#stairs.in .line{stroke-dashoffset:0}
+#stairs.in .line,.arrive.in #stairs .line{stroke-dashoffset:0}
 #stairs text{fill:#fff;font-family:'NHG',Arial,sans-serif}
 .ninety{display:inline-flex;align-items:center;gap:16px;border:1.5px solid var(--light);border-radius:12px;padding:16px 22px;margin-top:10px}
 .ninety i{font-style:normal;font-size:26px}
@@ -314,47 +267,10 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .ninety b span{color:var(--light)}
 
 /* automation */
-#auto{width:100%;height:340px;display:block;margin-top:30px}
-#auto .path{fill:none;stroke:var(--dark);stroke-width:4;stroke-dasharray:1600;stroke-dashoffset:1600;transition:stroke-dashoffset 2s var(--ease)}
-#auto.in .path{stroke-dashoffset:0}
-#auto text{font-family:'NHG',Arial,sans-serif;fill:var(--dark)}
-#auto .lab{opacity:0;transition:opacity .6s}
-#auto.in .lab{opacity:1}
-#auto.in .lab.l2{transition-delay:.8s}#auto.in .lab.l3{transition-delay:1.5s}
-.decom{display:flex;gap:26px;align-items:center;border-left:2px solid var(--dark);padding-left:26px;margin-top:20px}
-.decom .v{font-size:clamp(44px,5vw,64px);font-weight:900;color:var(--dark);line-height:1}
-.decom .ic{font-size:50px;color:var(--orange)}
 
 /* videos */
-.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 28px 30px;margin:46px -28px 0;scrollbar-width:none;cursor:grab}
-.rail::-webkit-scrollbar{display:none}
-.rail.drag{cursor:grabbing;scroll-snap-type:none}
-.vcard{flex:0 0 340px;scroll-snap-align:start;background:#fff;border:1.5px solid rgba(40,68,196,.2);border-radius:14px;overflow:hidden;text-align:left;cursor:pointer;padding:0;transition:transform .45s var(--ease),box-shadow .45s}
-.vcard:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(40,68,196,.18)}
-.vthumb{position:relative;aspect-ratio:16/9;background:#000 center/cover}
-.vthumb::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(223,96,20,.95);color:#fff;display:grid;place-items:center;font-size:17px;padding-left:4px;box-sizing:border-box;transition:transform .35s var(--ease)}
-.vcard:hover .vthumb::after{transform:translate(-50%,-50%) scale(1.12)}
-.vlen{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-size:13px;padding:2px 8px;border-radius:4px;z-index:1}
-.vbody{padding:18px 20px 22px}
-.vbody .q{font-size:16.5px;font-weight:500;line-height:1.35;color:var(--ink);margin-bottom:8px}
-.vbody .t{font-size:14px;color:var(--bright);font-weight:500}
-.rnav{display:flex;gap:10px}
-.rnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--bright);background:#fff;color:var(--bright);font-size:18px;cursor:pointer;transition:background .25s,color .25s}
-.rnav button:hover{background:var(--bright);color:#fff}
-.hrow{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
 
 /* contract */
-.contract h2{font-size:clamp(40px,6.4vw,92px)}
-.commit{list-style:none;margin:34px 0;display:flex;flex-direction:column;gap:14px}
-.commit li{font-size:clamp(18px,2vw,24px);font-weight:900;text-transform:uppercase;display:flex;gap:14px;align-items:baseline}
-.commit li::before{content:"✓";color:var(--orange)}
-.commit li span{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:rgba(255,255,255,.85)}
-.book{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:60px;background:#fff;color:var(--ink);border-radius:6px;padding:46px}
-@media(max-width:900px){.book{grid-template-columns:1fr;padding:26px}}
-.book h3{font-size:32px;color:var(--bright);font-weight:900;text-transform:uppercase;line-height:1}
-.book ul{list-style:none;margin-top:18px}
-.book li{padding:8px 0;display:flex;gap:12px;color:#3b4166}
-.book li::before{content:"✓";color:var(--orange);font-weight:700}
 form{display:grid;gap:14px}
 label{font-size:14px;font-weight:500;color:var(--dark)}
 input:not([type=range]),select{width:100%;padding:14px 16px;border:1.5px solid #c9d3e6;border-radius:4px;font:inherit;font-size:16px;margin-top:6px;background:#fff;transition:border-color .2s,box-shadow .2s}
@@ -365,17 +281,80 @@ footer{background:var(--dark);color:rgba(255,255,255,.7);padding:46px 0 32px;fon
 .foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
 .foot .logo{background:#fff;border-radius:8px;padding:6px 10px;display:flex}.foot .logo img{height:24px}
 
+/* hub v2 + partner panel */
+#hub .node rect{fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.75);stroke-width:1.5;stroke-dasharray:none}
+#hub .node:hover rect,#hub .node:focus rect{fill:rgba(255,255,255,.22)}
+#hub .node:focus{outline:none}
+#hub .core rect{fill:#fff;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+#hub .core text{fill:var(--dark);font-weight:900;font-family:'NHG',Arial,sans-serif}
+#hub .core text.cs{fill:var(--orange);font-weight:500}
+#hub .pulse{fill:none;stroke:#fff;stroke-width:1.5;opacity:.55;animation:hp 3s infinite;transform-origin:280px 280px}
+#hub .pulse.p2{animation-delay:1.5s}
+.ipanel{border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.07);border-radius:14px;padding:24px;min-height:300px}
+.ik{font-size:12px;letter-spacing:.14em;color:var(--light)}
+.ipanel h3{font-size:clamp(22px,2.2vw,28px);margin:6px 0 8px;text-transform:uppercase;font-weight:900}
+.ipanel p{color:rgba(255,255,255,.85);margin-bottom:18px;font-size:16px}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}
+.lt2{background:#fff;border-radius:10px;padding:14px 10px 10px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:104px;animation:fin .5s var(--ease) both;transition:transform .3s var(--ease)}
+.lt2:hover{transform:translateY(-4px)}
+.lt2 img{max-height:40px;max-width:100px;object-fit:contain;margin:auto 0}
+.lt2 .bd{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#113190,#2844C4);color:#fff;display:grid;place-items:center;font-weight:900;font-size:14px;margin:auto 0}
+.lt2 b{font-size:12.5px;font-weight:500;color:var(--dark);text-align:center;line-height:1.2}
+/* five layers */
+.stack{position:relative;display:flex;flex-direction:column;gap:7px;margin-top:20px;padding-right:56px}
+.slab{display:grid;grid-template-columns:48px 250px 1fr 140px;align-items:center;gap:16px;padding:11px 18px;border-radius:12px;background:#f3f6fd;border:1.5px solid rgba(40,68,196,.14);transition:transform .5s var(--ease),box-shadow .4s;opacity:0;transform:translateX(-30px)}
+.stack.in .slab{opacity:1;transform:none}
+.stack.in .s2{transition-delay:.08s}.stack.in .s3{transition-delay:.16s}.stack.in .s4{transition-delay:.24s}.stack.in .s5{transition-delay:.32s}
+.slab:hover{transform:translateX(6px)!important;box-shadow:0 12px 30px rgba(40,68,196,.12)}
+.slab .n{width:40px;height:40px;border-radius:10px;background:var(--bright);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.slab .nm b{display:block;font-weight:900;color:var(--dark);font-size:17px;text-transform:uppercase;line-height:1.15}
+.slab .nm i{font-family:var(--serif);font-size:14px;color:#5a6080}
+.slab p{color:#3b4166;font-size:15px;line-height:1.45}
+.slab .tg{justify-self:end;font-size:12px;letter-spacing:.06em;font-weight:500;padding:6px 12px;border-radius:20px;border:1.5px solid rgba(40,68,196,.3);color:var(--bright);white-space:nowrap}
+.slab.core{background:var(--dark);border-color:var(--dark)}
+.slab.core .nm b{color:#fff}.slab.core .nm i{color:var(--light)}.slab.core p{color:rgba(255,255,255,.85)}
+.slab.core .n{background:var(--orange)}
+.slab.core .tg{background:var(--orange);border-color:var(--orange);color:#fff}
+.slab.s5 .n{background:#165c66}.slab.s5{background:#eef6f6}
+.loop{position:absolute;right:0;top:8px;bottom:8px;width:40px;border:2px dashed rgba(40,68,196,.35);border-left:0;border-radius:0 14px 14px 0}
+.loop span{position:absolute;right:-6px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:center;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:13px;color:var(--bright);background:#fff;padding:0 6px;width:0;display:flex;justify-content:center}
+@media(max-width:900px){.slab{grid-template-columns:44px 1fr;gap:10px 14px}.slab p{grid-column:1/-1}.slab .tg{grid-column:1/-1;justify-self:start}.stack{padding-right:0}.loop{display:none}}
+/* how it arrives */
+.tio .p em{font-style:normal;font-size:13px;color:var(--light);letter-spacing:.1em;display:block}
+.arrive{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-top:26px}
+.arrive #stairs{height:160px;margin:0}
+@media(max-width:860px){.arrive{grid-template-columns:1fr}}
+/* benefits */
+.ben{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+@media(max-width:860px){.ben{grid-template-columns:1fr}}
+.bc{border:1.5px solid rgba(40,68,196,.18);border-radius:16px;padding:22px 24px;background:#fff;transition:transform .4s var(--ease),box-shadow .4s}
+.bc:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(40,68,196,.12)}
+.k2{font-size:12px;letter-spacing:.14em;color:var(--orange);font-weight:500}
+.bc h3{font-size:clamp(20px,2vw,26px);color:var(--bright);font-weight:900;margin:6px 0 10px;line-height:1.1}
+.bc p{color:#3b4166}
+.bc ul{list-style:none;margin-top:14px}
+.bc li{padding:5px 0;color:#3b4166;display:flex;gap:10px}.bc li::before{content:"✓";color:var(--orange);font-weight:700}
+.viz{height:54px;margin-bottom:12px;display:flex;align-items:flex-end;gap:8px}
+.viz.bars i{width:22px;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#2844C4,#113190);height:20%;transition:height 1.2s var(--ease)}
+.bc.in .viz.bars i:nth-child(1){height:30%}.bc.in .viz.bars i:nth-child(2){height:45%;transition-delay:.1s}.bc.in .viz.bars i:nth-child(3){height:60%;transition-delay:.2s}.bc.in .viz.bars i:nth-child(4){height:78%;transition-delay:.3s}.bc.in .viz.bars i:nth-child(5){height:100%;background:linear-gradient(180deg,#DF6014,#b84a0c);transition-delay:.4s}
+.viz.merge{display:grid;grid-template-columns:repeat(9,18px);gap:6px;align-items:center;align-content:center}
+.viz.merge i{width:18px;height:18px;border-radius:4px;background:rgba(40,68,196,.25);transition:opacity .6s,transform .8s var(--ease),background .6s}
+.bc.in .viz.merge i:nth-child(n+3){opacity:.15;transform:scale(.6)}
+.bc.in .viz.merge i:nth-child(-n+2){background:var(--bright)}
+.bc.in .viz.merge i:nth-child(1){background:var(--orange)}
+.viz.merge i:nth-child(3){transition-delay:.1s}.viz.merge i:nth-child(4){transition-delay:.2s}.viz.merge i:nth-child(5){transition-delay:.3s}.viz.merge i:nth-child(6){transition-delay:.4s}.viz.merge i:nth-child(7){transition-delay:.5s}.viz.merge i:nth-child(8){transition-delay:.6s}.viz.merge i:nth-child(9){transition-delay:.7s}
+
 /* contact */
 .contact{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start}
 @media(max-width:960px){.contact{grid-template-columns:1fr}}
-.cways{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.cways{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
 .cw{text-align:left;background:#fff;border:1.5px solid rgba(40,68,196,.22);border-radius:10px;padding:18px;cursor:pointer;transition:border-color .25s,transform .35s var(--ease),box-shadow .35s}
 .cw:hover,.cw.on{border-color:var(--bright);transform:translateY(-3px);box-shadow:0 12px 30px rgba(40,68,196,.12)}
 .cw.on{background:#f3f6ff}
 .cw b{display:block;color:var(--bright);font-size:16px;margin-bottom:4px}
 .cw span{font-size:14px;color:#5a6080}
 @media(max-width:520px){.cways{grid-template-columns:1fr}}
-.cform{background:#fff;border:1.5px solid rgba(40,68,196,.2);border-radius:12px;padding:34px;box-shadow:0 30px 70px rgba(17,49,144,.1)}
+.cform{background:#fff;border:1.5px solid rgba(40,68,196,.2);border-radius:12px;padding:26px;box-shadow:0 30px 70px rgba(17,49,144,.1)}
 @media(max-width:600px){.cform{padding:22px}}
 .cform .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:520px){.cform .two{grid-template-columns:1fr}}
@@ -450,9 +429,9 @@ footer .foot{align-items:flex-start}
   <ul>
     <li><a href="#problems">Why PayerPulse</a></li>
     <li><a href="#brain">Platform</a></li>
-    <li><a href="#integrations">Integrations &amp; Partners</a></li>
+    <li><a href="#integrations">Integrations</a></li>
     <li><a href="#approach">Approach</a></li>
-    <li><a href="#watch">Resources</a></li>
+    <li><a href="#value">Benefits</a></li>
   </ul>
   <div class="nav-r"><a class="nav-link" href="#contact">Contact</a><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo</a></div>
 </div></header>
@@ -469,14 +448,14 @@ footer .foot{align-items:flex-start}
       </div>
     </div>
     <h1><span class="ln"><span>One AI-native</span></span><span class="ln"><span>platform for the</span></span><span class="ln"><span>whole health plan<b class="dot">.</b></span></span></h1>
-    <p class="sub fade">PayerPulse brings your systems, data, people, partners and AI together on one intelligent platform. It runs across the technology you already have, connects to everything you use, and puts the outcome in the contract.</p>
+    <p class="sub fade">PayerPulse brings your systems, data, people, partners and AI together on one intelligent platform. It runs across the technology you already have and connects to everything you use.</p>
     <div class="ctas fade"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo <span class="arr">→</span></a><button class="btn btn-w" onclick="playVid(0)">Watch the 3-minute overview</button></div>
-    <div class="chipsrow fade"><span>AI-native, end to end</span><span>Runs across what you already have</span><span>Open APIs, MCP, A2A, FHIR, X12</span><span>Outcomes in the contract</span></div>
+    <div class="chipsrow fade"><span>AI-native, end to end</span><span>Runs across what you already have</span><span>Open APIs, MCP, A2A, FHIR, X12</span><span>Designed, built and run with you</span></div>
   </div>
 </section>
 
 <!-- 2 PILOTS -> OS -->
-<section class="bp" id="pilots" style="padding-top:110px">
+<section class="bp" id="pilots">
   <div class="wrap">
     <span class="kick rv">THE ASK HAS CHANGED</span>
     <h2 class="rv d1">Boards have stopped<br>asking for AI pilots.</h2>
@@ -509,7 +488,7 @@ footer .foot{align-items:flex-start}
     <span class="kick rv">THE UNIT OF WORK</span>
     <h2 class="rv d1">Opportunities don't<br>live in queues.</h2>
     <p class="sub rv d2">Operating at task level is how you pick them up.</p>
-    <div class="rv">
+    <div class="qgrid"><div class="rv">
       <span class="qlbl">QUEUE LEVEL</span>
       <div class="qbar" id="qbar"><div class="walls" id="walls"></div><div class="work" id="qwork"></div></div>
       <div class="qmeta"><span>TWELVE WALLS CROSSING</span><span>IN QUEUE · 99.7% &nbsp;|&nbsp; <b style="color:var(--orange)">■</b> ACTUAL WORK · 18 MIN</span></div>
@@ -517,12 +496,12 @@ footer .foot{align-items:flex-start}
       <div class="tryit"><div><label for="speed">Try it: make every hands-on step faster</label><input type="range" id="speed" min="0" max="100" value="0"></div><div class="out" id="spOut">0 min saved<small>still 4.10 days end to end</small></div></div>
     </div>
     <div class="rv">
-      <span class="qlbl" style="margin-top:60px">TASK LEVEL</span>
+      <span class="qlbl">TASK LEVEL</span>
       <div class="tasklvl">
         <canvas id="dots"></canvas>
         <div class="tk"><div class="v" data-count="1300" data-sep="1">0</div><div class="l">ATOMIC TASKS</div><div class="box"><div class="v" data-count="60" data-suf="%">0</div><div class="l" style="margin:0">DON'T REQUIRE A PERSON</div></div></div>
       </div>
-    </div>
+    </div></div>
     <p class="punch rv">The opportunity was never the queue. It was the task beneath.</p>
     <p class="illus" style="text-align:center">Illustrative, modeled on a 750,000-member plan.</p>
   </div>
@@ -550,45 +529,34 @@ footer .foot{align-items:flex-start}
   </div>
 </section>
 
-<!-- 6 INTEGRATIONS -->
+<!-- 6 INTEGRATIONS + PARTNERS -->
 <section class="bp" id="integrations">
   <div class="wrap">
-    <span class="kick rv">INTEGRATIONS</span>
+    <span class="kick rv">INTEGRATIONS &amp; PARTNERS</span>
     <h2 class="rv d1">Connects to everything.<br>Locked to nothing.</h2>
-    <p class="sub rv d2">PayerPulse isn't built on one vendor's platform. It speaks the open protocols your AI agents use, the healthcare standards your regulators require, and the APIs of the systems you already run.</p>
+    <p class="sub rv d2">Open protocols for AI agents, the healthcare standards regulators require, and the platforms you already run. Pick a layer to see what PayerPulse works with.</p>
     <div class="int">
-      <svg id="hub" viewBox="0 0 560 560" class="rv"></svg>
-      <div class="rv d2">
-        <div class="itabs" id="itabs"></div>
-        <div class="ipanel" id="ipanel"></div>
-      </div>
+      <svg id="hub" viewBox="0 0 560 560" class="rv" role="img" aria-label="PayerPulse at the center of its integration ecosystem"></svg>
+      <div class="ipanel rv d2" id="ipanel" aria-live="polite"></div>
     </div>
-    <div class="keys rv"><div><b>Your key</b><span>you hold the model accounts</span></div><div><b>Your tenancy</b><span>behind boundaries you control</span></div><div><b>Your invoice</b><span>no AI mark-up meter</span></div><div><b>Your moat</b><span>skills and patterns stay yours</span></div></div>
-    <div class="partners-wrap" id="partners">
-      <span class="kick rv" style="color:#ffd4b8">PARTNERS &amp; PLATFORMS</span>
-      <h3 class="rv d1 ph">An open ecosystem, layer by layer.</h3>
-      <div class="lanes rv d2" id="lanes"></div>
-      <p class="illus">Product names and logos are trademarks of their respective owners.</p>
-    </div>
+    <p class="illus">Product names and logos are trademarks of their respective owners.</p>
   </div>
 </section>
 
-<!-- 8 ARCHITECTURE -->
-<section class="paper">
+<!-- 8 FIVE LAYERS -->
+<section class="paper" id="layers">
   <div class="wrap">
-    <span class="kick rv">WHERE IT LANDS</span>
-    <h2 class="rv d1">Intelligence that Operates,<br>across the stack.</h2>
-    <div class="arch">
-      <div class="partners rv"><h4>PARTNERS YOU ALREADY HAVE</h4><div class="g"><div>HealthEdge</div><div>TriZetto</div><div>Facets</div><div>QNXT</div><div>Payer platforms</div><div>Other ecosystems</div></div></div>
-      <div class="lay rv d2" id="lay">
-        <button class="L"><span class="n">1</span><span class="b"><b>AI-native operations</b><span>Claims, eligibility, pharmacy, care management, analytics and payment engines, run with AI.</span></span></button>
-        <button class="L open"><span class="n">2</span><span class="b"><b>Domain intelligence <em>· Domain Harness</em></b><span>Skills Library, playbooks and policies, guardrails, authoring and evaluation.</span></span></button>
-        <button class="L"><span class="n">3</span><span class="b"><b>Organizational context <em>· Intelligent Context Framework</em></b><span>How your plan actually works. This is the layer most plans forget.</span></span></button>
-        <button class="L"><span class="n">4</span><span class="b"><b>Operations intelligence <em>· Sensors</em></b><span>Process mining, claims copilot, knowledge mining, task mining and conversational intelligence.</span></span></button>
-        <button class="L"><span class="n">5</span><span class="b"><b>Raw data &amp; transactions <em>· Systems of record</em></b><span>Facets, QNXT, HealthRules Payer, HSP, HealthEdge. They stay.</span></span></button>
-      </div>
+    <span class="kick rv">THE PLATFORM, LAYER BY LAYER</span>
+    <h2 class="rv d1">Five layers.<br>One intelligent platform.</h2>
+    <p class="sub rv d2">Your systems stay at the bottom. PayerPulse adds the three layers in the middle, and AI runs the work on top. Every decision feeds back, so the platform gets smarter with use.</p>
+    <div class="stack rv" id="stack">
+      <div class="slab s1"><span class="n">1</span><div class="nm"><b>AI-native operations</b><i>where the work gets done</i></div><p>Claims, eligibility, pharmacy, care management and payments, run with AI agents and people side by side.</p><span class="tg">Runs on PayerPulse</span></div>
+      <div class="slab s2 core"><span class="n">2</span><div class="nm"><b>Domain intelligence</b><i>Domain Harness</i></div><p>Knows the business of a health plan: skills, playbooks, policies and guardrails, built in.</p><span class="tg">PayerPulse</span></div>
+      <div class="slab s3 core"><span class="n">3</span><div class="nm"><b>Organizational context</b><i>Intelligent Context Framework</i></div><p>Knows how your plan works: your rules, your teams and your history. The layer most plans forget.</p><span class="tg">PayerPulse</span></div>
+      <div class="slab s4 core"><span class="n">4</span><div class="nm"><b>Operations intelligence</b><i>Sensors</i></div><p>Sees every task as it happens, through process, task, knowledge and conversation mining.</p><span class="tg">PayerPulse</span></div>
+      <div class="slab s5"><span class="n">5</span><div class="nm"><b>Systems of record</b><i>raw data and transactions</i></div><p>Your core administration, CRM and data platforms. They stay exactly where they are.</p><span class="tg">Yours</span></div>
+      <div class="loop" aria-hidden="true"><span>every decision feeds back</span></div>
     </div>
-    <p class="sub rv" style="margin-top:30px">Every decision feeds back. Intelligence compounds across the stack.</p>
   </div>
 </section>
 
@@ -611,59 +579,51 @@ footer .foot{align-items:flex-start}
   </div>
 </section>
 
-<!-- 10 TIO -->
+<!-- 10 HOW IT ARRIVES -->
 <section class="bp" id="approach">
   <div class="wrap">
     <span class="kick rv">HOW IT ARRIVES</span>
-    <h2 class="rv d1">Transform, implement, operate.<br>One motion, not three contracts.</h2>
-    <div class="tio rv"><div class="p"><b>Transform</b><span>design the future state</span></div><span class="ar">→</span><div class="p"><b>Implement</b><span>build it right</span></div><span class="ar">→</span><div class="p"><b>Operate</b><span>run it to results</span></div></div>
-    <svg id="stairs" viewBox="0 0 1000 300" preserveAspectRatio="none" class="rv">
-      <rect class="st" x="20" y="200" width="300" height="100"/><rect class="st" x="340" y="130" width="300" height="170"/><rect class="st" x="660" y="60" width="320" height="240"/>
-      <path class="line" d="M20 200 L320 170 L340 130 L640 100 L660 60 L980 20"/>
-      <text x="50" y="260" font-size="26" font-weight="900">1 · TRUST TO DESIGN</text><text x="370" y="190" font-size="26" font-weight="900">2 · TRUST TO DELIVER</text><text x="690" y="120" font-size="26" font-weight="900">3 · TRUST TO OPERATE</text>
-      <text x="420" y="110" font-size="16" font-style="italic" fill="#6CB1DB" style="fill:#6CB1DB">evidence accumulates</text><text x="760" y="45" font-size="16" font-style="italic" style="fill:#6CB1DB">autonomy rises</text>
-    </svg>
-    <div class="ninety rv"><i>⚡</i><b><span>First</span> AI-powered process<br>live inside 90 days</b></div>
-    <p class="sub rv" style="margin-top:30px">The reason we can underwrite this is that we operate it. You can't guarantee an outcome you aren't running.</p>
+    <h2 class="rv d1">Transform. Implement. Operate.<br>One motion, not three contracts.</h2>
+    <div class="tio rv">
+      <div class="p"><em>01</em><b>Transform</b><span>design the future state with you</span></div><span class="ar">→</span>
+      <div class="p"><em>02</em><b>Implement</b><span>build it on what you already run</span></div><span class="ar">→</span>
+      <div class="p"><em>03</em><b>Operate</b><span>run it with you, to results</span></div>
+    </div>
+    <div class="arrive rv">
+      <svg id="stairs" viewBox="0 0 1000 230" preserveAspectRatio="none" aria-hidden="true">
+        <rect class="st" x="10" y="160" width="310" height="70"/><rect class="st" x="340" y="105" width="310" height="125"/><rect class="st" x="670" y="50" width="320" height="180"/>
+        <path class="line" d="M10 160 L320 140 L340 105 L650 85 L670 50 L990 20"/>
+        <text x="34" y="205" font-size="24" font-weight="900">TRUST TO DESIGN</text><text x="364" y="160" font-size="24" font-weight="900">TRUST TO DELIVER</text><text x="694" y="105" font-size="24" font-weight="900">TRUST TO OPERATE</text>
+      </svg>
+      <div class="ninety"><i>⚡</i><b><span>First</span> AI-powered process<br>live inside 90 days</b></div>
+    </div>
+    <p class="sub rv">Autonomy grows as the evidence builds, one task at a time.</p>
   </div>
 </section>
 
-<!-- 11 VALUE -->
+<!-- 11 BENEFITS -->
 <section class="paper" id="value">
   <div class="wrap">
-    <span class="kick rv">WHERE THE VALUE SITS</span>
-    <h2 class="rv d1">Automation goes up.<br>The software line goes down.</h2>
-    <p class="sub rv d2">Real money from license optimization and decommissioning. Decommissioning alone pays for the platform. The larger share, in time, is automation.</p>
-    <svg id="auto" viewBox="0 0 1000 340" preserveAspectRatio="xMidYMid meet" class="rv">
-      <path class="path" d="M20 300 H320 V230 H640 V120 H980"/>
-      <g class="lab l1"><text x="170" y="180" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5">NOW</text><text x="170" y="245" text-anchor="middle" font-size="64" font-weight="900">~10%</text><text x="170" y="278" text-anchor="middle" font-size="15" font-style="italic">most plans, with IVR and select RPA</text></g>
-      <g class="lab l2"><text x="480" y="110" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5">24 MONTHS</text><text x="480" y="175" text-anchor="middle" font-size="64" font-weight="900">~30%</text><text x="480" y="208" text-anchor="middle" font-size="15" font-style="italic">first retirements, first compounding trust</text></g>
-      <g class="lab l3"><text x="810" y="20" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5">BEYOND 24 MONTHS, TOWARD</text><text x="810" y="88" text-anchor="middle" font-size="72" font-weight="900">76%</text><text x="810" y="160" text-anchor="middle" font-size="15" font-style="italic">sufficient trust to move upward</text></g>
-    </svg>
-    <div class="decom rv"><span class="ic">🗑</span><div><div style="font-weight:900;letter-spacing:.08em;color:var(--dark)">DECOMMISSIONING</div><div class="v" data-count="13.82" data-dec="2" data-pre="$" data-suf="M">0</div><div class="it" style="color:#3b4166">addressable in 24 months · within $15.09M addressable · of a $58.40M estate</div></div></div>
-    <p class="illus">Illustrative, modeled on a 750,000-member plan.</p>
-  </div>
-</section>
-
-<!-- 12 VIDEOS -->
-<section class="paper" id="watch" style="padding-top:40px;background:var(--gray)">
-  <div class="wrap">
-    <div class="hrow"><div><span class="kick rv">HEAR IT EXPLAINED</span><h2 class="rv d1" style="margin-bottom:10px">Seven questions.<br>Seven short answers.</h2><p class="sub rv d2">Why this is different from every other AI solution you've been shown. If you watch one, start with 1.</p></div><div class="rnav rv"><button onclick="railGo(-1)" aria-label="Previous">←</button><button onclick="railGo(1)" aria-label="Next">→</button></div></div>
-    <div class="rail" id="rail"></div>
-  </div>
-</section>
-
-<!-- 13 CONTRACT + DISCOVERY -->
-<section class="bp contract" id="start">
-  <div class="wrap">
-    <span class="kick rv">WE PUT MONEY BEHIND IT</span>
-    <h2 class="rv d1">Administrative cost<br>per member per month.<br>In the contract.</h2>
-    <ul class="commit rv d2"><li>Service efficiency <span>committed, not roadmapped</span></li><li>AI adoption <span>committed, not aspirational</span></li><li>Member experience <span>committed, not promised</span></li></ul>
-    <p class="sub rv d3">Firstsource underwrites the cost of implementing, and guarantees outcomes.</p>
-    <div class="book rv">
-      <div><h3>A four-week<br>Level 1 Discovery.</h3><p style="color:#3b4166;margin-top:12px">See exactly where this changes the economics of your operation, before you commit to anything further.</p></div>
-      <div><ul style="margin-top:0"><li>AI and operations maturity, mapped</li><li>Benchmarked against peer health plans</li><li>Board-ready business case</li><li>Step-by-step roadmap</li></ul><a class="btn btn-o" href="#contact" onclick="setTopic('Four-week Discovery')" style="margin-top:18px">Ask about a Discovery <span class="arr">→</span></a></div>
+    <span class="kick rv">THE BENEFIT</span>
+    <h2 class="rv d1">More productive now.<br>A simpler estate over time.</h2>
+    <p class="sub rv d2">Two kinds of value from one platform.</p>
+    <div class="ben">
+      <div class="bc rv">
+        <div class="viz bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="k2">PRODUCTIVITY</span>
+        <h3>Your people focus on the work that needs them.</h3>
+        <p>Each task goes to whoever is better at it, a person or a machine. Queues shrink, handoffs disappear, and every task is done the same way every time.</p>
+        <ul><li>Faster turnaround for members and providers</li><li>Fewer handoffs between departments</li><li>Consistent, auditable work</li></ul>
+      </div>
+      <div class="bc rv d2">
+        <div class="viz merge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="k2">PLATFORM CONSOLIDATION</span>
+        <h3>Fewer systems to pay for and run.</h3>
+        <p>As PayerPulse takes on more of the work, applications that no longer earn their place can be retired over time. Fewer licenses, fewer integrations, less to maintain.</p>
+        <ul><li>Retire tools on your own schedule</li><li>No rip and replace</li><li>Savings that fund the next step</li></ul>
+      </div>
     </div>
+    <div class="rv" style="text-align:center;margin-top:34px"><a class="btn btn-o" href="#contact" onclick="setTopic('Solution inquiry')">Talk to us about your plan <span class="arr">→</span></a></div>
   </div>
 </section>
 
@@ -673,10 +633,10 @@ footer .foot{align-items:flex-start}
     <div>
       <span class="kick rv">CONTACT US</span>
       <h2 class="rv d1">Let's talk about your plan.</h2>
-      <p class="sub rv d2">Request a detailed product demo, ask about a Discovery, or send us any question. A PayerPulse specialist will reply within one business day.</p>
+      <p class="sub rv d2">Request a detailed product demo, explore the solution for your plan, or send us any question. A PayerPulse specialist will reply within one business day.</p>
       <div class="cways rv d3">
         <button class="cw" onclick="setTopic('Product demo')"><b>Product demo</b><span>A live walkthrough shaped around your priorities</span></button>
-        <button class="cw" onclick="setTopic('Four-week Discovery')"><b>Four-week Discovery</b><span>Business case and roadmap for your plan</span></button>
+        <button class="cw" onclick="setTopic('Solution inquiry')"><b>Solution inquiry</b><span>Explore how PayerPulse fits your plan</span></button>
         <button class="cw" onclick="setTopic('Partnership')"><b>Partnerships</b><span>Technology and channel partners</span></button>
         <button class="cw" onclick="setTopic('General inquiry')"><b>General inquiry</b><span>Anything else, including media</span></button>
       </div>
@@ -690,7 +650,7 @@ footer .foot{align-items:flex-start}
         <div class="two"><label>First name<input name="first_name" required autocomplete="given-name"></label><label>Last name<input name="last_name" required autocomplete="family-name"></label></div>
         <label>Work email<input type="email" name="email" required autocomplete="email"></label>
         <div class="two"><label>Organization<input name="organization" required autocomplete="organization"></label><label>Job title<input name="title" autocomplete="organization-title"></label></div>
-        <label>How can we help?<select name="topic" id="topic"><option>Product demo</option><option>Four-week Discovery</option><option>Partnership</option><option>Pricing and commercial</option><option>Question for the team</option><option>General inquiry</option></select></label>
+        <label>How can we help?<select name="topic" id="topic"><option>Product demo</option><option>Solution inquiry</option><option>Partnership</option><option>Pricing and commercial</option><option>Question for the team</option><option>General inquiry</option></select></label>
         <label>Message<textarea name="message" id="cmsg" rows="4" placeholder="Tell us a little about your plan and what you'd like to see."></textarea></label>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this inquiry.</label>
         <button class="btn btn-o" type="submit" style="justify-content:center">Send <span class="arr">→</span></button>
@@ -703,7 +663,7 @@ footer .foot{align-items:flex-start}
 
 <footer><div class="wrap foot">
   <div class="fb"><img src="assets/payerpulse-mark.png" alt="" class="fm"><div><b>PayerPulse</b><span>The AI-native platform for health plans</span></div></div>
-  <nav class="fl"><a href="#problems">Why PayerPulse</a><a href="#brain">Platform</a><a href="#integrations">Integrations &amp; Partners</a><a href="#approach">Approach</a><a href="#watch">Resources</a><a href="#contact">Contact</a></nav>
+  <nav class="fl"><a href="#problems">Why PayerPulse</a><a href="#brain">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Benefits</a><a href="#contact">Contact</a></nav>
   <div class="fc"><span class="logo"><img src="assets/Firstsource-logo-standalone.png" alt="Firstsource"></span><div>Copyright © 2026 Firstsource. All rights reserved.</div></div>
 </div></footer>
 
@@ -727,36 +687,12 @@ const V=[
  ['v1','Stand it up in a day','How fast can we get value without ripping out the systems we run on?','2:29'],
  ['v2','Proof, not promises','How do we know AI actually makes the operation cheaper?','1:55'],
  ['v4','One pane of glass','Can one screen replace the systems my teams swivel between, and what can we retire?','1:53'],
- ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:33'],
- ['v5b','The coworker','What is it like to have AI working beside my people, day to day?','4:20'],
- ['v6','The playbook','What does the path look like, how long does it take, and what do you guarantee?','2:59']];
+ ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:33']];
 const VI=k=>V.findIndex(v=>v[0]===k);
-$('#rail').innerHTML=V.map((v,i)=>`<button class="vcard" data-i="${i}"><div class="vthumb" style="background-image:url(videos/${v[0]}_poster.jpg)"><span class="vlen">${v[3]}</span></div><div class="vbody"><div class="q">${i+1}. ${v[2]}</div><div class="t">${v[1]}</div></div></button>`).join('');
 function playVid(i){if(typeof i==='string')i=VI(i);const v=V[i],el=$('#vidPlayer');el.poster=`videos/${v[0]}_poster.jpg`;el.src=`videos/${v[0]}_female.mp4`;$('#vidTitle').textContent=v[1];$('#vidModal').classList.add('open');el.play().catch(()=>{})}
 function closeVid(){$('#vidPlayer').pause();$('#vidModal').classList.remove('open')}
 $('#vidPlayer').addEventListener('ended',closeVid);
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeVid();closeKai()}});
-
-/* partners (names and logos; tiles without a logo file show the name) */
-const PARTNERS=[
- ['Facets',''],['QNXT',''],['HealthRules Payer',''],['HealthEdge',''],['TriZetto',''],
- ['Salesforce','salesforce.webp'],['ServiceNow','servicenow.png'],['Pega',''],['Microsoft','microsoft.webp'],['Microsoft Azure','azure.png'],
- ['Snowflake','snowflake.webp'],['Databricks','databricks.webp'],
- ['Genesys','genesys.png'],['Amazon Connect','amazon-connect.jpg'],['Five9','five9.jpg'],
- ['Availity','availity.png'],['Edifecs','edifecs.png'],
- ['OpenAI','openai.png'],['Anthropic','anthropic.png'],['Amazon Bedrock',''],['Google Vertex AI','']];
-const LANES=[
- ['AI models','Choose per workload',['OpenAI','Anthropic','Microsoft Azure','Amazon Bedrock','Google Vertex AI']],
- ['Engagement','Contact center and clearinghouse',['Genesys','Amazon Connect','Five9','Availity','Edifecs']],
- ['Data & analytics','Read from and write back',['Snowflake','Databricks','Microsoft']],
- ['Enterprise workflow','CRM and workflow',['Salesforce','ServiceNow','Pega']],
- ['Systems of record','Core administration, they stay',['Facets','QNXT','HealthRules Payer','HealthEdge','TriZetto']]];
-const LOGO=Object.fromEntries(PARTNERS);
-const NAMED=['Microsoft','Salesforce','Databricks','Genesys','Amazon Connect','Availity'];
-const tile=n=>`<div class="pt" title="${n}">${LOGO[n]?`<img src="assets/partners/${LOGO[n]}" alt="${NAMED.includes(n)?'':n}">`:''}${!LOGO[n]||NAMED.includes(n)?`<b>${n}</b>`:''}</div>`;
-$('#lanes').innerHTML=LANES.map(([t,d,list],i)=>{let row=list.map(tile).join('');while(row.split('class="pt"').length-1<10)row+=list.map(tile).join('');
- return `<div class="lane"><div class="lt"><b>${t}</b><span>${d}</span></div><div class="lv"><div class="track" style="animation-duration:${34+i*6}s">${row}${row}</div></div></div>`}).join('')+
- `<div class="lane core"><div class="lt"><b>PayerPulse</b><span>AI-native platform across every layer</span></div><div class="lv"><div class="coreband">One context. One rubric. Every task, every partner, every model.</div></div></div>`;
 
 /* contact form */
 function setTopic(t){const s=$('#topic');if(s)s.value=t;const first=t.split(' ')[0].toLowerCase();
@@ -773,10 +709,9 @@ const FAQ=[
  {q:'Do we have to replace our core admin system?',k:['replace','rip','core admin','facets','qnxt','healthedge','trizetto','migrate','existing system'],a:'No. Your core administration platform stays. PayerPulse runs across the systems you already have and makes them reachable. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
  {q:'What does it connect to?',k:['connect','integrat','api','mcp','a2a','fhir','x12','hl7','salesforce','servicenow','standard','edi'],a:'PayerPulse connects through open APIs and the protocols AI agents use, including MCP and A2A, plus healthcare standards such as HL7 FHIR, Da Vinci and X12 EDI. It works alongside core admin, CRM, data and contact center platforms.',go:'#integrations'},
  {q:'Which AI models does it use?',k:['model','llm','openai','anthropic','azure','bedrock','vertex','gpt','claude','key','lock-in','lock in'],a:'You choose. PayerPulse works with many AI providers and you can pick per workload. Your key, your tenancy, your invoice: you hold the model accounts, inside boundaries you control.',go:'#integrations'},
- {q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started'],a:'Most plans start with a four-week Discovery that produces a board-ready business case and roadmap. The first AI-powered process can be live inside 90 days.',v:'v6'},
+ {q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'The first AI-powered process can be live inside 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
  {q:'How is the AI governed and kept safe?',k:['safe','govern','risk','drift','control','human','oversight','trust','audit'],a:'Autonomy is earned task by task, on evidence, and can be taken back. People stay in, on or above the loop depending on the task. Drift is managed with seven controls, including deliberately fixing things that should never be learned, like statutory clocks and benefit calculations.',go:'#approach'},
- {q:'How is it different from other AI solutions?',k:['different','competitor','versus',' vs','point solution','unique','why payerpulse'],a:'Most AI products add another system. PayerPulse is one platform across what you already run, open to any partner and any model, and Firstsource puts the outcome in the contract.',v:'v5'},
- {q:'What is the four-week Discovery?',k:['discovery','assessment','business case','roadmap'],a:'It maps your AI and operations maturity, benchmarks you against peer health plans, and gives you a board-ready business case and a step-by-step roadmap, before you commit to anything further.',go:'#contact',topic:'Four-week Discovery'}];
+ {q:'How is it different from other AI solutions?',k:['different','competitor','versus',' vs','point solution','unique','why payerpulse'],a:'Most AI products add another system. PayerPulse is one platform across what you already run, open to any partner and any model, and Firstsource designs, builds and runs it with you.',v:'v5'},];
 const ROUTE=['price','pricing','cost','contract','quote','commercial','fee','security','hipaa','soc 2','soc2','hitrust','compliance','residency','reference','customer','client','legal'];
 let kaiInit=false,kBusy=false;
 function kMsg(html,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');d.innerHTML=html;$('#kbody').appendChild(d);$('#kbody').scrollTop=1e6;return d}
@@ -801,12 +736,6 @@ $('#kin').addEventListener('submit',async e=>{e.preventDefault();if(kBusy)return
  if(i>=0){const f=FAQ[i];await kSay(`${f.a}<div class="act">${kActs(f,'<button onclick="kRoute()">Ask the team</button>')}</div>`);return}
  await kSay(`Good question. I don't want to guess, so I'll route it to a PayerPulse specialist, who will reply within one business day.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">See common questions</button></div>`)});
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-(()=>{const r=$('#rail');let d=false,sx=0,sl=0,m=0;r.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;d=true;m=0;sx=e.clientX;sl=r.scrollLeft});
- addEventListener('pointermove',e=>{if(!d)return;const dx=e.clientX-sx;m=Math.max(m,Math.abs(dx));if(m>5)r.classList.add('drag');r.scrollLeft=sl-dx});
- addEventListener('pointerup',()=>{d=false;setTimeout(()=>r.classList.remove('drag'),0)});
- r.addEventListener('click',e=>{const c=e.target.closest('.vcard');if(c&&m<=5)playVid(+c.dataset.i)})})();
-function railGo(d){$('#rail').scrollBy({left:d*362,behavior:'smooth'})}
-
 /* hero timeline */
 (()=>{const g=$('#ticks');let h='';for(let i=0;i<=30;i++){const x=i*19;h+=`<line x1="${x}" y1="${i%5?28:22}" x2="${x}" y2="${i%5?42:48}" stroke="rgba(255,255,255,.5)" stroke-width="1"/>`}g.innerHTML=h;
  const cur=$('#cur'),tl=$('#tl');let target=372,pos=0;
@@ -818,7 +747,7 @@ function railGo(d){$('#rail').scrollBy({left:d*362,behavior:'smooth'})}
 /* scroll: progress, header, nav, fab */
 let lastY=0;addEventListener('scroll',()=>{const y=scrollY;$('#prog').style.width=y/(document.documentElement.scrollHeight-innerHeight)*100+'%';
  const h=$('#hdr');h.classList.toggle('solid',y>40);h.classList.toggle('hide',y>700&&y>lastY);lastY=y;$('#fab').classList.toggle('show',y>innerHeight);
- let c='';['problems','brain','integrations','approach','watch'].forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4)c=id});
+ let c='';['problems','brain','integrations','approach','value'].forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4)c=id});
  $$('.nav ul a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+c))},{passive:true});
 
 /* counters + reveal */
@@ -840,8 +769,8 @@ let OS=false;
 function layoutP(){const W=stage.clientWidth,cards=$$('.pcard'),mob=W<760,cw=mob?84:Math.min(118,Math.floor((W-10*8)/11)),ch=mob?64:84;
  cards.forEach((c,i)=>{c.style.width=cw+'px';c.style.height=ch+'px';let x,y,r;
   if(!OS){const a=Math.sin(i*12.99)*43758.5,b=Math.sin(i*78.23)*12345.6,fa=a-Math.floor(a),fb=b-Math.floor(b);
-   x=(i%6)/6*(W-cw)+fa*30;y=(i<6?10:(mob?180:150))+fb*(mob?120:110);r=(fa-.5)*18;if(!mob&&i>=6)x+=W/12}
-  else{const cols=mob?4:11,gap=mob?6:Math.max(6,(W-cols*cw)/(cols-1));x=(i%cols)*(cw+gap);y=mob?(390-ch*3-16)+Math.floor(i/cols)*(ch+6):300-ch-14;r=0;if(mob)x=(i%cols)*((W-cw)/(cols-1))}
+   x=(i%6)/6*(W-cw)+fa*30;y=(i<6?6:(mob?180:96))+fb*(mob?120:80);r=(fa-.5)*18;if(!mob&&i>=6)x+=W/12}
+  else{const cols=mob?4:11,gap=mob?6:Math.max(6,(W-cols*cw)/(cols-1));x=(i%cols)*(cw+gap);y=mob?(390-ch*3-16)+Math.floor(i/cols)*(ch+6):196-ch-12;r=0;if(mob)x=(i%cols)*((W-cw)/(cols-1))}
   c.style.transform=`translate(${x}px,${y}px) rotate(${r}deg)`})}
 function setOS(on){OS=on;stage.classList.toggle('os',on);$$('#pSeg button').forEach((b,i)=>b.classList.toggle('on',(i===1)===on));layoutP()}
 addEventListener('resize',layoutP);layoutP();
@@ -852,7 +781,7 @@ const P=[
  {t:'The unit of work is wrong.',s:'You automate departments. Work doesn\'t live there.',h:'Work crosses twelve departments.',p:'One prior authorization is 18 minutes of work inside 4.1 days. The touches were never the problem. The handoffs were.',a:'Automate each department\'s steps.',b:'Around 1,300 atomic tasks, each done by whoever is better at it, person or machine.',v:'v3'},
  {t:'Every AI product adds a system.',s:'The estate only ever grows.',h:'Hundreds of apps. Tens of millions a year.',p:'Each new capability is another contract, another integration, another thing to run. Every acquisition adds more.',a:'Another product, another system to run.',b:'One AI-native platform across them, retiring what no longer earns its place.',v:'v4'},
  {t:'You don\'t own the model, the pipe or the meter.',s:'Someone else does.',h:'You\'re renting the intelligence.',p:'One engine everywhere means zero moat and maximum dependency. When the price moves, you have no position.',a:'One vendor\'s model, one vendor\'s meter.',b:'Fourteen reasoning endpoints across eight providers. Your key, your tenancy, your invoice.',v:'v5'},
- {t:'Executives can\'t tell whether AI is saving or costing money.',s:'The one that settles the next board cycle.',h:'Proof, not promises.',p:'Pilot dashboards report activity, not economics. Boards want to see admin cost per member move.',a:'Activity metrics and anecdotes.',b:'Task-level evidence tied to cost, and admin PMPM committed in the contract.',v:'v2'}];
+ {t:'Executives can\'t tell whether AI is saving or costing money.',s:'The one that settles the next board cycle.',h:'Proof, not promises.',p:'Pilot dashboards report activity, not economics. Boards want to see admin cost per member move.',a:'Activity metrics and anecdotes.',b:'Task-level evidence tied to cost, visible to every executive.',v:'v2'}];
 $('#probList').innerHTML=P.map((p,i)=>`<button class="prob${i?'':' on'}" data-i="${i}"><span class="n">0${i+1}</span><span class="tx"><b>${p.t}</b><span>${p.s}</span></span><span class="tick">✓</span></button>`).join('');
 function showP(i){$$('.prob').forEach((b,k)=>b.classList.toggle('on',k===i));const f=$('#probFace'),p=P[i],v=V[VI(p.v)];f.classList.add('out');
  setTimeout(()=>{f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch" onclick="playVid('${p.v}')"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;f.classList.remove('out')},RM?0:230)}
@@ -865,12 +794,12 @@ $('#speed').addEventListener('input',e=>{const p=+e.target.value,s=18*p/100;$('#
 
 /* task-level dots */
 (()=>{const c=$('#dots'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);let W,H,D=[];
- function size(){W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);D=Array.from({length:110},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*3,hl:i%9===0,ph:Math.random()*6}))}
+ function size(){W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);D=Array.from({length:110},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*3,hl:i%9===0,ph:Math.random()*6}));const F=[[.04,.16],[.48,.1],[.1,.62],[.5,.58]];D.filter(d=>d.hl).slice(0,4).forEach((d,i)=>{d.x=F[i][0]*W+8;d.y=F[i][1]*H+10})}
  size();addEventListener('resize',size);
  const L=['Authorization in one click','Auto-match & close','Missing data capture','Rule exception resolved'];
  function f(t){x.clearRect(0,0,W,H);D.forEach((d,i)=>{const dy=RM?0:Math.sin(t/1400+d.ph)*3;x.fillStyle=d.hl?'#fff':'rgba(108,177,219,.75)';x.beginPath();x.arc(d.x,d.y+dy,d.r,0,7);x.fill();
    if(d.hl){const k=RM?0:(t/1600+d.ph)%1;x.strokeStyle=`rgba(223,96,20,${1-k})`;x.lineWidth=2;x.beginPath();x.arc(d.x,d.y+dy,8+k*10,0,7);x.stroke()}});
-  x.fillStyle='rgba(255,255,255,.9)';x.font='italic 14px Georgia';D.filter(d=>d.hl).slice(0,4).forEach((d,i)=>{if(d.x<W-190)x.fillText(L[i],d.x+20,d.y+5)});requestAnimationFrame(f)}requestAnimationFrame(f)})();
+  x.fillStyle='rgba(255,255,255,.9)';x.font='italic 14px Georgia';D.filter(d=>d.hl).slice(0,4).forEach((d,i)=>x.fillText(L[i],d.x+20,d.y+5));requestAnimationFrame(f)}requestAnimationFrame(f)})();
 
 /* apps -> brain */
 const bw=$('#bw'),bsvg=$('#brainSvg');const NA=64;
@@ -887,29 +816,27 @@ function setBrain(on){BR=on;bw.classList.toggle('on',on);$$('#bSeg button').forE
  $('#brainS').textContent=on?'Without it, the apps don\'t see each other. With it, each task inherits a context it did not originate.':'Out of need or out of acquisitions. Either way, they don\'t share context and they don\'t share memory.';layoutB()}
 addEventListener('resize',layoutB);layoutB();
 
-/* integrations hub */
+/* integrations hub + partner panel */
+const PT=(n,f,b)=>({n,f,b});
 const INT=[
- {k:'AI & agents',t:'Agent protocols',p:'Your agents and ours work together. PayerPulse exposes its skills to any AI agent and can call the tools your teams already use.',tags:['Model Context Protocol (MCP)','Agent2Agent (A2A)','Tool and function calling','Human-in-the-loop approvals','Decision traces']},
- {k:'AI models',t:'Bring your own model',p:'Fourteen reasoning endpoints across eight providers. Choose per workload, including on data residency grounds where it is contractual.',tags:['Azure OpenAI','Amazon Bedrock','Google Vertex AI','Anthropic','OpenAI','Your key, your tenancy']},
- {k:'Standards',t:'Healthcare standards',p:'Built on the standards regulators require, including the CMS interoperability and prior authorization rule.',tags:['HL7 FHIR','Da Vinci (CRD, DTR, PAS)','CMS-0057-F APIs','X12 834 · 837 · 835','X12 270/271 · 276/277 · 278','HL7 v2']},
- {k:'Core admin',t:'Core administration platforms',p:'Your system of record stays. PayerPulse operates across it and makes it reachable.',tags:['Facets','QNXT','HealthRules Payer','HealthEdge','TriZetto','HSP']},
- {k:'Enterprise',t:'Enterprise workflow & CRM',p:'Works alongside the workflow and CRM platforms you already pay for. Not tied to any one of them.',tags:['Salesforce','ServiceNow','Pega','Microsoft']},
- {k:'Data',t:'Data & analytics',p:'Reads from and writes back to the data platforms your teams trust.',tags:['Snowflake','Databricks','Microsoft Fabric']},
- {k:'Engagement',t:'Contact center & clearinghouse',p:'From the member\'s call to the provider\'s claim file.',tags:['Genesys','Amazon Connect','Five9','Availity','Edifecs']}];
-(()=>{const s=$('#hub'),C=280,R=205;let h=`<circle class="pulse" cx="${C}" cy="${C}" r="70"/>`;
+ {k:'AI agents',t:'Open agent protocols',p:'PayerPulse exposes its skills to any AI agent and calls the tools your teams already use, with people approving what matters.',items:[PT('Model Context Protocol','','MCP'),PT('Agent2Agent','','A2A'),PT('Tool calling','','API'),PT('Human approvals','','HITL')]},
+ {k:'AI models',t:'Your choice of model',p:'Choose the right model for each workload. Your key, your tenancy, your invoice.',items:[PT('Microsoft Azure','azure.png'),PT('Anthropic','anthropic.png'),PT('OpenAI','openai.png'),PT('Amazon Bedrock','','AWS'),PT('Google Vertex AI','','GCP')]},
+ {k:'Standards',t:'Healthcare standards',p:'Built on the standards regulators require, including the CMS interoperability and prior authorization rule.',items:[PT('HL7 FHIR','','FHIR'),PT('Da Vinci','','DaV'),PT('CMS-0057-F','','CMS'),PT('X12 EDI','','X12'),PT('HL7 v2','','HL7')]},
+ {k:'Core admin',t:'Core administration',p:'Your system of record stays. PayerPulse works across it and makes it reachable.',items:[PT('Facets','','Fa'),PT('QNXT','','Qx'),PT('HealthRules Payer','','HR')]},
+ {k:'Enterprise',t:'Enterprise workflow & CRM',p:'Works alongside the platforms you already pay for, without being tied to any one of them.',items:[PT('Salesforce','salesforce.webp'),PT('ServiceNow','servicenow.png'),PT('Microsoft','microsoft.webp')]},
+ {k:'Data',t:'Data & analytics',p:'Reads from and writes back to the data platforms your teams trust.',items:[PT('Snowflake','snowflake.webp'),PT('Databricks','databricks.webp')]},
+ {k:'Engagement',t:'Engagement & interoperability',p:'From the member\'s call to the provider\'s claim file.',items:[PT('Genesys','genesys.png'),PT('Amazon Connect','amazon-connect.jpg'),PT('Availity','availity.png'),PT('Edifecs','edifecs.png')]}];
+(()=>{const s=$('#hub'),C=280,R=210;let h=`<defs><radialGradient id="glow"><stop offset="0" stop-color="#DF6014" stop-opacity=".55"/><stop offset="1" stop-color="#DF6014" stop-opacity="0"/></radialGradient></defs><circle cx="${C}" cy="${C}" r="120" fill="url(#glow)"/><circle class="pulse" cx="${C}" cy="${C}" r="78"/><circle class="pulse p2" cx="${C}" cy="${C}" r="78"/>`;
  INT.forEach((it,i)=>{const a=-Math.PI/2+i*2*Math.PI/INT.length,x=C+R*Math.cos(a),y=C+R*Math.sin(a);it.x=x;it.y=y;
-  h+=`<line class="spoke" x1="${C}" y1="${C}" x2="${x}" y2="${y}"/><line class="flow" id="fl${i}" x1="${x}" y1="${y}" x2="${C}" y2="${C}"/>`});
- INT.forEach((it,i)=>{const w=it.k.length*8+30;h+=`<g class="node" id="nd${i}" data-i="${i}"><rect x="${it.x-w/2}" y="${it.y-19}" width="${w}" height="38" rx="6"/><text x="${it.x}" y="${it.y+5}" text-anchor="middle">${it.k}</text></g>`});
- h+=`<g class="core"><rect x="${C-80}" y="${C-34}" width="160" height="68" rx="8"/><text x="${C}" y="${C+2}" text-anchor="middle" font-size="22">PayerPulse</text><text x="${C}" y="${C+22}" text-anchor="middle" font-size="12" font-weight="400" style="font-style:italic;font-family:Georgia">Kairos OS</text></g>`;
- s.innerHTML=h;$('#itabs').innerHTML=INT.map((it,i)=>`<button data-i="${i}">${it.k}</button>`).join('');
- $$('#hub .node,#itabs button').forEach(n=>n.addEventListener('click',()=>{selInt(+n.dataset.i);clearInterval(iT)}))})();
+  h+=`<line class="spoke" x1="${C}" y1="${C}" x2="${x}" y2="${y}"/><line class="flow" x1="${x}" y1="${y}" x2="${C}" y2="${C}"/>`});
+ INT.forEach((it,i)=>{const w=it.k.length*10.2+38;h+=`<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="${it.t}"><rect x="${it.x-w/2}" y="${it.y-23}" width="${w}" height="46" rx="23"/><text x="${it.x}" y="${it.y+6}" text-anchor="middle">${it.k}</text></g>`});
+ h+=`<g class="core"><rect x="${C-92}" y="${C-62}" width="184" height="124" rx="18"/><image href="assets/payerpulse-mark.png" x="${C-22}" y="${C-50}" width="44" height="44"/><text x="${C}" y="${C+22}" text-anchor="middle" font-size="23">PayerPulse</text><text x="${C}" y="${C+44}" text-anchor="middle" font-size="12.5" class="cs">AI-native platform</text></g>`;
+ s.innerHTML=h;
+ $$('#hub .node').forEach(n=>{const go=()=>{selInt(+n.dataset.i);clearInterval(iT)};n.addEventListener('click',go);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})})})();
 let iI=0,iT;
-function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));$$('#itabs button').forEach((b,k)=>b.classList.toggle('on',k===i));
- $('#ipanel').innerHTML=`<h3>${it.t}</h3><p>${it.p}</p><div class="tags">${it.tags.map((t,k)=>`<span style="animation-delay:${k*50}ms">${t}</span>`).join('')}</div>`}
-selInt(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4200);o.disconnect()}},{threshold:.4}).observe($('#hub'));
-
-/* architecture layers */
-$$('.L').forEach(l=>l.addEventListener('click',()=>{const o=l.classList.contains('open');$$('.L').forEach(x=>x.classList.remove('open'));if(!o)l.classList.add('open')}));
+function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));
+ $('#ipanel').innerHTML=`<span class="ik">${String(i+1).padStart(2,'0')} / ${String(INT.length).padStart(2,'0')}</span><h3>${it.t}</h3><p>${it.p}</p><div class="logos">${it.items.map((x,k)=>`<div class="lt2" style="animation-delay:${k*60}ms">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}<b>${x.n}</b></div>`).join('')}</div>`}
+selInt(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4600);o.disconnect()}},{threshold:.4}).observe($('#hub'));
 
 document.fonts&&document.fonts.ready.then(()=>{layoutP();layoutB()});
 sweep(); // last, so every section's code exists before anything already on screen is revealed
