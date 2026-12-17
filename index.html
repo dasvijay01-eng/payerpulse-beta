@@ -748,6 +748,34 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 @media(min-width:340px) and (max-width:520px){.cform .two{grid-template-columns:1fr 1fr!important;gap:10px}}
 @media(min-width:901px){.slab .tx{min-height:42px;display:flex;flex-direction:column;justify-content:center}}
 #tzoom{transform:none!important}
+
+/* ===== round 7: request a demo ===== */
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.demo .sub{margin-bottom:22px}
+.dsteps{list-style:none;counter-reset:d;display:flex;flex-direction:column;gap:14px}
+.dsteps li{counter-increment:d;position:relative;padding-left:52px}
+.dsteps li::before{content:counter(d);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);display:grid;place-items:center;font-weight:900;color:#fff}
+.dsteps li:first-child::before{background:var(--orange);border-color:var(--orange)}
+.dsteps b{display:block;color:#fff;font-size:18px}
+.dsteps span{color:rgba(255,255,255,.8);font-size:15px}
+.dkai{margin-top:24px;color:rgba(255,255,255,.75);font-size:15px}
+.dkai button{background:none;border:0;color:#fff;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0 0 0 4px}
+.demo .cform{border:0;border-radius:18px;padding:28px 30px;box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.demo .cform form{display:grid;gap:14px}
+.fh{font-size:24px;color:var(--dark);font-weight:900;text-transform:uppercase;margin-bottom:2px}
+.demo label em{font-style:normal;font-weight:400;color:#8a90ad}
+.tpick{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.tpick span{width:100%;font-weight:500;font-size:14px;color:var(--dark)}
+.tpick button{border:1.5px solid rgba(40,68,196,.25);background:#fff;color:var(--dark);border-radius:30px;padding:8px 16px;font-size:14px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tpick button:hover{border-color:var(--bright)}
+.tpick button.on{background:var(--dark);border-color:var(--dark);color:#fff}
+.freply{text-align:center;font-size:13px;color:#6b7194;margin-top:-4px}
+@media(max-width:900px){.demo{grid-template-columns:1fr;gap:28px}.demo .cform{padding:22px 18px}}
+@media(max-width:420px){.demo .cform .two{grid-template-columns:1fr!important}}
+.demo .cform form{gap:11px}.demo .cform{padding:24px 28px}
+.fh{font-size:21px}.demo textarea{height:58px;min-height:0;resize:vertical}.demo .cform{padding:22px 28px}.freply{margin-top:-6px}
+#value .bc ul{display:none}
+@media(max-width:520px){.tpick{gap:6px}.tpick button{padding:7px 11px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -762,7 +790,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
     <li><a href="#approach">Approach</a></li>
     <li><a href="#value">Outcomes</a></li>
   </ul>
-  <div class="nav-r"><a class="nav-link" href="#contact">Contact</a><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo</a></div>
+  <div class="nav-r"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo</a></div>
 </div></header>
 
 <!-- 1 HERO -->
@@ -970,33 +998,36 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
   </div>
 </section>
 
-<!-- 14 CONTACT -->
-<section class="paper" id="contact">
-  <div class="wrap contact">
-    <div>
-      <span class="kick rv">CONTACT US</span>
-      <h2 class="rv d1">Let's talk about your plan.</h2>
-      <p class="sub rv d2">Request a detailed product demo, explore the solution for your plan, or send us any question. A PayerPulse specialist will reply within one business day.</p>
-      <div class="cways rv d3">
-        <button class="cw" onclick="setTopic('Product demo')"><b>Product demo</b><span>A live walkthrough shaped around your priorities</span></button>
-        <button class="cw" onclick="setTopic('Solution inquiry')"><b>Solution inquiry</b><span>Explore how PayerPulse fits your plan</span></button>
-        <button class="cw" onclick="setTopic('Partnership')"><b>Partnerships</b><span>Technology and channel partners</span></button>
-        <button class="cw" onclick="setTopic('General inquiry')"><b>General inquiry</b><span>Anything else, including media</span></button>
-      </div>
+<!-- 14 REQUEST A DEMO -->
+<section class="bp" id="contact">
+  <div class="wrap demo">
+    <div class="dl">
+      <span class="kick rv">REQUEST A DEMO</span>
+      <h2 class="rv d1">See PayerPulse<br>on your operation.</h2>
+      <p class="sub rv d2">A live walkthrough with a PayerPulse specialist, shaped around your plan's priorities.</p>
+      <ol class="dsteps rv d3">
+        <li><b>Your priorities first</b><span>Tell us where it hurts. We start with that part of the platform.</span></li>
+        <li><b>The real product</b><span>Live screens and AI agents at work, not slides.</span></li>
+        <li><b>Your path</b><span>What PayerPulse could take on for you, and how to get there.</span></li>
+      </ol>
+      <p class="dkai rv d3">Just a quick question? <button type="button" onclick="openKai()">Ask Kai</button></p>
     </div>
     <div class="cform rv d2">
       <form method="POST" action="https://formspree.io/f/mnpvbnrk" id="contactForm">
         <input type="hidden" name="_subject" id="csubj" value="PayerPulse website: Product demo">
+        <input type="hidden" name="topic" id="topic" value="Product demo">
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="two"><label>First name<input name="first_name" required autocomplete="given-name"></label><label>Last name<input name="last_name" required autocomplete="family-name"></label></div>
-        <div class="two"><label>Work email<input type="email" name="email" required autocomplete="email"></label><label>Organization<input name="organization" required autocomplete="organization"></label></div>
-        <div class="two"><label>Job title<input name="title" autocomplete="organization-title"></label><label>How can we help?<select name="topic" id="topic"><option>Product demo</option><option>Solution inquiry</option><option>Partnership</option><option>Pricing and commercial</option><option>Question for the team</option><option>General inquiry</option></select></label></div>
-        <label>Message<textarea name="message" id="cmsg" rows="3" placeholder="Tell us a little about your plan and what you'd like to see."></textarea></label>
-        <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this inquiry.</label>
-        <button class="btn btn-o" type="submit" style="justify-content:center">Send <span class="arr">→</span></button>
+        <h3 class="fh">Request your demo</h3>
+        <div class="two"><label>Full name<input name="full_name" required autocomplete="name"></label><label>Work email<input type="email" name="email" required autocomplete="email"></label></div>
+        <label>Organization<input name="organization" required autocomplete="organization"></label>
+        <div class="tpick" role="radiogroup" aria-label="I'm interested in"><span>I'm interested in</span><button type="button" data-t="Product demo" class="on" role="radio" aria-checked="true">A demo</button><button type="button" data-t="Partnership" role="radio" aria-checked="false">Partnership</button><button type="button" data-t="Question for the team" role="radio" aria-checked="false">Something else</button></div>
+        <label>Anything we should know? <em>(optional)</em><textarea name="message" id="cmsg" rows="2" placeholder="Your priorities, or the part of the plan you'd like to see."></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this request.</label>
+        <button class="btn btn-o" type="submit" id="csend" style="justify-content:center">Request a demo <span class="arr">→</span></button>
+        <p class="freply">A specialist replies within one business day.</p>
         <p class="ferr" id="ferr">Sorry, your message didn't go through. Please try again in a moment.</p>
       </form>
-      <div class="thanks" id="thanks"><h3>Thank you.</h3><p>Your message is with the PayerPulse team. A specialist will reply within one business day.</p></div>
+      <div class="thanks" id="thanks"><h3>Thank you.</h3><p>Your request is with the PayerPulse team. A specialist will reply within one business day.</p></div>
     </div>
   </div>
 </section>
@@ -1004,7 +1035,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 <footer><div class="wrap">
   <div class="ftop">
     <div class="fb"><img src="assets/payerpulse-mark.png" alt="" class="fm"><div><b>PayerPulse</b><span>The AI-native platform for health plans</span></div></div>
-    <nav class="fl" aria-label="Footer"><a href="#problems">Why PayerPulse</a><a href="#platform">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Outcomes</a><a href="#contact">Contact</a></nav>
+    <nav class="fl" aria-label="Footer"><a href="#problems">Why PayerPulse</a><a href="#platform">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Outcomes</a><a href="#contact">Request a demo</a></nav>
     <div class="fs"><span>A product of</span><img src="assets/Firstsource-logo-white.png" alt="Firstsource"></div>
   </div>
   <div class="fbot">Copyright © 2026 Firstsource. All rights reserved.</div>
@@ -1038,9 +1069,10 @@ $('#vidPlayer').addEventListener('ended',closeVid);
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeVid();closeKai()}});
 
 /* contact form */
-function setTopic(t){const s=$('#topic');if(s)s.value=t;const first=t.split(' ')[0].toLowerCase();
- $$('.cw').forEach(c=>c.classList.toggle('on',c.querySelector('b').textContent.toLowerCase().startsWith(first)))}
-$$('.cw').forEach(c=>c.addEventListener('click',()=>$('#contactForm [name=first_name]').focus({preventScroll:true})));
+function setTopic(t){$('#topic').value=t;const k=t==='Product demo'||t==='Partnership'?t:'Question for the team';
+ $$('.tpick button').forEach(b=>{const on=b.dataset.t===k;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});
+ $('#csend').innerHTML=(k==='Product demo'?'Request a demo':'Send')+' <span class="arr">→</span>'}
+$$('.tpick button').forEach(b=>b.addEventListener('click',()=>setTopic(b.dataset.t)));
 $('#contactForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('[type=submit]');b.disabled=true;$('#ferr').style.display='none';
  $('#csubj').value='PayerPulse website: '+$('#topic').value;
  try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
@@ -1083,7 +1115,7 @@ async function kAsk(i){if(kBusy)return;const f=FAQ[i];kMsg(f.q,true);await kSay(
 function kGo(h,t){closeKai();if(t)setTopic(t);if(h==='#platform')tShow(0,0);document.querySelector(h).scrollIntoView({behavior:RM?'auto':'smooth'})}
 function kMore(){if(kBusy)return;kSay(`Here is everything I can help with:${kMenu()}`)}
 function kRoute(){const q=window.__lastQ||'';closeKai();setTopic('Question for the team');const m=$('#cmsg');if(m&&q)m.value=q;
- $('#contact').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#contactForm [name=first_name]').focus({preventScroll:true}),700)}
+ $('#contact').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#contactForm [name=full_name]').focus({preventScroll:true}),700)}
 function kMatch(q){const s=q.toLowerCase();let best=-1,score=0;FAQ.forEach((f,i)=>{let n=0;f.k.forEach(k=>{const re=new RegExp('(^|[^a-z0-9])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])');if(re.test(s))n+=k.length});if(n>score){score=n;best=i}});return score>=3?best:-1}
 $('#kin').addEventListener('submit',async e=>{e.preventDefault();if(kBusy)return;const q=$('#kq').value.trim();if(!q)return;$('#kq').value='';window.__lastQ=q;const s=q.toLowerCase();kMsg(esc(q),true);
  if(ROUTE.some(w=>new RegExp('\\b'+w.replace(/ /g,'\\s*')+'\\b').test(s))){await kSay(`That's a question our team should answer directly, so you get the right detail for your plan. I'll pass it on.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">Ask something else</button></div>`);return}
