@@ -747,11 +747,9 @@ footer .foot{align-items:flex-start}
       </div>
     </div>
     <div class="cform rv d2">
-      <form method="POST" action="https://api.web3forms.com/submit" id="contactForm">
-        <input type="hidden" name="access_key" value="ee560f9b-be39-4d27-a6b9-3b89cbf499e5">
-        <input type="hidden" name="subject" id="csubj" value="PayerPulse website: Product demo">
-        <input type="hidden" name="from_name" value="PayerPulse website">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <form method="POST" action="https://formspree.io/f/mnpvbnrk" id="contactForm">
+        <input type="hidden" name="_subject" id="csubj" value="PayerPulse website: Product demo">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="two"><label>First name<input name="first_name" required autocomplete="given-name"></label><label>Last name<input name="last_name" required autocomplete="family-name"></label></div>
         <label>Work email<input type="email" name="email" required autocomplete="email"></label>
         <div class="two"><label>Organization<input name="organization" required autocomplete="organization"></label><label>Job title<input name="title" autocomplete="organization-title"></label></div>
@@ -806,7 +804,7 @@ $$('.cw').forEach(c=>c.addEventListener('click',()=>$('#contactForm [name=first_
 $('#contactForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('[type=submit]');b.disabled=true;$('#ferr').style.display='none';
  $('#csubj').value='PayerPulse website: '+$('#topic').value;
  try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
-  const j=await r.json();if(!j.success)throw 0;f.style.display='none';$('#thanks').style.display='block'}catch(_){$('#ferr').style.display='block';b.disabled=false}});
+  const j=await r.json();if(!r.ok||j.ok===false||j.errors)throw 0;f.style.display='none';$('#thanks').style.display='block'}catch(_){$('#ferr').style.display='block';b.disabled=false}});
 
 /* Ask Kai: answers common questions, routes everything else to the team */
 const FAQ=[
