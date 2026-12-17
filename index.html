@@ -802,6 +802,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 /* footer: "A product of" in italic, on the logo's baseline */
 .fs{align-items:flex-end;gap:10px}
 .fs span{font-family:var(--serif);font-style:italic;font-size:17px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.8);line-height:1;padding-bottom:4px}
+@media(max-width:760px){.demo textarea{height:auto;min-height:84px;line-height:1.45}}
 </style>
 </head>
 <body>
@@ -1047,7 +1048,7 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
         <div class="two"><label>Full name<input name="full_name" required autocomplete="name"></label><label>Work email<input type="email" name="email" required autocomplete="email"></label></div>
         <label>Organization<input name="organization" required autocomplete="organization"></label>
         <div class="tpick" role="radiogroup" aria-label="I'm interested in"><span>I'm interested in</span><button type="button" data-t="Product demo" class="on" role="radio" aria-checked="true">A demo</button><button type="button" data-t="Partnership" role="radio" aria-checked="false">Partnership</button><button type="button" data-t="Question for the team" role="radio" aria-checked="false">Something else</button></div>
-        <label>Anything we should know? <em>(optional)</em><textarea name="message" id="cmsg" rows="2" placeholder="Your priorities, or the part of the plan you'd like to see."></textarea></label>
+        <label>Anything we should know? <em>(optional)</em><textarea name="message" id="cmsg" rows="2" placeholder="Your priorities, or what you'd like to see."></textarea></label>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Firstsource may contact me about this request.</label>
         <button class="btn btn-o" type="submit" id="csend" style="justify-content:center">Request a demo <span class="arr">→</span></button>
         <p class="freply">A specialist replies within one business day.</p>
