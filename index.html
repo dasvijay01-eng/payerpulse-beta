@@ -636,7 +636,7 @@ h2{font-size:clamp(26px,2.9vw,42px)}
 /* ===== round 6 ===== */
 /* calmer reveals and section-by-section scrolling */
 .rv{transform:translateY(16px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
-@media(min-width:900px) and (min-height:560px){html{scroll-snap-type:y proximity;scroll-padding-top:70px}section{scroll-snap-align:start}}
+html{scroll-padding-top:70px}
 /* tour */
 .tchap{display:flex;flex-direction:column;gap:3px}
 .tchap h4{font-size:11px;letter-spacing:.14em;color:#8a90ad;margin:10px 0 2px 2px;font-weight:500;text-transform:uppercase}
@@ -746,6 +746,8 @@ footer{background:linear-gradient(115deg,#141838 0%,#1E2247 45%,#113190 100%);pa
 .swipe-hint{display:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:2px;opacity:.6}
 @media(max-width:760px){.bc{padding:18px}.bc h3{font-size:20px}.bc p{font-size:15px;line-height:1.5}.bc li{font-size:14px}.cform{padding:18px}}
 @media(min-width:340px) and (max-width:520px){.cform .two{grid-template-columns:1fr 1fr!important;gap:10px}}
+@media(min-width:901px){.slab .tx{min-height:42px;display:flex;flex-direction:column;justify-content:center}}
+#tzoom{transform:none!important}
 </style>
 </head>
 <body>
@@ -1140,7 +1142,8 @@ $('#probList').innerHTML=P.map((p,i)=>`<button class="prob${i?'':' on'}" data-i=
 function showP(i){$$('.prob').forEach((b,k)=>b.classList.toggle('on',k===i));const pc=$('.pcardx');if(innerWidth<960){const ab=$$('.prob')[i];if(ab.nextElementSibling!==pc)ab.after(pc)}else if(pc.parentElement!==$('.five')){$('.five').appendChild(pc)}const f=$('#probFace'),p=P[i],v=V[VI(p.v)];f.classList.add('out');
  setTimeout(()=>{f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch" onclick="playVid('${p.v}')"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;f.classList.remove('out')},RM?0:230)}
 let pi=0,pt;$$('.prob').forEach(b=>{const go=()=>{pi=+b.dataset.i;showP(pi);clearInterval(pt)};b.addEventListener('click',go)});addEventListener('resize',()=>{const pc=$('.pcardx');if((innerWidth<960)!==(pc.parentElement!==$('.five')))showP(pi)});
-showP(0);
+function lockP(){const pc=$('.pcardx'),f=$('#probFace');pc.style.minHeight='';if(innerWidth<960)return;let m=0;const keep=f.innerHTML;P.forEach((p,i)=>{const v=V[VI(p.v)];f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;m=Math.max(m,pc.offsetHeight)});f.innerHTML=keep;pc.style.minHeight=m+'px'}
+showP(0);setTimeout(lockP,300);document.fonts&&document.fonts.ready.then(lockP);addEventListener('resize',()=>{clearTimeout(window._lp);window._lp=setTimeout(lockP,200)});
 
 /* queue bar + slider */
 $('#walls').innerHTML='<i></i>'.repeat(12);
@@ -1203,7 +1206,7 @@ function tShow(i,b){tI=i;tB=b;const x=TS[i],bt=x.b[b],[L,T,W,H]=bt[0];
   $('#turl').textContent='PayerPulse · '+x.route;tShown=i;
   $$('#tchap button').forEach((c,k)=>{c.classList.toggle('on',k===i);c.setAttribute('aria-selected',k===i);const bar=c.querySelector('.bar');bar.style.animation='none';void bar.offsetWidth;bar.style.animation=k===i?`tfill ${x.b.length*BEAT}ms linear forwards`:''})}
  const sp=$('#tspot');sp.style.left=L+'%';sp.style.top=T+'%';sp.style.width=W+'%';sp.style.height=H+'%';
- const z=$('#tzoom'),cx=L+W/2,cy=T+H/2;z.style.transformOrigin=`${cx}% ${cy}%`;z.style.transform=`scale(${W*H>2200?1.02:1.07})`;
+ const z=$('#tzoom'),cx=L+W/2,cy=T+H/2;
  const c=$('#tcap');c.classList.add('out');setTimeout(()=>{c.innerHTML=`<small>${String(i+1).padStart(2,'0')} / ${String(TS.length).padStart(2,'0')} · ${x.t}</small><p>${bt[1]}</p>`;c.classList.toggle('top',cy>56);c.classList.remove('out')},RM?0:260);
  tNext()}
 function tNext(){clearTimeout(tT);if(!tPlay||!tVis)return;tT=setTimeout(()=>{const x=TS[tI];tB+1<x.b.length?tShow(tI,tB+1):tShow((tI+1)%TS.length,0)},BEAT)}
@@ -1245,7 +1248,8 @@ let iI=0,iT;
 function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));$$('#hub .pk').forEach((f,k)=>f.classList.toggle('on',k===i));
  const N=INT.length;$('#ipanel').innerHTML=`<div class="iph"><span class="ik">${String(i+1).padStart(2,'0')} / ${String(N).padStart(2,'0')} · ${it.k.toUpperCase()}</span><span class="ipnav"><button onclick="stepInt(-1)" aria-label="Previous area">←</button><button onclick="stepInt(1)" aria-label="Next area">→</button></span></div><h3>${it.t}</h3><p>${it.p}</p><div class="ipl">${it.items.map((x,k)=>`<div class="lc" style="animation-delay:${k*60}ms"><span class="lg">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}</span><b>${x.n}${x.s?`<small>${x.s}</small>`:''}</b></div>`).join('')}</div><ul class="ipts">${(it.pts||[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="ipdots">${INT.map((_,k)=>`<i class="${k===i?'on':''}"></i>`).join('')}</div>`}
 function stepInt(d){clearInterval(iT);selInt((iI+d+INT.length)%INT.length)}
-selInt(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4600);o.disconnect()}},{threshold:.4}).observe($('#hub'));
+function lockInt(){const p=$('#ipanel');p.style.minHeight='';let m=0;INT.forEach((_,k)=>{selInt(k);m=Math.max(m,p.offsetHeight)});p.style.minHeight=m+'px';selInt(iI)}
+selInt(0);lockInt();addEventListener('resize',()=>{clearTimeout(window._li);window._li=setTimeout(lockInt,200)});document.fonts&&document.fonts.ready.then(lockInt);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4600);o.disconnect()}},{threshold:.4}).observe($('#hub'));
 
 document.fonts&&document.fonts.ready.then(()=>{layoutP();layoutB()});
 new IntersectionObserver(es=>$('#fab').classList.toggle('away',es[0].isIntersecting),{threshold:.2}).observe($('footer'));
