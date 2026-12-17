@@ -57,11 +57,10 @@ body.clean .draft-note,body.clean .draft-bar{display:none}
 
 /* nav */
 #prog{position:fixed;top:0;left:0;height:3px;background:var(--orange);width:0;z-index:90}
-header{position:fixed;left:0;right:0;top:0;z-index:50;transition:background .4s,transform .45s var(--ease),top .3s}
-body:not(.clean) header{top:36px}
-header.solid{background:rgba(17,49,144,.9);backdrop-filter:blur(14px);top:0!important}
+header{position:fixed;left:0;right:0;top:0;z-index:50;background:rgba(12,17,56,.97);border-bottom:1px solid rgba(255,255,255,.12);transition:box-shadow .4s,transform .45s var(--ease)}
+header.solid{box-shadow:0 10px 30px rgba(0,0,0,.28)}
 header.hide{transform:translateY(-110%)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
 .brand{display:flex;align-items:center;gap:12px;color:#fff}
 .brand .mark{width:40px;height:40px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .brand .wm{font-weight:900;font-size:22px;letter-spacing:-.01em;line-height:1}
@@ -79,7 +78,7 @@ header.hide{transform:translateY(-110%)}
 @media(max-width:560px){.brand span{font-size:17px}.nav .btn{padding:9px 12px;font-size:13px}.osbar small{display:none}.osbar{font-size:20px}}
 
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:100px 0 48px}
+.hero{min-height:100vh;display:flex;align-items:center;padding:122px 0 52px}
 .hero .def{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:18px;margin-bottom:30px}
 .hero .def .w{font-size:15px;letter-spacing:.12em}
 .hero .def .w .it{display:block;font-size:22px;letter-spacing:0;margin-top:4px;color:rgba(255,255,255,.85)}
@@ -108,19 +107,19 @@ header.hide{transform:translateY(-110%)}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
 
 /* pilots -> OS */
-.stage{position:relative;height:390px;margin-top:22px}
+.stage{position:relative;height:300px;margin-top:20px}
 .pcard{position:absolute;left:0;top:0;width:118px;height:84px;border:2px dashed rgba(255,255,255,.75);display:grid;place-items:center;text-align:center;font-weight:700;font-size:15px;line-height:1.1;transition:transform 1.2s var(--ease),border-color .6s,background .6s}
 .stage.os .pcard{border-style:solid;border-color:#fff;background:rgba(255,255,255,.08)}
-.osbar{position:absolute;left:0;right:0;top:196px;height:60px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(20px,3vw,34px);letter-spacing:.02em;opacity:0;transform:scaleX(.6);transition:opacity .8s .3s,transform 1s .3s var(--ease);background:rgba(255,255,255,.06)}
-.osbar small{position:absolute;right:16px;top:10px;font-family:var(--serif);font-style:italic;font-weight:400;font-size:14px}
+.osbar{position:absolute;left:0;right:0;top:100px;height:58px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(20px,3vw,34px);letter-spacing:.02em;opacity:0;transform:scaleX(.6);transition:opacity .8s .3s,transform 1s .3s var(--ease);background:rgba(255,255,255,.06)}
+.osbar small{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-family:var(--serif);font-style:italic;font-weight:400;font-size:14px}
 .osbar::after{content:"✓";position:absolute;right:-2px;top:-2px;bottom:-2px;width:34px;background:var(--orange);display:grid;place-items:center;font-size:18px}
 .stage.os .osbar{opacity:1;transform:none}
-.offices{position:absolute;left:0;right:0;top:300px;display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid rgba(255,255,255,.6);opacity:0;transform:translateY(20px);transition:opacity .8s .7s,transform .8s .7s var(--ease)}
+.offices{position:absolute;left:0;right:0;top:206px;display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid rgba(255,255,255,.6);opacity:0;transform:translateY(20px);transition:opacity .8s .7s,transform .8s .7s var(--ease)}
 .stage.os .offices{opacity:1;transform:none}
 .offices div{padding:16px 20px;border-right:1px solid rgba(255,255,255,.3);font-size:14px;color:rgba(255,255,255,.85)}
 .offices div:last-child{border:0}
 .offices b{display:block;color:#fff;font-size:15px;letter-spacing:.06em;margin-bottom:4px}
-.osnotes{position:absolute;left:0;right:0;top:266px;display:flex;justify-content:space-around;font-family:var(--serif);font-style:italic;font-size:14px;opacity:0;transition:opacity .8s .9s}
+.osnotes{position:absolute;left:0;right:0;top:170px;display:flex;justify-content:space-around;font-family:var(--serif);font-style:italic;font-size:14px;opacity:0;transition:opacity .8s .9s}
 .stage.os .osnotes{opacity:1}
 .seg{display:inline-flex;border:1.5px solid rgba(255,255,255,.6);border-radius:4px;overflow:hidden;margin-top:16px}
 .seg button{background:transparent;border:0;color:#fff;padding:12px 20px;font-size:15px;font-weight:500;cursor:pointer;transition:background .3s,color .3s}
@@ -139,7 +138,7 @@ header.hide{transform:translateY(-110%)}
 .prob.on{background:linear-gradient(90deg,rgba(40,68,196,.06),transparent)}
 .prob .tick{margin-left:auto;color:var(--orange);font-size:22px;opacity:0;transition:opacity .3s}
 .prob.on .tick{opacity:1}
-.pcardx{position:sticky;top:100px;border:2px solid var(--bright);padding:32px;background:#fff;min-height:360px}
+.pcardx{position:relative;border:2px solid var(--bright);padding:32px;background:#fff;min-height:410px}
 .pcardx::before{content:"";position:absolute;top:-2px;right:-2px;width:40px;height:40px;background:linear-gradient(225deg,#fff 50%,var(--bright) 50%)}
 .face{transition:opacity .4s,transform .5s var(--ease)}
 .face.out{opacity:0;transform:translateY(14px)}
@@ -344,11 +343,103 @@ footer{background:var(--dark);color:rgba(255,255,255,.7);padding:46px 0 32px;fon
 .bc.in .viz.merge i:nth-child(1){background:var(--orange)}
 .viz.merge i:nth-child(3){transition-delay:.1s}.viz.merge i:nth-child(4){transition-delay:.2s}.viz.merge i:nth-child(5){transition-delay:.3s}.viz.merge i:nth-child(6){transition-delay:.4s}.viz.merge i:nth-child(7){transition-delay:.5s}.viz.merge i:nth-child(8){transition-delay:.6s}.viz.merge i:nth-child(9){transition-delay:.7s}
 
+/* see the platform */
+.pf{display:grid;grid-template-columns:260px 1fr;gap:22px;margin-top:22px;align-items:start}
+@media(max-width:900px){.pf{grid-template-columns:1fr}}
+.pftabs{display:flex;flex-direction:column;gap:8px}
+@media(max-width:900px){.pftabs{flex-direction:row;overflow-x:auto;padding-bottom:4px}.pftabs button{flex:0 0 200px}}
+.pftabs button{text-align:left;border:1.5px solid rgba(40,68,196,.2);background:#fff;border-radius:12px;padding:13px 16px;cursor:pointer;transition:border-color .25s,background .25s,transform .3s var(--ease)}
+.pftabs button b{display:block;color:var(--dark);font-size:15.5px}
+.pftabs button span{font-size:13.5px;color:#5a6080}
+.pftabs button:hover{transform:translateX(4px)}
+.pftabs button.on{background:var(--dark);border-color:var(--dark)}
+.pftabs button.on b{color:#fff}.pftabs button.on span{color:var(--light)}
+.pfwin{border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(17,49,144,.22);border:1px solid #d8dfee;background:#fff}
+.pfbar{height:34px;background:#eef2f9;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid #d8dfee}
+.pfbar i{width:11px;height:11px;border-radius:50%;background:#f26b5b}.pfbar i:nth-child(2){background:#f5bf4f}.pfbar i:nth-child(3){background:#5cc969}
+.pfbar span{margin-left:12px;font-size:12.5px;color:#6b7194;background:#fff;border-radius:6px;padding:3px 12px}
+.pfview{position:relative;aspect-ratio:16/9;background:#0f1640;overflow:hidden}
+.pfview img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:opacity .25s}
+.pfview img.out{opacity:0}
+.hs{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;border:0;background:var(--orange);color:#fff;font-weight:900;font-size:14px;cursor:pointer;box-shadow:0 0 0 0 rgba(223,96,20,.6);animation:hsp 2.2s infinite;z-index:2}
+@keyframes hsp{70%{box-shadow:0 0 0 12px rgba(223,96,20,0)}100%{box-shadow:0 0 0 0 rgba(223,96,20,0)}}
+.hs em{position:absolute;left:38px;top:-6px;width:250px;background:var(--dark);color:#fff;font-style:normal;font-weight:400;font-size:14px;line-height:1.4;text-align:left;padding:11px 13px;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.35);opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .25s,transform .3s var(--ease)}
+.hs em.l{left:auto;right:38px}.hs em.u{top:auto;bottom:-6px}
+.hs:hover em,.hs:focus em,.hs.on em{opacity:1;transform:none}
+.hs:hover,.hs.on{z-index:3}
+@media(max-width:600px){.hs em{width:190px;font-size:13px}}
+/* hub extras */
+#hub .orbit{fill:none;stroke:rgba(255,255,255,.18);stroke-width:1.5;stroke-dasharray:3 9;animation:spin 60s linear infinite;transform-origin:280px 280px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#hub .pk{opacity:0;transition:opacity .3s}#hub .pk.on{opacity:1}
+#hub .pk circle{fill:var(--orange)}
+#hub .node.on rect{fill:var(--orange);stroke:var(--orange)}
+#hub .node.on text{fill:#fff}
+.ipanel{min-height:380px;display:flex;flex-direction:column}
+.ipts{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:-6px 0 16px}
+.ipts li{font-size:14.5px;color:#fff;display:flex;gap:8px}.ipts li::before{content:"✓";color:var(--orange);font-weight:700}
+.logos{grid-template-columns:repeat(3,1fr)!important;gap:12px!important}
+.lt2{min-height:118px!important;padding:16px 10px 12px!important}
+.lt2 img{max-height:48px!important;max-width:120px!important}
+.lt2 .bd{width:54px!important;height:54px!important;font-size:15px!important}
+@media(max-width:520px){.logos{grid-template-columns:repeat(2,1fr)!important}}
+/* five layers v2 */
+.trace{display:inline-flex;align-items:center;gap:10px;margin-top:6px;border:1.5px solid var(--bright);background:#fff;color:var(--bright);border-radius:30px;padding:10px 18px;font-size:15px;font-weight:500;cursor:pointer;transition:background .25s,color .25s}
+.trace:hover{background:var(--bright);color:#fff}
+.trace i{font-style:normal;font-size:12px}
+.stack{padding-right:170px!important}
+.slab{grid-template-columns:44px 34px 240px 1fr!important;position:relative}
+.slab .ic{font-size:20px;text-align:center}
+.slab .tx p{margin:0}
+.slab .ex{display:block;max-height:0;overflow:hidden;font-family:var(--serif);font-size:14.5px;color:var(--orange);transition:max-height .5s var(--ease),margin .5s}
+.slab.lit{box-shadow:0 0 0 2px var(--orange),0 12px 30px rgba(223,96,20,.18)}
+.stack.traced .slab.lit .ex{max-height:60px;margin-top:6px}
+.slab.core .ex{color:#ffb98a}
+.slab .sd{position:absolute;right:-160px;top:50%;transform:translateY(-50%);width:150px;font-size:13px;font-weight:500;color:#5a6080;letter-spacing:.02em}
+.slab .sd::before{content:"";display:inline-block;width:14px;height:2px;background:#b8c1d9;vertical-align:middle;margin-right:8px}
+.brk{position:absolute;right:0;width:150px;border-left:3px solid var(--orange);border-radius:4px;display:flex;align-items:center;padding-left:14px;transition:top .4s var(--ease),height .4s var(--ease)}
+.brk span{font-weight:900;color:var(--orange);font-size:18px;line-height:1.1}
+.brk span::after{content:"adds these three layers";display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:13px;color:#5a6080;margin-top:4px}
+.fback{margin-top:16px;color:var(--bright);font-weight:500;font-size:16px;display:flex;align-items:center;gap:10px}
+.fback i{font-style:normal;font-size:22px;color:var(--orange);display:inline-block;animation:spin 6s linear infinite}
+@media(max-width:900px){.stack{padding-right:0!important}.slab{grid-template-columns:40px 1fr!important}.slab .ic{display:none}.slab .tx{grid-column:1/-1}.slab .sd{position:static;transform:none;width:auto;grid-column:1/-1}}
+/* trust */
+.tcards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+@media(max-width:900px){.tcards{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tcards{grid-template-columns:1fr}}
+.tc{border:1.5px solid rgba(255,255,255,.25);border-radius:14px;padding:22px;transition:transform .4s var(--ease),background .3s}
+.tc:hover{transform:translateY(-5px);background:rgba(255,255,255,.05)}
+.tc .ti{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(108,177,219,.18);font-size:20px;margin-bottom:14px}
+.tc b{display:block;font-size:18px;margin-bottom:6px}
+.tc p{font-size:15px;color:rgba(255,255,255,.8)}
+.tc.hl{border-color:var(--orange)}.tc.hl .ti{background:rgba(223,96,20,.25)}
+/* how we work */
+.tline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.track2{position:absolute;left:24px;right:24px;top:23px;height:3px;background:rgba(255,255,255,.2)}
+.track2 i{display:block;height:100%;width:0;background:var(--orange);transition:width 1.8s var(--ease)}
+.tline.in .track2 i{width:100%}
+.st2{position:relative;padding-top:66px}
+.dot2{position:absolute;top:0;left:0;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--bright);font-weight:900;font-size:20px;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.12)}
+.st2:nth-child(4) .dot2{background:var(--orange);color:#fff}
+.st2 em{font-style:normal;font-size:13px;letter-spacing:.1em;color:var(--light);text-transform:uppercase}
+.st2 b{display:block;font-size:22px;font-weight:900;margin:4px 0 8px}
+.st2 p{color:rgba(255,255,255,.85);font-size:15.5px}
+@media(max-width:760px){.tline{grid-template-columns:1fr}.track2{display:none}}
+/* outcomes */
+.outs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+@media(max-width:860px){.outs{grid-template-columns:1fr 1fr}}
+.oc{border-radius:14px;padding:20px;background:linear-gradient(115deg,#113190,#2844C4);color:#fff}
+.oc b{display:block;font-size:clamp(28px,3vw,40px);font-weight:900;line-height:1}
+.oc span{display:block;font-size:14.5px;color:rgba(255,255,255,.85);margin-top:8px}
+.oc:nth-child(3){background:linear-gradient(115deg,#b84a0c,#DF6014)}
+.chipq.more{border-style:dashed}
+
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start}
+.contact{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:stretch}
+.contact>div:first-child{display:flex;flex-direction:column}
 @media(max-width:960px){.contact{grid-template-columns:1fr}}
-.cways{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
-.cw{text-align:left;background:#fff;border:1.5px solid rgba(40,68,196,.22);border-radius:10px;padding:18px;cursor:pointer;transition:border-color .25s,transform .35s var(--ease),box-shadow .35s}
+.cways{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:12px;margin-top:22px;flex:1}
+.cw{text-align:left;background:#fff;border:1.5px solid rgba(40,68,196,.22);border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:border-color .25s,transform .35s var(--ease),box-shadow .35s}
 .cw:hover,.cw.on{border-color:var(--bright);transform:translateY(-3px);box-shadow:0 12px 30px rgba(40,68,196,.12)}
 .cw.on{background:#f3f6ff}
 .cw b{display:block;color:var(--bright);font-size:16px;margin-bottom:4px}
@@ -428,7 +519,7 @@ footer .foot{align-items:flex-start}
   <a class="brand" href="#top" aria-label="PayerPulse home"><img class="mark" src="assets/payerpulse-mark.png" alt=""><span class="wm">PayerPulse<small>by Firstsource</small></span></a>
   <ul>
     <li><a href="#problems">Why PayerPulse</a></li>
-    <li><a href="#brain">Platform</a></li>
+    <li><a href="#platform">Platform</a></li>
     <li><a href="#integrations">Integrations</a></li>
     <li><a href="#approach">Approach</a></li>
     <li><a href="#value">Benefits</a></li>
@@ -459,7 +550,7 @@ footer .foot{align-items:flex-start}
   <div class="wrap">
     <span class="kick rv">THE ASK HAS CHANGED</span>
     <h2 class="rv d1">Boards have stopped<br>asking for AI pilots.</h2>
-    <p class="sub rv d2">The first needs vendors. The second needs a blueprint, and nobody is handing you one. Pilots already exist. One AI-native platform lets them work together.</p>
+    <p class="sub rv d2">Pilots need vendors. Running the plan on AI needs a blueprint. One AI-native platform lets the pilots you already have work together.</p>
     <div class="seg rv d3" id="pSeg"><button class="on" onclick="setOS(false)">Last 3 years: pilots, POCs</button><button onclick="setOS(true)">Now: one AI-native platform</button></div>
     <div class="stage rv" id="stage">
       <div class="osbar">AI-NATIVE PLATFORM<small>PayerPulse</small></div>
@@ -529,12 +620,29 @@ footer .foot{align-items:flex-start}
   </div>
 </section>
 
+<!-- 5b SEE THE PLATFORM -->
+<section class="paper" id="platform">
+  <div class="wrap">
+    <span class="kick rv">SEE THE PLATFORM</span>
+    <h2 class="rv d1">One platform.<br>Every corner of the plan.</h2>
+    <p class="sub rv d2">Real PayerPulse screens. Pick an area, then select the numbered points to see what matters.</p>
+    <div class="pf rv">
+      <div class="pftabs" id="pftabs" role="tablist"></div>
+      <div class="pfwin">
+        <div class="pfbar"><i></i><i></i><i></i><span id="pfurl">PayerPulse · Cascadia Health</span></div>
+        <div class="pfview"><img id="pfimg" alt=""><div id="pfhot"></div></div>
+      </div>
+    </div>
+    <p class="illus">Product screens with sample data for a fictional health plan.</p>
+  </div>
+</section>
+
 <!-- 6 INTEGRATIONS + PARTNERS -->
 <section class="bp" id="integrations">
   <div class="wrap">
     <span class="kick rv">INTEGRATIONS &amp; PARTNERS</span>
     <h2 class="rv d1">Connects to everything.<br>Locked to nothing.</h2>
-    <p class="sub rv d2">Open protocols for AI agents, the healthcare standards regulators require, and the platforms you already run. Pick a layer to see what PayerPulse works with.</p>
+    <p class="sub rv d2">Open to the AI agents, healthcare standards and platforms you already use. Pick an area to see what PayerPulse works with.</p>
     <div class="int">
       <svg id="hub" viewBox="0 0 560 560" class="rv" role="img" aria-label="PayerPulse at the center of its integration ecosystem"></svg>
       <div class="ipanel rv d2" id="ipanel" aria-live="polite"></div>
@@ -548,56 +656,47 @@ footer .foot{align-items:flex-start}
   <div class="wrap">
     <span class="kick rv">THE PLATFORM, LAYER BY LAYER</span>
     <h2 class="rv d1">Five layers.<br>One intelligent platform.</h2>
-    <p class="sub rv d2">Your systems stay at the bottom. PayerPulse adds the three layers in the middle, and AI runs the work on top. Every decision feeds back, so the platform gets smarter with use.</p>
+    <p class="sub rv d2">Your systems stay at the bottom. AI runs the work at the top. The three layers in between are what make it intelligent.</p>
+    <button class="trace rv d2" id="traceBtn" onclick="trace()"><i>▶</i><span>Follow one prior authorization through the layers</span></button>
     <div class="stack rv" id="stack">
-      <div class="slab s1"><span class="n">1</span><div class="nm"><b>AI-native operations</b><i>where the work gets done</i></div><p>Claims, eligibility, pharmacy, care management and payments, run with AI agents and people side by side.</p><span class="tg">Runs on PayerPulse</span></div>
-      <div class="slab s2 core"><span class="n">2</span><div class="nm"><b>Domain intelligence</b><i>Domain Harness</i></div><p>Knows the business of a health plan: skills, playbooks, policies and guardrails, built in.</p><span class="tg">PayerPulse</span></div>
-      <div class="slab s3 core"><span class="n">3</span><div class="nm"><b>Organizational context</b><i>Intelligent Context Framework</i></div><p>Knows how your plan works: your rules, your teams and your history. The layer most plans forget.</p><span class="tg">PayerPulse</span></div>
-      <div class="slab s4 core"><span class="n">4</span><div class="nm"><b>Operations intelligence</b><i>Sensors</i></div><p>Sees every task as it happens, through process, task, knowledge and conversation mining.</p><span class="tg">PayerPulse</span></div>
-      <div class="slab s5"><span class="n">5</span><div class="nm"><b>Systems of record</b><i>raw data and transactions</i></div><p>Your core administration, CRM and data platforms. They stay exactly where they are.</p><span class="tg">Yours</span></div>
-      <div class="loop" aria-hidden="true"><span>every decision feeds back</span></div>
+      <div class="slab s1"><span class="n">1</span><span class="ic" aria-hidden="true">⚙</span><div class="nm"><b>AI-native operations</b><i>where the work gets done</i></div><div class="tx"><p>Claims, eligibility, pharmacy, care management and payments, run by AI agents and people side by side.</p><em class="ex">The request is approved on criteria, or routed to a nurse with everything prepared, in minutes.</em></div><span class="sd">AI agents and people</span></div>
+      <div class="slab s2 core"><span class="n">2</span><span class="ic" aria-hidden="true">📘</span><div class="nm"><b>Domain intelligence</b><i>Domain Harness</i></div><div class="tx"><p>Knows the business of a health plan: skills, playbooks, policies and guardrails.</p><em class="ex">Knows the clinical criteria and the plan's medical policy for this service.</em></div></div>
+      <div class="slab s3 core"><span class="n">3</span><span class="ic" aria-hidden="true">🏛</span><div class="nm"><b>Organizational context</b><i>Intelligent Context Framework</i></div><div class="tx"><p>Knows how your plan works: your rules, your teams and your history.</p><em class="ex">Knows this plan's turnaround commitment and which team owns the case.</em></div></div>
+      <div class="slab s4 core"><span class="n">4</span><span class="ic" aria-hidden="true">📡</span><div class="nm"><b>Operations intelligence</b><i>Sensors</i></div><div class="tx"><p>Sees every task as it happens, through process, task and conversation mining.</p><em class="ex">Sees the request arrive by portal, fax or FHIR, and every step after it.</em></div></div>
+      <div class="slab s5"><span class="n">5</span><span class="ic" aria-hidden="true">🗄</span><div class="nm"><b>Systems of record</b><i>data and transactions</i></div><div class="tx"><p>Your core administration, CRM and data platforms.</p><em class="ex">Member, provider and claim data stay in your core admin system.</em></div><span class="sd">Your systems stay</span></div>
+      <div class="brk" id="brk" aria-hidden="true"><span>PayerPulse</span></div>
     </div>
+    <p class="fback rv"><i>↻</i> Every decision feeds back into the middle layers, so PayerPulse gets smarter with use.</p>
   </div>
 </section>
 
-<!-- 9 DRIFT -->
-<section class="ink">
+<!-- 9 TRUST AND CONTROL -->
+<section class="ink" id="trust">
   <div class="wrap">
-    <span class="kick rv">GOVERNED AUTONOMY</span>
-    <h2 class="rv d1">Drift is not a<br>model problem.</h2>
-    <p class="sub rv d2">Treat it as one and you end up watching an accuracy number that moves last.</p>
-    <div class="drift rv">
-      <div class="dt"><span class="n">01</span><b>Monitor input quality</b></div>
-      <div class="dt"><span class="n">02</span><b>Track distribution</b></div>
-      <div class="dt"><span class="n">03</span><b>Set drift alerts</b></div>
-      <div class="dt"><span class="n">04</span><b>Isolate &amp; diagnose</b></div>
-      <div class="dt hl"><span class="n">05</span><b>Chose not to learn<span>Statutory clocks, benefit calculations and regulatory tables, deliberately fixed.</span></b><em>the cheapest control there is</em></div>
-      <div class="dt"><span class="n">06</span><b>Validate with outcomes</b></div>
-      <div class="dt"><span class="n">07</span><b>Respond &amp; govern</b></div>
+    <span class="kick rv">TRUST AND CONTROL</span>
+    <h2 class="rv d1">AI you can trust<br>and control.</h2>
+    <p class="sub rv d2">When AI goes wrong, accuracy is the last number to move. So we watch everything that comes before it.</p>
+    <div class="tcards rv">
+      <div class="tc"><span class="ti">✓</span><b>We check what goes in</b><p>Every input is checked for quality before AI acts on it.</p></div>
+      <div class="tc"><span class="ti">◎</span><b>We spot change early</b><p>Shifts in data and decisions raise an alert long before results slip.</p></div>
+      <div class="tc hl"><span class="ti">🔒</span><b>Some things never change</b><p>Statutory clocks, benefit calculations and regulatory tables are fixed rules. AI never learns them away.</p></div>
+      <div class="tc"><span class="ti">👤</span><b>People stay in control</b><p>Every decision is traced. People approve what matters, and can take autonomy back at any time.</p></div>
     </div>
-    <p class="sub rv" style="margin-top:36px">Choosing not to learn something is a drift control. Few competitors frame it that way.</p>
   </div>
 </section>
 
-<!-- 10 HOW IT ARRIVES -->
+<!-- 10 HOW WE WORK WITH YOU -->
 <section class="bp" id="approach">
   <div class="wrap">
-    <span class="kick rv">HOW IT ARRIVES</span>
-    <h2 class="rv d1">Transform. Implement. Operate.<br>One motion, not three contracts.</h2>
-    <div class="tio rv">
-      <div class="p"><em>01</em><b>Transform</b><span>design the future state with you</span></div><span class="ar">→</span>
-      <div class="p"><em>02</em><b>Implement</b><span>build it on what you already run</span></div><span class="ar">→</span>
-      <div class="p"><em>03</em><b>Operate</b><span>run it with you, to results</span></div>
+    <span class="kick rv">HOW WE WORK WITH YOU</span>
+    <h2 class="rv d1">From first conversation<br>to first results in 90 days.</h2>
+    <p class="sub rv d2">One Firstsource team from design to day-to-day operation. No hand-offs between consultants, integrators and operators.</p>
+    <div class="tline rv" id="tline">
+      <div class="track2"><i></i></div>
+      <div class="st2"><span class="dot2">1</span><em>Weeks 1 to 4</em><b>Design together</b><p>We map your operation, choose the first processes and agree the outcomes with you.</p></div>
+      <div class="st2"><span class="dot2">2</span><em>Weeks 5 to 12</em><b>Build on what you run</b><p>We connect PayerPulse to your systems and put the first AI-powered process live, inside 90 days.</p></div>
+      <div class="st2"><span class="dot2">3</span><em>Ongoing</em><b>Run and improve</b><p>We run it with you. AI takes on more as it proves itself, one task at a time.</p></div>
     </div>
-    <div class="arrive rv">
-      <svg id="stairs" viewBox="0 0 1000 230" preserveAspectRatio="none" aria-hidden="true">
-        <rect class="st" x="10" y="160" width="310" height="70"/><rect class="st" x="340" y="105" width="310" height="125"/><rect class="st" x="670" y="50" width="320" height="180"/>
-        <path class="line" d="M10 160 L320 140 L340 105 L650 85 L670 50 L990 20"/>
-        <text x="34" y="205" font-size="24" font-weight="900">TRUST TO DESIGN</text><text x="364" y="160" font-size="24" font-weight="900">TRUST TO DELIVER</text><text x="694" y="105" font-size="24" font-weight="900">TRUST TO OPERATE</text>
-      </svg>
-      <div class="ninety"><i>⚡</i><b><span>First</span> AI-powered process<br>live inside 90 days</b></div>
-    </div>
-    <p class="sub rv">Autonomy grows as the evidence builds, one task at a time.</p>
   </div>
 </section>
 
@@ -607,6 +706,13 @@ footer .foot{align-items:flex-start}
     <span class="kick rv">THE BENEFIT</span>
     <h2 class="rv d1">More productive now.<br>A simpler estate over time.</h2>
     <p class="sub rv d2">Two kinds of value from one platform.</p>
+    <div class="outs rv">
+      <div class="oc"><b>30–50%</b><span>lower average handle time within 12 to 16 weeks</span></div>
+      <div class="oc"><b>Up to 40%</b><span>fewer handoffs between departments</span></div>
+      <div class="oc"><b>90 days</b><span>to your first AI-powered process, live</span></div>
+      <div class="oc"><b>~60%</b><span>of tasks that need no person at all</span></div>
+    </div>
+    <p class="illus" style="margin-top:8px">Outcomes we target. Based on modeled results; actual results vary by plan.</p>
     <div class="ben">
       <div class="bc rv">
         <div class="viz bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -623,7 +729,6 @@ footer .foot{align-items:flex-start}
         <ul><li>Retire tools on your own schedule</li><li>No rip and replace</li><li>Savings that fund the next step</li></ul>
       </div>
     </div>
-    <div class="rv" style="text-align:center;margin-top:34px"><a class="btn btn-o" href="#contact" onclick="setTopic('Solution inquiry')">Talk to us about your plan <span class="arr">→</span></a></div>
   </div>
 </section>
 
@@ -663,7 +768,7 @@ footer .foot{align-items:flex-start}
 
 <footer><div class="wrap foot">
   <div class="fb"><img src="assets/payerpulse-mark.png" alt="" class="fm"><div><b>PayerPulse</b><span>The AI-native platform for health plans</span></div></div>
-  <nav class="fl"><a href="#problems">Why PayerPulse</a><a href="#brain">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Benefits</a><a href="#contact">Contact</a></nav>
+  <nav class="fl"><a href="#problems">Why PayerPulse</a><a href="#platform">Platform</a><a href="#integrations">Integrations</a><a href="#approach">Approach</a><a href="#value">Benefits</a><a href="#contact">Contact</a></nav>
   <div class="fc"><span class="logo"><img src="assets/Firstsource-logo-standalone.png" alt="Firstsource"></span><div>Copyright © 2026 Firstsource. All rights reserved.</div></div>
 </div></footer>
 
@@ -705,33 +810,46 @@ $('#contactForm').addEventListener('submit',async e=>{e.preventDefault();const f
 
 /* Ask Kai: answers common questions, routes everything else to the team */
 const FAQ=[
- {q:'What is PayerPulse?',k:['what is','payerpulse','overview','explain','platform','about'],a:'PayerPulse is an AI-native platform for health plans. It brings your systems, data, people, partners and AI together, so work is seen and run task by task across the whole operation, from member services to claims to finance.',v:'v5'},
- {q:'Do we have to replace our core admin system?',k:['replace','rip','core admin','facets','qnxt','healthedge','trizetto','migrate','existing system'],a:'No. Your core administration platform stays. PayerPulse runs across the systems you already have and makes them reachable. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
- {q:'What does it connect to?',k:['connect','integrat','api','mcp','a2a','fhir','x12','hl7','salesforce','servicenow','standard','edi'],a:'PayerPulse connects through open APIs and the protocols AI agents use, including MCP and A2A, plus healthcare standards such as HL7 FHIR, Da Vinci and X12 EDI. It works alongside core admin, CRM, data and contact center platforms.',go:'#integrations'},
+ {top:1,q:'What is PayerPulse?',k:['what is payerpulse','payerpulse','overview','tell me about','what do you do','what does it do'],a:'PayerPulse is an AI-native platform for health plans. It brings your systems, data, people, partners and AI together, so work is seen and run task by task across the whole operation, from member services to claims to finance.',v:'v5'},
+ {top:1,q:'Do we have to replace our core admin system?',k:['core admin','core system','facets','qnxt','healthedge','trizetto','rip and replace','rip out','migrate','migration','existing system','replace our system','replace core','replace our core'],a:'No. Your core administration platform stays. PayerPulse runs across the systems you already have and makes them reachable. Over time it helps you retire the tools that no longer earn their place, one at a time.',v:'v1'},
+ {top:1,q:'What does it connect to?',k:['connect','integrat','api','mcp','a2a','fhir','x12','hl7','salesforce','servicenow','standard','edi'],a:'PayerPulse connects through open APIs and the protocols AI agents use, including MCP and A2A, plus healthcare standards such as HL7 FHIR, Da Vinci and X12 EDI. It works alongside core admin, CRM, data and contact center platforms.',go:'#integrations'},
  {q:'Which AI models does it use?',k:['model','llm','openai','anthropic','azure','bedrock','vertex','gpt','claude','key','lock-in','lock in'],a:'You choose. PayerPulse works with many AI providers and you can pick per workload. Your key, your tenancy, your invoice: you hold the model accounts, inside boundaries you control.',go:'#integrations'},
- {q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'The first AI-powered process can be live inside 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
+ {top:1,q:'How quickly can we see value?',k:['how fast','how quickly','time to value','timeline','90 days','how long','get started','discovery','roadmap'],a:'The first AI-powered process can be live inside 90 days. We start from your priorities and build on the systems you already run. Talk to us and we will shape the path for your plan.',go:'#approach'},
  {q:'How is the AI governed and kept safe?',k:['safe','govern','risk','drift','control','human','oversight','trust','audit'],a:'Autonomy is earned task by task, on evidence, and can be taken back. People stay in, on or above the loop depending on the task. Drift is managed with seven controls, including deliberately fixing things that should never be learned, like statutory clocks and benefit calculations.',go:'#approach'},
- {q:'How is it different from other AI solutions?',k:['different','competitor','versus',' vs','point solution','unique','why payerpulse'],a:'Most AI products add another system. PayerPulse is one platform across what you already run, open to any partner and any model, and Firstsource designs, builds and runs it with you.',v:'v5'},];
+ {top:1,q:'How is it different from other AI solutions?',k:['different','competitor','versus',' vs','point solution','unique','why payerpulse'],a:'Most AI products add another system. PayerPulse is one platform across what you already run, open to any partner and any model, and Firstsource designs, builds and runs it with you.',v:'v5'},,
+ {top:1,q:'Can I see the platform?',k:['see the platform','screens','screenshot','show me','look like','interface','ui'],a:'Yes. The "See the platform" section shows real PayerPulse screens, and our team can walk you through it live, shaped around your plan.',go:'#platform'},
+ {q:'Who is Firstsource?',k:['firstsource','who are you as a company','company','who builds','who makes','rpsg','goenka'],a:'Firstsource is a global business process management company and part of the RP-Sanjiv Goenka Group. It runs operations for health plans, healthcare providers, banks and communications companies, and builds PayerPulse on its Kairos AI platform.'},
+ {q:'Where does Firstsource operate?',k:['where is firstsource','where does firstsource','firstsource based','firstsource located','where','located','location','countries','offices','based','headquarters','headquartered'],a:'Firstsource serves clients from delivery centers in the United States, the United Kingdom, India, the Philippines and other countries. Our team can tell you which locations would support your plan.'},
+ {q:'What does AI-native mean?',k:['ai-native','ai native','native'],a:'AI is built into how the work runs, not added on top. PayerPulse sees every task, knows the business of a health plan and your own rules, and gives each task to whoever is better at it, a person or a machine.'},
+ {q:'What is Kairos?',k:['kairos','about kairos','what is kairos','tell me about kairos'],a:'Kairos is the Firstsource AI platform underneath PayerPulse. PayerPulse is Kairos set up for health plans.'},
+ {q:'Which areas of the plan does it cover?',k:['areas','cover','modules','domains','functions','which parts','departments','claims','prior auth','utilization','payment integrity','enrollment','billing','provider network','member'],a:'The whole plan: member and provider experience, claims, prior authorization and utilization management, payment integrity, provider network, enrollment and billing, risk and quality, and finance.',go:'#platform'},
+ {q:'Does it work for Medicare, Medicaid and commercial plans?',k:['medicare','medicaid','commercial','aso','marketplace','lines of business','line of business','dental','vision'],a:'Yes. PayerPulse works across lines of business, including commercial, ASO, marketplace, Medicare Advantage, Medicaid, dental and vision.'},
+ {q:'Will it replace our staff?',k:['replace staff','replace people','replace my staff','replace our staff','staff','jobs','headcount','layoff','layoffs','workforce','employees','people lose'],a:'It changes what people spend their time on. Routine tasks move to machines, and your people focus on the cases that need judgment and care.'},
+ {q:'What is MCP?',k:['what is mcp','model context protocol'],a:'MCP, the Model Context Protocol, is an open standard that lets AI agents use tools and data safely. PayerPulse supports it, so your agents and ours can work together.',go:'#integrations'},
+ {top:1,q:'Can I get a demo?',k:['demo','walkthrough','walk through','presentation','meeting','call'],a:'Of course. Share a few details in the contact form and a PayerPulse specialist will set up a walkthrough shaped around your priorities.',go:'#contact',topic:'Product demo'},
+ {q:'Who are you?',k:['who are you','your name','are you a bot','are you human','are you real','kai'],a:'I\'m Kai, the PayerPulse guide. I answer common questions, and pass anything detailed to our team.'}];
 const ROUTE=['price','pricing','cost','contract','quote','commercial','fee','security','hipaa','soc 2','soc2','hitrust','compliance','residency','reference','customer','client','legal'];
 let kaiInit=false,kBusy=false;
 function kMsg(html,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');d.innerHTML=html;$('#kbody').appendChild(d);$('#kbody').scrollTop=1e6;return d}
 function kSay(html){kBusy=true;const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';$('#kbody').appendChild(t);$('#kbody').scrollTop=1e6;
  return new Promise(r=>setTimeout(()=>{t.remove();kBusy=false;r(kMsg(html))},RM?0:700))}
-function kMenu(){return `<div class="qs">${FAQ.map((f,i)=>`<button class="chipq" onclick="kAsk(${i})">${f.q}</button>`).join('')}</div>`}
+function kMenu(short){const L=FAQ.map((f,i)=>[f,i]).filter(([f])=>!short||f.top);return `<div class="qs">${L.map(([f,i])=>`<button class="chipq" onclick="kAsk(${i})">${f.q}</button>`).join('')}${short?'<button class="chipq more" onclick="kMore()">More questions…</button>':''}</div>`}
 function kActs(f,teamLabel){let a='';if(f.v){const v=V[VI(f.v)];a+=`<button onclick="playVid('${f.v}')">▶ Watch: ${v[1]} (${v[3]})</button>`}
  if(f.go)a+=`<button onclick="kGo('${f.go}','${f.topic||''}')">Show me on the page</button>`;return a+teamLabel}
 function openKai(){$('#kaiPanel').classList.add('open');$('#kaiPanel').setAttribute('aria-hidden','false');$('#fab').style.visibility='hidden';
- if(!kaiInit){kaiInit=true;kSay(`Hi, I'm Kai. I can answer common questions about PayerPulse. Pick one, or type your own.${kMenu()}`)}
+ if(!kaiInit){kaiInit=true;kSay(`Hi, I'm Kai. How can I help you today?${kMenu(true)}`)}
  if(FINE)setTimeout(()=>$('#kq').focus(),350)}
 function closeKai(){$('#kaiPanel').classList.remove('open');$('#kaiPanel').setAttribute('aria-hidden','true');$('#fab').style.visibility=''}
 async function kAsk(i){if(kBusy)return;const f=FAQ[i];kMsg(f.q,true);await kSay(`${f.a}<div class="act">${kActs(f,'<button onclick="kMore()">Another question</button>')}</div>`)}
-function kGo(h,t){closeKai();if(t)setTopic(t);document.querySelector(h).scrollIntoView({behavior:RM?'auto':'smooth'})}
-function kMore(){if(kBusy)return;kSay(`Sure. Here are the questions I can answer:${kMenu()}`)}
+function kGo(h,t){closeKai();if(t)setTopic(t);if(h==='#platform')pfShow(0);document.querySelector(h).scrollIntoView({behavior:RM?'auto':'smooth'})}
+function kMore(){if(kBusy)return;kSay(`Here is everything I can help with:${kMenu()}`)}
 function kRoute(){const q=window.__lastQ||'';closeKai();setTopic('Question for the team');const m=$('#cmsg');if(m&&q)m.value=q;
  $('#contact').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#contactForm [name=first_name]').focus({preventScroll:true}),700)}
-function kMatch(q){const s=' '+q.toLowerCase();let best=-1,score=0;FAQ.forEach((f,i)=>{const n=f.k.filter(k=>s.includes(k)).length;if(n>score){score=n;best=i}});return best}
+function kMatch(q){const s=q.toLowerCase();let best=-1,score=0;FAQ.forEach((f,i)=>{let n=0;f.k.forEach(k=>{const re=new RegExp('(^|[^a-z0-9])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])');if(re.test(s))n+=k.length});if(n>score){score=n;best=i}});return score>=3?best:-1}
 $('#kin').addEventListener('submit',async e=>{e.preventDefault();if(kBusy)return;const q=$('#kq').value.trim();if(!q)return;$('#kq').value='';window.__lastQ=q;const s=q.toLowerCase();kMsg(esc(q),true);
  if(ROUTE.some(w=>new RegExp('\\b'+w.replace(/ /g,'\\s*')+'\\b').test(s))){await kSay(`That's a question our team should answer directly, so you get the right detail for your plan. I'll pass it on.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">Ask something else</button></div>`);return}
+ if(/^(hi|hello|hey|hiya|good (morning|afternoon|evening))\b/i.test(q.trim())){await kSay(`Hello! How can I help you today?${kMenu(true)}`);return}
+ if(/\b(thanks|thank you|thx|cheers)\b/i.test(q)){await kSay(`You're welcome. Is there anything else I can help with?`);return}
  const i=kMatch(q);
  if(i>=0){const f=FAQ[i];await kSay(`${f.a}<div class="act">${kActs(f,'<button onclick="kRoute()">Ask the team</button>')}</div>`);return}
  await kSay(`Good question. I don't want to guess, so I'll route it to a PayerPulse specialist, who will reply within one business day.<div class="act"><button class="pri" onclick="kRoute()">Send it to the team</button><button onclick="kMore()">See common questions</button></div>`)});
@@ -747,7 +865,7 @@ function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 /* scroll: progress, header, nav, fab */
 let lastY=0;addEventListener('scroll',()=>{const y=scrollY;$('#prog').style.width=y/(document.documentElement.scrollHeight-innerHeight)*100+'%';
  const h=$('#hdr');h.classList.toggle('solid',y>40);h.classList.toggle('hide',y>700&&y>lastY);lastY=y;$('#fab').classList.toggle('show',y>innerHeight);
- let c='';['problems','brain','integrations','approach','value'].forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4)c=id});
+ let c='';['problems','platform','integrations','approach','value'].forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4)c=id});
  $$('.nav ul a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+c))},{passive:true});
 
 /* counters + reveal */
@@ -769,8 +887,8 @@ let OS=false;
 function layoutP(){const W=stage.clientWidth,cards=$$('.pcard'),mob=W<760,cw=mob?84:Math.min(118,Math.floor((W-10*8)/11)),ch=mob?64:84;
  cards.forEach((c,i)=>{c.style.width=cw+'px';c.style.height=ch+'px';let x,y,r;
   if(!OS){const a=Math.sin(i*12.99)*43758.5,b=Math.sin(i*78.23)*12345.6,fa=a-Math.floor(a),fb=b-Math.floor(b);
-   x=(i%6)/6*(W-cw)+fa*30;y=(i<6?6:(mob?180:96))+fb*(mob?120:80);r=(fa-.5)*18;if(!mob&&i>=6)x+=W/12}
-  else{const cols=mob?4:11,gap=mob?6:Math.max(6,(W-cols*cw)/(cols-1));x=(i%cols)*(cw+gap);y=mob?(390-ch*3-16)+Math.floor(i/cols)*(ch+6):196-ch-12;r=0;if(mob)x=(i%cols)*((W-cw)/(cols-1))}
+   x=(i%6)/6*(W-cw)+fa*30;y=(i<6?0:(mob?180:110))+fb*(mob?120:70);r=(fa-.5)*18;if(!mob&&i>=6)x+=W/12}
+  else{const cols=mob?4:11,gap=mob?6:Math.max(6,(W-cols*cw)/(cols-1));x=(i%cols)*(cw+gap);y=mob?(390-ch*3-16)+Math.floor(i/cols)*(ch+6):0;r=0;if(mob)x=(i%cols)*((W-cw)/(cols-1))}
   c.style.transform=`translate(${x}px,${y}px) rotate(${r}deg)`})}
 function setOS(on){OS=on;stage.classList.toggle('os',on);$$('#pSeg button').forEach((b,i)=>b.classList.toggle('on',(i===1)===on));layoutP()}
 addEventListener('resize',layoutP);layoutP();
@@ -785,8 +903,8 @@ const P=[
 $('#probList').innerHTML=P.map((p,i)=>`<button class="prob${i?'':' on'}" data-i="${i}"><span class="n">0${i+1}</span><span class="tx"><b>${p.t}</b><span>${p.s}</span></span><span class="tick">✓</span></button>`).join('');
 function showP(i){$$('.prob').forEach((b,k)=>b.classList.toggle('on',k===i));const f=$('#probFace'),p=P[i],v=V[VI(p.v)];f.classList.add('out');
  setTimeout(()=>{f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch" onclick="playVid('${p.v}')"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;f.classList.remove('out')},RM?0:230)}
-let pi=0,pt;$$('.prob').forEach(b=>{const go=()=>{pi=+b.dataset.i;showP(pi);clearInterval(pt)};b.addEventListener('click',go);if(FINE)b.addEventListener('mouseenter',go)});
-showP(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){pt=setInterval(()=>{pi=(pi+1)%5;showP(pi)},4800);o.disconnect()}},{threshold:.4}).observe($('#problems'));
+let pi=0,pt;$$('.prob').forEach(b=>{const go=()=>{pi=+b.dataset.i;showP(pi);clearInterval(pt)};b.addEventListener('click',go)});
+showP(0);
 
 /* queue bar + slider */
 $('#walls').innerHTML='<i></i>'.repeat(12);
@@ -816,26 +934,52 @@ function setBrain(on){BR=on;bw.classList.toggle('on',on);$$('#bSeg button').forE
  $('#brainS').textContent=on?'Without it, the apps don\'t see each other. With it, each task inherits a context it did not originate.':'Out of need or out of acquisitions. Either way, they don\'t share context and they don\'t share memory.';layoutB()}
 addEventListener('resize',layoutB);layoutB();
 
+/* see the platform */
+const PF=[
+ {t:'Plan Command Center',d:'The whole plan on one page.',img:'command-center',spots:[[44,47,'Members, admin cost, loss ratio, care gaps and AI success rate, live for the whole plan.'],[27,68,'Work tracked task by task: how much machines finish, and how fast.'],[9,52,'Every department of the plan in one place, from front office to back office.'],[42,3,'Switch between lines of business: commercial, Medicare, Medicaid and more.']]},
+ {t:'Claims',d:'Every claim from receipt to payment.',img:'claims',spots:[[42,33,'Who does the work, and how much human oversight each step has.'],[58,52,'Today\'s throughput, split between people and AI.'],[33,82,'Findings tell the team what needs a decision, such as claims about to accrue interest.'],[80,82,'Outcomes against target, for the plan and for each team.']]},
+ {t:'Prior authorization',d:'Utilization management, faster and fairer.',img:'utilization',spots:[[43,57,'Requests arriving by portal, fax and electronic prior authorization (FHIR).'],[37,78,'Straightforward requests approved on clinical criteria, with no clinician needed.'],[51,33,'Human in the loop: clinicians decide every case that needs judgment.']]},
+ {t:'Payment integrity',d:'Stop leakage before and after payment.',img:'payment-integrity',spots:[[50,50,'Recoveries, leakage and hit rate across every reviewed claim.'],[42,65,'Accuracy watched both ways: claims flagged wrongly, and claims missed.'],[38,82,'Savings trends, month by month.']]},
+ {t:'Member & provider experience',d:'Every interaction, with full context.',img:'member-experience',spots:[[43,57,'Calls, chat, portal and secure messages in one console.'],[90,57,'Shows when the answer is waiting on claims, UM or billing, so nothing falls through.'],[43,77,'First-contact resolution tracked against target, every day.']]}];
+$('#pftabs').innerHTML=PF.map((x,i)=>`<button role="tab" data-i="${i}"><b>${x.t}</b><span>${x.d}</span></button>`).join('');
+function pfShow(i){const x=PF[i],img=$('#pfimg');$$('#pftabs button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
+ img.classList.add('out');setTimeout(()=>{img.src=`assets/screens/${x.img}.jpg`;img.alt=`PayerPulse ${x.t} screen`;img.onload=()=>img.classList.remove('out');
+  $('#pfhot').innerHTML=x.spots.map((sp,k)=>`<button class="hs" style="left:${sp[0]}%;top:${Math.min(94,sp[1]*1.111)}%" aria-label="Point ${k+1}"><span>${k+1}</span><em class="${sp[0]>60?'l':''} ${sp[1]>62?'u':''}">${sp[2]}</em></button>`).join('')},RM?0:180)}
+$$('#pftabs button').forEach(b=>b.addEventListener('click',()=>pfShow(+b.dataset.i)));
+$('#pfhot').addEventListener('click',e=>{const h=e.target.closest('.hs');if(!h)return;const on=h.classList.contains('on');$$('.hs').forEach(x=>x.classList.remove('on'));if(!on)h.classList.add('on')});
+pfShow(0);PF.forEach(x=>{const im=new Image();im.src=`assets/screens/${x.img}.jpg`});
+
+/* five layers: bracket and trace */
+function layoutStack(){const st=$('#stack'),a=st.querySelector('.s2'),b=st.querySelector('.s4'),k=$('#brk');if(!a||!b)return;
+ if(innerWidth<900){k.style.display='none';return}k.style.display='';k.style.top=a.offsetTop+'px';k.style.height=(b.offsetTop+b.offsetHeight-a.offsetTop)+'px'}
+addEventListener('resize',layoutStack);layoutStack();
+let traceT=[];
+function trace(){const st=$('#stack'),btn=$('#traceBtn');traceT.forEach(clearTimeout);traceT=[];
+ if(st.classList.contains('traced')){st.classList.remove('traced');$$('.slab').forEach(x=>x.classList.remove('lit'));btn.querySelector('span').textContent='Follow one prior authorization through the layers';btn.querySelector('i').textContent='▶';setTimeout(layoutStack,500);return}
+ st.classList.add('traced');btn.querySelector('span').textContent='Hide the example';btn.querySelector('i').textContent='✕';
+ ['.s5','.s4','.s3','.s2','.s1'].forEach((c,k)=>traceT.push(setTimeout(()=>{st.querySelector(c).classList.add('lit');layoutStack()},RM?0:k*550)));
+ traceT.push(setTimeout(layoutStack,RM?50:3200))}
+
 /* integrations hub + partner panel */
 const PT=(n,f,b)=>({n,f,b});
 const INT=[
- {k:'AI agents',t:'Open agent protocols',p:'PayerPulse exposes its skills to any AI agent and calls the tools your teams already use, with people approving what matters.',items:[PT('Model Context Protocol','','MCP'),PT('Agent2Agent','','A2A'),PT('Tool calling','','API'),PT('Human approvals','','HITL')]},
- {k:'AI models',t:'Your choice of model',p:'Choose the right model for each workload. Your key, your tenancy, your invoice.',items:[PT('Microsoft Azure','azure.png'),PT('Anthropic','anthropic.png'),PT('OpenAI','openai.png'),PT('Amazon Bedrock','','AWS'),PT('Google Vertex AI','','GCP')]},
- {k:'Standards',t:'Healthcare standards',p:'Built on the standards regulators require, including the CMS interoperability and prior authorization rule.',items:[PT('HL7 FHIR','','FHIR'),PT('Da Vinci','','DaV'),PT('CMS-0057-F','','CMS'),PT('X12 EDI','','X12'),PT('HL7 v2','','HL7')]},
- {k:'Core admin',t:'Core administration',p:'Your system of record stays. PayerPulse works across it and makes it reachable.',items:[PT('Facets','','Fa'),PT('QNXT','','Qx'),PT('HealthRules Payer','','HR')]},
- {k:'Enterprise',t:'Enterprise workflow & CRM',p:'Works alongside the platforms you already pay for, without being tied to any one of them.',items:[PT('Salesforce','salesforce.webp'),PT('ServiceNow','servicenow.png'),PT('Microsoft','microsoft.webp')]},
- {k:'Data',t:'Data & analytics',p:'Reads from and writes back to the data platforms your teams trust.',items:[PT('Snowflake','snowflake.webp'),PT('Databricks','databricks.webp')]},
- {k:'Engagement',t:'Engagement & interoperability',p:'From the member\'s call to the provider\'s claim file.',items:[PT('Genesys','genesys.png'),PT('Amazon Connect','amazon-connect.jpg'),PT('Availity','availity.png'),PT('Edifecs','edifecs.png')]}];
-(()=>{const s=$('#hub'),C=280,R=210;let h=`<defs><radialGradient id="glow"><stop offset="0" stop-color="#DF6014" stop-opacity=".55"/><stop offset="1" stop-color="#DF6014" stop-opacity="0"/></radialGradient></defs><circle cx="${C}" cy="${C}" r="120" fill="url(#glow)"/><circle class="pulse" cx="${C}" cy="${C}" r="78"/><circle class="pulse p2" cx="${C}" cy="${C}" r="78"/>`;
+ {k:'AI agents',pts:['Any agent can call PayerPulse skills','People approve what matters'],t:'Open agent protocols',p:'PayerPulse exposes its skills to any AI agent and calls the tools your teams already use, with people approving what matters.',items:[PT('Model Context Protocol','','MCP'),PT('Agent2Agent','','A2A'),PT('Tool calling','','API'),PT('Human approvals','','HITL')]},
+ {k:'AI models',pts:['Pick the model per workload','You hold the keys and the bill'],t:'Your choice of model',p:'Choose the right model for each workload. Your key, your tenancy, your invoice.',items:[PT('Microsoft Azure','azure.png'),PT('Anthropic','anthropic.png'),PT('OpenAI','openai.png'),PT('Amazon Bedrock','','AWS'),PT('Google Vertex AI','','GCP')]},
+ {k:'Standards',pts:['Ready for CMS interoperability rules','EDI and FHIR in one place'],t:'Healthcare standards',p:'Built on the standards regulators require, including the CMS interoperability and prior authorization rule.',items:[PT('HL7 FHIR','','FHIR'),PT('Da Vinci','','DaV'),PT('CMS-0057-F','','CMS'),PT('X12 EDI','','X12'),PT('HL7 v2','','HL7')]},
+ {k:'Core admin',pts:['No rip and replace','Makes your core system reachable by AI'],t:'Core administration',p:'Your system of record stays. PayerPulse works across it and makes it reachable.',items:[PT('Facets','','Fa'),PT('QNXT','','Qx'),PT('HealthRules Payer','','HR')]},
+ {k:'Enterprise',pts:['Works alongside your CRM and workflow','Not tied to any one vendor'],t:'Enterprise workflow & CRM',p:'Works alongside the platforms you already pay for, without being tied to any one of them.',items:[PT('Salesforce','salesforce.webp'),PT('ServiceNow','servicenow.png'),PT('Microsoft','microsoft.webp')]},
+ {k:'Data',pts:['Reads and writes back','Your data stays where it is'],t:'Data & analytics',p:'Reads from and writes back to the data platforms your teams trust.',items:[PT('Snowflake','snowflake.webp'),PT('Databricks','databricks.webp')]},
+ {k:'Engagement',pts:['Member calls and provider files','Full context for every interaction'],t:'Engagement & interoperability',p:'From the member\'s call to the provider\'s claim file.',items:[PT('Genesys','genesys.png'),PT('Amazon Connect','amazon-connect.jpg'),PT('Availity','availity.png'),PT('Edifecs','edifecs.png')]}];
+(()=>{const s=$('#hub'),C=280,R=210;let h=`<circle class="orbit" cx="${C}" cy="${C}" r="${R}"/><defs><radialGradient id="glow"><stop offset="0" stop-color="#DF6014" stop-opacity=".55"/><stop offset="1" stop-color="#DF6014" stop-opacity="0"/></radialGradient></defs><circle cx="${C}" cy="${C}" r="120" fill="url(#glow)"/><circle class="pulse" cx="${C}" cy="${C}" r="78"/><circle class="pulse p2" cx="${C}" cy="${C}" r="78"/>`;
  INT.forEach((it,i)=>{const a=-Math.PI/2+i*2*Math.PI/INT.length,x=C+R*Math.cos(a),y=C+R*Math.sin(a);it.x=x;it.y=y;
-  h+=`<line class="spoke" x1="${C}" y1="${C}" x2="${x}" y2="${y}"/><line class="flow" x1="${x}" y1="${y}" x2="${C}" y2="${C}"/>`});
+  h+=`<line class="spoke" x1="${C}" y1="${C}" x2="${x}" y2="${y}"/><line class="flow" x1="${x}" y1="${y}" x2="${C}" y2="${C}"/><g class="pk">${[0,.45,.9].map(d=>`<circle r="4.5"><animateMotion dur="1.35s" begin="${d}s" repeatCount="indefinite" path="M${x} ${y} L${C} ${C}"/></circle>`).join('')}</g>`});
  INT.forEach((it,i)=>{const w=it.k.length*10.2+38;h+=`<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="${it.t}"><rect x="${it.x-w/2}" y="${it.y-23}" width="${w}" height="46" rx="23"/><text x="${it.x}" y="${it.y+6}" text-anchor="middle">${it.k}</text></g>`});
  h+=`<g class="core"><rect x="${C-92}" y="${C-62}" width="184" height="124" rx="18"/><image href="assets/payerpulse-mark.png" x="${C-22}" y="${C-50}" width="44" height="44"/><text x="${C}" y="${C+22}" text-anchor="middle" font-size="23">PayerPulse</text><text x="${C}" y="${C+44}" text-anchor="middle" font-size="12.5" class="cs">AI-native platform</text></g>`;
  s.innerHTML=h;
  $$('#hub .node').forEach(n=>{const go=()=>{selInt(+n.dataset.i);clearInterval(iT)};n.addEventListener('click',go);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})})})();
 let iI=0,iT;
-function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));
- $('#ipanel').innerHTML=`<span class="ik">${String(i+1).padStart(2,'0')} / ${String(INT.length).padStart(2,'0')}</span><h3>${it.t}</h3><p>${it.p}</p><div class="logos">${it.items.map((x,k)=>`<div class="lt2" style="animation-delay:${k*60}ms">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}<b>${x.n}</b></div>`).join('')}</div>`}
+function selInt(i){iI=i;const it=INT[i];$$('#hub .node').forEach((n,k)=>n.classList.toggle('on',k===i));$$('#hub .flow').forEach((f,k)=>f.classList.toggle('on',k===i));$$('#hub .pk').forEach((f,k)=>f.classList.toggle('on',k===i));
+ $('#ipanel').innerHTML=`<span class="ik">${String(i+1).padStart(2,'0')} / ${String(INT.length).padStart(2,'0')}</span><h3>${it.t}</h3><p>${it.p}</p><ul class="ipts">${(it.pts||[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="logos">${it.items.map((x,k)=>`<div class="lt2" style="animation-delay:${k*60}ms">${x.f?`<img src="assets/partners/${x.f}" alt="">`:`<span class="bd">${x.b}</span>`}<b>${x.n}</b></div>`).join('')}</div>`}
 selInt(0);new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!RM){iT=setInterval(()=>selInt((iI+1)%INT.length),4600);o.disconnect()}},{threshold:.4}).observe($('#hub'));
 
 document.fonts&&document.fonts.ready.then(()=>{layoutP();layoutB()});
