@@ -45,6 +45,7 @@ section{padding:62px 0;position:relative;overflow:hidden}
 .btn-o{background:var(--orange);color:#fff;box-shadow:0 10px 30px rgba(223,96,20,.35)}
 .btn-w{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
 .btn-w:hover{background:#fff;color:var(--bright)}
+.btn-w .pl{font-size:.78em;margin-right:2px}
 .btn-b{border-color:var(--bright);color:var(--bright);background:#fff}
 .btn-b:hover{background:var(--bright);color:#fff}
 .btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
@@ -877,7 +878,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     </div>
     <h1><span class="ln"><span>One AI-native</span></span><span class="ln"><span>platform for the</span></span><span class="ln"><span>whole health plan<b class="dot">.</b></span></span></h1>
     <p class="sub fade">PayerPulse brings your systems, data, people, partners and AI together on one intelligent platform. It runs across the technology you already have and connects to everything you use.</p>
-    <div class="ctas fade"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo <span class="arr">→</span></a><button class="btn btn-w" onclick="playVid(0)">Watch the overview · 2:48</button></div>
+    <div class="ctas fade"><a class="btn btn-o" href="#contact" onclick="setTopic('Product demo')">Request a demo <span class="arr">→</span></a><button class="btn btn-w" onclick="playVid(0,0,0,'Platform overview')"><span class="pl">▶</span> Platform overview</button></div>
     <div class="chipsrow fade"><span>AI-native, end to end</span><span>Runs across what you already have</span><span>Open APIs, MCP, A2A, FHIR, X12</span><span>Designed, built and run with you</span></div>
   </div>
 </section>
@@ -1132,11 +1133,16 @@ const V=[
  ['v1','Value without rip and replace','How fast can we get value without ripping out the systems we run on?','2:29'],
  ['v2','Proof, not promises','How do we know AI actually makes the operation cheaper?','1:57'],
  ['v4','One pane of glass','Can one screen replace the systems my teams swivel between, and what can we retire?','1:53'],
- ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:36']];
+ ['v3','Just say it','Can my people simply ask for what they need, in plain words?','1:36'],
+ ['v5b','The coworker','What is it like to have Kai working beside my people, day to day?','4:20']];
 const VI=k=>V.findIndex(v=>v[0]===k);
-function playVid(i){if(typeof i==='string')i=VI(i);const v=V[i],el=$('#vidPlayer');el.poster=`videos/${v[0]}_poster.jpg`;el.src=`videos/${v[0]}_female.mp4`;$('#vidTitle').textContent=v[1];$('#vidModal').classList.add('open');el.play().catch(()=>{})}
+let vEnd=0,vSt=0;
+function playVid(i,st,en,ti){if(typeof i==='string')i=VI(i);const v=V[i],el=$('#vidPlayer');el.poster=`videos/${v[0]}_poster.jpg`;vEnd=en||0;vSt=st||0;el.src=`videos/${v[0]}_female.mp4`;$('#vidTitle').textContent=ti||v[1];$('#vidModal').classList.add('open');el.play().catch(()=>{})}
+function playClip(n){const p=P[n];playVid(p.v,p.cs,p.ce,p.vt)}
 function closeVid(){$('#vidPlayer').pause();$('#vidModal').classList.remove('open')}
 $('#vidPlayer').addEventListener('ended',closeVid);
+$('#vidPlayer').addEventListener('loadedmetadata',e=>{if(vSt){e.target.currentTime=vSt;vSt=0}});
+$('#vidPlayer').addEventListener('timeupdate',e=>{if(vEnd&&e.target.currentTime>=vEnd){vEnd=0;e.target.pause()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeVid();closeKai()}});
 
 /* contact form */
@@ -1176,7 +1182,7 @@ function kMsg(html,me){const d=document.createElement('div');d.className='msg'+(
 function kSay(html){kBusy=true;const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';$('#kbody').appendChild(t);$('#kbody').scrollTop=1e6;
  return new Promise(r=>setTimeout(()=>{t.remove();kBusy=false;r(kMsg(html))},RM?0:700))}
 function kMenu(short){const L=FAQ.map((f,i)=>[f,i]).filter(([f])=>!short||f.top);return `<div class="qs">${L.map(([f,i])=>`<button class="chipq" onclick="kAsk(${i})">${f.q}</button>`).join('')}${short?'<button class="chipq more" onclick="kMore()">More questions…</button>':''}</div>`}
-function kActs(f,teamLabel){let a='';if(f.v){const v=V[VI(f.v)];a+=`<button onclick="playVid('${f.v}')">▶ Watch: ${v[1]} (${v[3]})</button>`}
+function kActs(f,teamLabel){let a='';if(f.v){const v=V[VI(f.v)];a+=`<button onclick="playVid('${f.v}')">▶ Watch: ${v[1]}</button>`}
  if(f.go)a+=`<button onclick="kGo('${f.go}','${f.topic||''}')">Show me on the page</button>`;return a+teamLabel}
 function openKai(){$('#kaiPanel').classList.add('open');$('#kaiPanel').setAttribute('aria-hidden','false');$('#fab').style.visibility='hidden';
  if(!kaiInit){kaiInit=true;kSay(`Hi, I'm Kai. How can I help you today?${kMenu(true)}`)}
@@ -1237,16 +1243,16 @@ addEventListener('resize',layoutP);layoutP();
 
 /* five problems */
 const P=[
- {t:'Adoption doesn\'t compound.',s:'Eleven pilots, each a fresh bet.',h:'Eleven pilots. None of them compounding.',p:'Each pilot asks for trust up front, as one yes or no on the whole thing. Nothing one learns carries to the next.',a:'Bet on a whole system, pilot by pilot.',b:'Autonomy earned per task, on evidence, and revocable. Trust that builds.',v:'v2'},
- {t:'The unit of work is wrong.',s:'You automate departments. Work doesn\'t live there.',h:'Work crosses twelve departments.',p:'One prior authorization is 18 minutes of work inside 4.1 days. The touches were never the problem. The handoffs were.',a:'Automate each department\'s steps.',b:'Around 1,300 atomic tasks, each done by whoever is better at it, person or machine.',v:'v3'},
- {t:'Every AI product adds a system.',s:'The estate only ever grows.',h:'Hundreds of apps. A bill that only grows.',p:'Each new capability is another contract, another integration, another thing to run. Every acquisition adds more.',a:'Another product, another system to run.',b:'One AI-native platform across them, retiring what no longer earns its place.',v:'v4'},
- {t:'You don\'t own the model, the pipe or the meter.',s:'Someone else does.',h:'You\'re renting the intelligence.',p:'One engine everywhere means zero moat and maximum dependency. When the price moves, you have no position.',a:'One vendor\'s model, one vendor\'s meter.',b:'The right model for each task, across providers. Your key, your tenancy, your invoice.',v:'v5'},
- {t:'Executives can\'t tell whether AI is saving or costing money.',s:'The one that settles the next board cycle.',h:'Proof, not promises.',p:'Pilot dashboards report activity, not economics. Boards want to see admin cost per member move.',a:'Activity metrics and anecdotes.',b:'Task-level evidence tied to cost, visible to every executive.',v:'v2'}];
+ {t:'Adoption doesn\'t compound.',s:'Eleven pilots, each a fresh bet.',h:'Eleven pilots. None of them compounding.',p:'Each pilot asks for trust up front, as one yes or no on the whole thing. Nothing one learns carries to the next.',a:'Bet on a whole system, pilot by pilot.',b:'Autonomy earned per task, on evidence, and revocable. Trust that builds.',v:'v5b',cs:0,ce:63,vt:'Why pilots don\'t add up'},
+ {t:'The unit of work is wrong.',s:'You automate departments. Work doesn\'t live there.',h:'Work crosses twelve departments.',p:'One prior authorization is 18 minutes of work inside 4.1 days. The touches were never the problem. The handoffs were.',a:'Automate each department\'s steps.',b:'Around 1,300 atomic tasks, each done by whoever is better at it, person or machine.',v:'v4',cs:0,ce:74,vt:'One record, not a relay between teams'},
+ {t:'Every AI product adds a system.',s:'The estate only ever grows.',h:'Hundreds of apps. A bill that only grows.',p:'Each new capability is another contract, another integration, another thing to run. Every acquisition adds more.',a:'Another product, another system to run.',b:'One AI-native platform across them, retiring what no longer earns its place.',v:'v4',cs:74,ce:0,vt:'Fewer systems, not more'},
+ {t:'You don\'t own the model, the pipe or the meter.',s:'Someone else does.',h:'You\'re renting the intelligence.',p:'One engine everywhere means zero moat and maximum dependency. When the price moves, you have no position.',a:'One vendor\'s model, one vendor\'s meter.',b:'The right model for each task, across providers. Your key, your tenancy, your invoice.',v:'v2',cs:57,ce:79,vt:'The right model for each task'},
+ {t:'Executives can\'t tell whether AI is saving or costing money.',s:'The one that settles the next board cycle.',h:'Proof, not promises.',p:'Pilot dashboards report activity, not economics. Boards want to see admin cost per member move.',a:'Activity metrics and anecdotes.',b:'Task-level evidence tied to cost, visible to every executive.',v:'v2',cs:0,ce:0,vt:'Proof, not promises'}];
 $('#probList').innerHTML=P.map((p,i)=>`<button class="prob${i?'':' on'}" data-i="${i}"><span class="n">0${i+1}</span><span class="tx"><b>${p.t}</b><span>${p.s}</span></span><span class="tick">✓</span></button>`).join('');
 function showP(i){$$('.prob').forEach((b,k)=>b.classList.toggle('on',k===i));const pc=$('.pcardx');if(innerWidth<960){const ab=$$('.prob')[i];if(ab.nextElementSibling!==pc)ab.after(pc)}else if(pc.parentElement!==$('.five')){$('.five').appendChild(pc)}const f=$('#probFace'),p=P[i],v=V[VI(p.v)];f.classList.add('out');
- setTimeout(()=>{f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch" onclick="playVid('${p.v}')"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;f.classList.remove('out')},RM?0:230)}
+ setTimeout(()=>{f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch" onclick="playClip(${i})"><i>▶</i>Hear Kai explain: ${p.vt}</button>`;f.classList.remove('out')},RM?0:230)}
 let pi=0,pt;$$('.prob').forEach(b=>{const go=()=>{pi=+b.dataset.i;showP(pi);clearInterval(pt)};b.addEventListener('click',go)});addEventListener('resize',()=>{const pc=$('.pcardx');if((innerWidth<960)!==(pc.parentElement!==$('.five')))showP(pi)});
-function lockP(){const pc=$('.pcardx'),f=$('#probFace');pc.style.minHeight='';if(innerWidth<960)return;let m=0;const keep=f.innerHTML;P.forEach((p,i)=>{const v=V[VI(p.v)];f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch"><i>▶</i>Hear it explained: ${v[1]} · ${v[3]}</button>`;m=Math.max(m,pc.offsetHeight)});f.innerHTML=keep;pc.style.minHeight=m+'px'}
+function lockP(){const pc=$('.pcardx'),f=$('#probFace');pc.style.minHeight='';if(innerWidth<960)return;let m=0;const keep=f.innerHTML;P.forEach((p,i)=>{const v=V[VI(p.v)];f.innerHTML=`<div class="k">PROBLEM 0${i+1}</div><h3>${p.h}</h3><p>${p.p}</p><div class="flip"><div class="a"><small>THE ASSUMPTION</small>${p.a}</div><div class="b"><small>WITH PAYERPULSE</small>${p.b}</div></div><button class="watch"><i>▶</i>Hear Kai explain: ${p.vt}</button>`;m=Math.max(m,pc.offsetHeight)});f.innerHTML=keep;pc.style.minHeight=m+'px'}
 showP(0);setTimeout(lockP,300);document.fonts&&document.fonts.ready.then(lockP);addEventListener('resize',()=>{clearTimeout(window._lp);window._lp=setTimeout(lockP,200)});
 
 /* queue bar + slider */
